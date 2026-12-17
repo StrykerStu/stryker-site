@@ -4,10 +4,12 @@
  */
 import type { DealerConfig, Lot } from "@/lib/dealers/types";
 import type { BuildPriceFile } from "@/lib/build-price/types";
-import type { Model, ModelCollection, Unit } from "./types";
+import type { Model, ModelCollection, Policy, SitePage, Unit } from "./types";
 import strykerUnits from "../../../data/sample/stryker/units.json";
 import strykerModels from "../../../data/sample/stryker/models.json";
 import strykerModelCollections from "../../../data/sample/stryker/model-collections.json";
+import strykerPages from "../../../data/sample/stryker/pages.json";
+import strykerPolicies from "../../../data/sample/stryker/policies.json";
 import bpHznFhzGn from "../../../data/sample/stryker/build-price/hzn-fhz-gn.json";
 import bpHznHetBp from "../../../data/sample/stryker/build-price/hzn-het-bp.json";
 import bpHznHetGn from "../../../data/sample/stryker/build-price/hzn-het-gn.json";
@@ -22,6 +24,12 @@ const SAMPLE_MODELS: Record<string, Model[]> = {
 };
 const SAMPLE_MODEL_COLLECTIONS: Record<string, ModelCollection[]> = {
   stryker: strykerModelCollections as ModelCollection[],
+};
+const SAMPLE_PAGES: Record<string, SitePage[]> = {
+  stryker: strykerPages as SitePage[],
+};
+const SAMPLE_POLICIES: Record<string, Policy[]> = {
+  stryker: strykerPolicies as Policy[],
 };
 const SAMPLE_BUILD_PRICE: Record<string, Record<string, unknown>> = {
   stryker: { "hzn-fhz-gn": bpHznFhzGn, "hzn-het-bp": bpHznHetBp, "hzn-het-gn": bpHznHetGn, "hzn-hz7-gn": bpHznHz7Gn, "str-sct-gn": bpStrSctGn },
@@ -94,4 +102,23 @@ export function findLot(dealer: DealerConfig, location: string): Lot | undefined
   );
 }
 
-export type { Model, ModelCollection, Unit } from "./types";
+/** A page at /pages/{handle} (handles are matched case-insensitively, as Shopify does). */
+export async function getPage(dealer: DealerConfig, handle: string): Promise<SitePage | undefined> {
+  const page = (SAMPLE_PAGES[dealer.id] ?? []).find((p) => p.handle === handle.toLowerCase());
+  return page && scrubCopy(page);
+}
+
+export async function getPages(dealer: DealerConfig): Promise<SitePage[]> {
+  return scrubCopy(SAMPLE_PAGES[dealer.id] ?? []);
+}
+
+export async function getPolicy(dealer: DealerConfig, handle: string): Promise<Policy | undefined> {
+  const policy = (SAMPLE_POLICIES[dealer.id] ?? []).find((p) => p.handle === handle.toLowerCase());
+  return policy && scrubCopy(policy);
+}
+
+export async function getPolicies(dealer: DealerConfig): Promise<Policy[]> {
+  return SAMPLE_POLICIES[dealer.id] ?? [];
+}
+
+export type { LocationInfo, Model, ModelCollection, Policy, SitePage, Unit } from "./types";

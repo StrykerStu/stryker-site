@@ -117,6 +117,28 @@ in the model's inventory collection), testimonials. Product JSON-LD with an Aggr
 - `src/lib/listing.ts` is now generic: the same filter counts, sorting, paging and URLs serve units and models
   (`unitFacets`, `modelFacets`). Model filter names follow the inventory ones; only pull type is confirmed on live.
 
+## Custom and policy pages
+
+`src/app/pages/[handle]/page.tsx` serves `/pages/{handle}` from `getPage` (handles match case-insensitively, as
+Shopify does). Done so far:
+
+- **Location pages** (live `page.location-new`, `location`, `location-distribution-center`): banner with the lot's name,
+  sub-heading and page text; the lot's inventory slider; Brands We Carry; Expert Trailer Service and Flexible Financing
+  with the lender logos; the lot's reviews; Visit Us Today (address with Google / Apple Maps links, phone, email, hours,
+  social links, Google map); and the careers band. Per-lot data comes from the `locations_details` metaobject the page
+  points to; the shared blocks are `dealer.locationPage`. Each page carries `AutoDealer` JSON-LD.
+- **Locations** (`/pages/locations`): the four lots in the live list (Alabama, Florida, Distribution Center, Eloy) and
+  the Accounting / Title office, beside the locations map.
+- **Brand pages** (live `page.brand-landing-page`): for each model grid in the "Trailer Info" menu, the brand's models
+  (a hub counts its child grids). Brands with no models show the live "No trailers are currently available" message.
+- **Return policy** (`/pages/return-policy`) as a plain content page.
+- **Policies** (`src/app/policies/[handle]/page.tsx`): privacy, terms of service, refund, shipping and contact
+  information, at Shopify's `/policies/{handle}` URLs.
+
+Page and policy HTML from Shopify goes through `sanitizeRichHtml` (`src/lib/html.ts`): formatting tags without
+attributes, plus links (`href` only); scripts, iframes, inline styles and meta tags are dropped. Absolute links to the
+live store were made site-relative in the export.
+
 ## Out of scope for now (owner, 17 December 2026)
 
 - Parts (e.g. Dexter and Apex axle parts): no parts pages or parts data.
@@ -134,4 +156,7 @@ in the model's inventory collection), testimonials. Product JSON-LD with an Aggr
   yet); hub banner images (`custom.desktop_banner` / `mobile_banner`).
 - Package builders (`build-package*` templates: roll off bins, extensions), the model page's featured video, and the
   options table under Product Details.
-- The remaining page types in HANDOFF.md (model listings, custom and policy pages), redirects, and the PRO export.
+- Custom pages still to build: about us, careers and the job posts (Jobly embeds), customer service, contact,
+  financing / pre-approval / business financing / calculator, parts request, deckover trailer options, request for
+  quote and quote history.
+- Redirects and the PRO export.

@@ -40,7 +40,7 @@ function modelMetadata(model: Model): Metadata {
     `Build and price the ${model.title}${range ? `, from ${money(range.low)} list` : ""}. Pick a length, color and options and get a quote.`;
   const image = model.images[0];
   return {
-    title: model.seo?.title ?? model.title,
+    title: model.seo?.title ? { absolute: model.seo.title } : model.title,
     description,
     alternates: { canonical: `/products/${model.handle}` },
     openGraph: { title: model.title, description, type: "website", images: image ? [{ url: image.url, width: image.width, height: image.height }] : undefined },

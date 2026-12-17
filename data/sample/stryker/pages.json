@@ -1,0 +1,775 @@
+[
+ {
+  "handle": "florida",
+  "title": "Florida",
+  "updatedAt": "2025-12-30T12:08:24Z",
+  "kind": "location",
+  "bodyHtml": "<p style=\"text-align: center;\"><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span></span><span></span><span>Welcome to Stryker Dealership Group in Ocala!<br>We’re dedicated to providing an unparalleled trailer buying experience. Whether you’re looking for a brand-new trailer, need expert maintenance and repairs, or want flexible financing options, our team is here to help every step of the way.</span></p>",
+  "location": {
+   "id": "ocala-florida",
+   "name": "Ocala, Florida",
+   "subheading": "Your Premium Trailer Destination",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/florida-new-location-banner-no-overlay.png?v=1745841921",
+    "width": 1920,
+    "height": 483
+   },
+   "address": "5455 N US Hwy 441 Unit A, Ocala, FL 34475",
+   "phone": "(352) 559-8997",
+   "email": "Riley@StrykerTrailers.com",
+   "hours": {
+    "weekdays": "8 am to 5 pm Eastern",
+    "weekend": "Appointment Only"
+   },
+   "maps": {
+    "google": "https://www.google.com/maps/dir//Stryker+Trailers+of+Florida,+5455+N+US+Hwy+441+Unit+A,+Ocala,+FL+34475/@29.2434836,-82.192302,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x88e62b5c2852f4bf:0x10718c70af7c0afa!2m2!1d-82.1511025!2d29.2434899!3e0?entry=ttu",
+    "apple": "https://maps.apple.com/?address=5455%20N%20US-441,%20Ocala,%20FL%20%2034475,%20United%20States&auid=12059509885783057363&ll=29.243428,-82.151095&lsp=9902&q=Stryker%20Trailers&t=m"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3481.3218811296515!2d-82.15367742387426!3d29.243494556073454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e62ba2ed0ee0df%3A0x97c3ee73833335e3!2s5455%20N%20US%20Hwy%20441%2C%20Ocala%2C%20FL%2034475%2C%20USA!5e0!3m2!1sen!2snp!4v1688378525852!5m2!1sen!2snp",
+   "social": {
+    "facebook": "https://www.facebook.com/StrykerTrailersFL/",
+    "instagram": "https://www.instagram.com/stryker_trailers_florida/"
+   },
+   "detailsHtml": "<p>Stop by our Ocala location or get in touch with us to learn more about our premium trailer offerings. Our friendly staff is here to answer any questions and guide you through every aspect of your trailer purchase and service needs.<br><br><strong>Experience the Stryker Dealership Group difference—where quality, service, and customer satisfaction are always on the road ahead.</strong><br><br></p>",
+   "reviews": [
+    {
+     "name": "Charles De La Torre",
+     "text": "Elizabeth and Jose were exceptionally helpful and I’m so grateful from numbers (pricing) and making the process stress free. Even from driving from Florida, drive was worth it. Have had 2 of their trailers 👌 #LATEPOST purchased 5/21/24, loving it. Thank you Jose and Elizabeth."
+    },
+    {
+     "name": "Jerry Stephens",
+     "text": "Trailers are all the same right?….. WRONG This company goes above and beyond to build a trailer that stands out from the rest of the pack. I’ve purchased numerous wreckers, trailers and other new equipment and I have to say this trailer really impressed me. I look forward to using this trailer for years and rest assured that Kara and the rest of the crew will always be my first choice for my trailer needs. Thanks again for all your help!"
+    },
+    {
+     "name": "Diane Sullivan",
+     "text": "Congratulations to my Hot Shot driver and owner of DC COASTAL LOGISTICS LLC. I am so proud of you Craig Pearce. ❤️ I highly recommend Glen from Stryker Trailers for your trailer needs. He’s very professional and answers all your questions with honesty. Which is hard to find these days. We couldn’t be more pleased."
+    },
+    {
+     "name": "Juvencio Luna",
+     "text": "Stout quality trailers and great small town customer services feel. Riley and Zack stayed there till almost 9 p.m to make sure the deal was done same day. Saving me 6 extra hours of driving. They have a wide variety of trailers for all your hauling needs. SiteWorx US and H&M equipment rental look forward to future business with the guys at Stryker Trailers."
+    },
+    {
+     "name": "Todd Chandler",
+     "text": "Glenn is awsome and the product is top quality. I went in and didn’t see exactly what I was looking for on the lot so He sat down with me and put it together right away. Three weeks later I had the best trailer I’ve found on the market. Built to my specks and couldn’t be happier. 18x7 and super sturdy.Great color selection as well."
+    }
+   ],
+   "collection": "florida",
+   "active": true
+  }
+ },
+ {
+  "handle": "alabama",
+  "title": "ALABAMA",
+  "updatedAt": "2025-12-30T12:08:24Z",
+  "kind": "location",
+  "bodyHtml": "<p style=\"text-align: center;\"><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span></span><span></span><span>Welcome to Stryker Dealership Group in Alabama!<br>We’re dedicated to providing an unparalleled trailer buying experience. Whether you’re looking for a brand-new trailer, need expert maintenance and repairs, or want flexible financing options, our team is here to help every step of the way.</span></p>",
+  "location": {
+   "id": "piedmont-alabama",
+   "name": "Piedmont, Alabama",
+   "subheading": "Your Premium Trailer Destination",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/florida-new-location-banner.png?v=1745841735",
+    "width": 1920,
+    "height": 483
+   },
+   "address": "4971 AL-21, Piedmont, AL 36272",
+   "phone": "(602) 641-8777",
+   "email": "Will@StrykerTrailers.com",
+   "hours": {
+    "weekdays": "7 am to 4 pm Central",
+    "weekend": "Appointment Only"
+   },
+   "maps": {
+    "google": "https://www.google.com/maps/dir//stryker+trailers+alabama/@33.9409476,-85.6813344,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x888a59780443846f:0xe58ed7e90c451513!2m2!1d-85.6401349!2d33.9409545!3e0?entry=ttu",
+    "apple": "https://maps.apple.com/?address=4971%20SR-21%20S,%20Piedmont,%20AL%20%2036272,%20United%20States&auid=1936172087922887143&ll=33.874560,-85.723391&lsp=9902&q=Stryker%20Trailers&t=m"
+   },
+   "mapEmbed": "https://maps.google.com/maps?width=740&height=572&hl=en&q=4971%20AL.%20Hwy%2021%20S.%20Piedmont,%20Piedmont,%20AL.%2036272+(Srtyker%20trailers)&t=&z=14&ie=UTF8&iwloc=B&output=embed",
+   "detailsHtml": "<p>Stop by our Ocala location or get in touch with us to learn more about our premium trailer offerings. Our friendly staff is here to answer any questions and guide you through every aspect of your trailer purchase and service needs.<br><br><strong>Experience the Stryker Dealership Group difference—where quality, service, and customer satisfaction are always on the road ahead.</strong><br><br></p>",
+   "reviews": [
+    {
+     "name": "Tyler Fielding",
+     "text": "Mr.Tim was very professional and knowledgeable about the trailer I was purchasing. He even stayed late to help me with my Purchase 10/10 service ."
+    },
+    {
+     "name": "Dany Garcia",
+     "text": "thanks to Will, I was able to buy my trailer thanks to his good service, he helped me and explained the entire purchase process. I recommend Will for the purchase of your trailer."
+    },
+    {
+     "name": "Adrian Stephenson",
+     "text": "Bought 2 trailers from Will at Stryker trailers location in Alabama. One in April and came back for the second one in June. Extremely happy with my purchase and customer service is top tier. Parts are ALWAYS less than a day out if not in stock. Thanks once again to Will and the team."
+    },
+    {
+     "name": "Joseph Kropushek",
+     "text": "I reached out to Stryker to inquire about a trailer after hours. I immediately got a response back from Elizabeth who sent me the details on the trailer I was interested in. She was very prompt in answering my questions and made the whole purchase process painless. I could not be happier with the whole experience. Love the trailer!"
+    },
+    {
+     "name": "Michael Sides",
+     "text": "We had a great experience with Stryker group We bought 3 trailers from Elizabeth and she did a great job. Financing and paper work was easy and trailers were ready to go to work when we picked them up."
+    }
+   ],
+   "collection": "alabama",
+   "active": true
+  }
+ },
+ {
+  "handle": "michigan",
+  "title": "Michigan",
+  "updatedAt": "2025-12-30T12:08:24Z",
+  "kind": "location",
+  "bodyHtml": "<p style=\"text-align: center;\"><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span></span><span></span><span>Welcome to Stryker Dealership Group in Michigan!<br>We’re dedicated to providing an unparalleled trailer buying experience. Whether you’re looking for a brand-new trailer, need expert maintenance and repairs, or want flexible financing options, our team is here to help every step of the way.</span></p>",
+  "location": {
+   "id": "clarkston-michigan",
+   "name": "Clarkston, Michigan",
+   "subheading": "Your Premium Trailer Destination",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/florida-new-location-banner.png?v=1745841735",
+    "width": 1920,
+    "height": 483
+   },
+   "address": "5782 Terex, Village of Clarkston, MI 48346",
+   "phone": "(602) 641-8777",
+   "email": "Rich@StrykerTrailers.com",
+   "hours": {
+    "weekdays": "9 am to 5 pm Eastern",
+    "weekend": "Appointment Only"
+   },
+   "maps": {
+    "google": "https://www.google.com/maps/dir//Stryker+Trailers+of+Michigan,+5782+Terex,+Village+of+Clarkston,+MI+48346/@42.721944,-83.4882293,14z/data=!4m9!4m8!1m0!1m5!1m1!1s0x882499143feb2179:0x5f8cfb3adc878e03!2m2!1d-83.4760631!2d42.7224747!3e0?entry=ttu",
+    "apple": "https://maps.apple.com/?address=5782%20Terex,%20Clarkston,%20MI%20%2048346,%20United%20States&ll=42.721445,-83.475305&q=5782%20Terex&t=m"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2931.1611524186656!2d-83.47991552342924!3d42.72147971219096!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8824991c8f5146c7%3A0xc0d1e96671d29c2!2s5785%20Terex%2C%20City%20of%20the%20Village%20of%20Clarkston%2C%20MI%2048346%2C%20USA!5e0!3m2!1sen!2snp!4v1688378622099!5m2!1sen!2snp",
+   "detailsHtml": "<p>Stop by our Ocala location or get in touch with us to learn more about our premium trailer offerings. Our friendly staff is here to answer any questions and guide you through every aspect of your trailer purchase and service needs.<br><br><strong>Experience the Stryker Dealership Group difference—where quality, service, and customer satisfaction are always on the road ahead.</strong></p>",
+   "reviews": [
+    {
+     "name": "Joe Heath",
+     "text": "Danielle and Elizabeth were absolutely amazing. Communication was clear, concise and 100% honest. They gave me a great deal and made the transaction a breeze. I drove past many other trailer dealerships to deal with them for many reasons. I will 100% be doing business with them again soon. Thank you!"
+    },
+    {
+     "name": "Michael Dawson",
+     "text": "Danielle got me exactly what I needed and the whole process was so smooth. I will definitely be back here when I need to make other purchases in the next few months."
+    },
+    {
+     "name": "Robert Stevens",
+     "text": "Huge shout out to rich and Daniel. Great people. Made the process nice and easy. Needed a new trailer, left with one and happy. Would come right back if ever in need again!"
+    },
+    {
+     "name": "King Cahne",
+     "text": "I seen some of these guys trailers on facebook marketplace. Rich is a really good dude. Prices were what they advertised. He explained different purchase options and the process was fast. I won’t go anywhere else for my trailer needs."
+    },
+    {
+     "name": "Andres Boyd",
+     "text": "Danielle at Stryker was absolutely fantastic to work with! She made the process of purchasing a trailer for my plumbing company seamless and stress-free. Her professionalism, knowledge, and friendly attitude stood out from the start. She answered all my questions and went above and beyond to ensure I got exactly what I needed. Highly recommend working with Danielle if you’re in the market for equipment or trailers!"
+    }
+   ],
+   "active": false
+  }
+ },
+ {
+  "handle": "san-antonio-texas",
+  "title": "San Antonio, Texas",
+  "updatedAt": "2025-12-30T12:08:24Z",
+  "kind": "location",
+  "bodyHtml": "<p style=\"text-align: center;\"><meta charset=\"utf-8\"><meta charset=\"utf-8\"><span></span><span></span><span>Welcome to Stryker Dealership Group in San Antonio!<br>We’re dedicated to providing an unparalleled trailer buying experience. Whether you’re looking for a brand-new trailer, need expert maintenance and repairs, or want flexible financing options, our team is here to help every step of the way.</span></p>",
+  "location": {
+   "id": "san-antonio-texas",
+   "name": "San Antonio, Texas",
+   "subheading": "Your Premium Trailer Destination",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/florida-new-location-banner.png?v=1745841735",
+    "width": 1920,
+    "height": 483
+   },
+   "address": "9023 I-10 Frontage Rd ste 101, Converse, TX 78109",
+   "phone": "(602) 641-8777",
+   "email": "Dean@strykertrailers.com",
+   "hours": {
+    "weekdays": "8 am to 6 pm Central",
+    "weekend": "Saturday 9 am to 3 pm Central Time, Sunday by Appointment Only"
+   },
+   "maps": {
+    "google": "https://www.google.com/maps/dir//Stryker+Trailers+of+Texas,+Interstate+10+Frontage+Road,+Converse,+TX/@29.4618174,-98.3506852,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x865cf11ea4131229:0xedcbd4716aa3f00c!2m2!1d-98.3094857!2d29.4618237!3e0?entry=ttu",
+    "apple": "https://maps.apple.com/?address=824%20S%20Second%20St,%20Princeton,%20TX%20%2075407,%20United%20States&ll=33.162274,-96.499771&q=824%20S%20Second%20St&t=m"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3473.167660121828!2d-98.23794542388873!3d29.482306144984683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865cec638490e579%3A0x57100d835e187828!2s12518%20I-10%2C%20Converse%2C%20TX%2078109%2C%20USA!5e0!3m2!1sen!2snp!4v1691572083529!5m2!1sen!2snp",
+   "detailsHtml": "<p>Stop by our San Antonio location or get in touch with us to learn more about our premium trailer offerings. Our friendly staff is here to answer any questions and guide you through every aspect of your trailer purchase and service needs.<br><br><strong>Experience the Stryker Dealership Group difference—where quality, service, and customer satisfaction are always on the road ahead.</strong></p>",
+   "reviews": [
+    {
+     "name": "Louis Snoozki",
+     "text": "Wow, what a professional way to reassure faith in a purchase. Pulled in the San Antonio and they fixed my minor problems quickly efficiently, and got me on the road once again to make money. Thank you very much to Ryan and especially the mechanics working at this place. Top-notch Repairs completed and back on the road with conference"
+    },
+    {
+     "name": "Skyelar Dallas",
+     "text": "Riley was awesome with our sale. Gave pricing on multiple different trailers we asked about and helped us figure out which trailer would best suit our needs. He always responded very quickly even if he wasn’t at the office. Best sales transaction I’ve ever had!"
+    },
+    {
+     "name": "Rasheem Ratliff",
+     "text": "Ms. Amber was extremely helpful in purchasing my new trailer. Pleasure to work with, and I will definitely recommend her to anyone."
+    },
+    {
+     "name": "Cory Harrington",
+     "text": "Great experience yeah everything worked out perfect these guys are awesome. Go see Amber you want a good deal"
+    },
+    {
+     "name": "Tiffany Gonzales",
+     "text": "By far the best place to get your trailer needs… Jose was beyond helpful.. we are leaving here today with our dream.. a fully loaded food trailer ready for competitions and selling and it was so fast and affordable… if you need a trailer come see Jose!!!!!"
+    }
+   ],
+   "active": false
+  }
+ },
+ {
+  "handle": "paris-texas",
+  "title": "Powderly, TX",
+  "updatedAt": "2026-06-19T17:08:32Z",
+  "kind": "location",
+  "bodyHtml": "<p data-mce-fragment=\"1\">Welcome to Stryker Dealership Group in Powderly, Texas – your ultimate destination for premium trailers at unbeatable<span data-mce-fragment=\"1\"> </span>prices. Discover<span data-mce-fragment=\"1\"> </span>a wide range of top-quality trailers that cater to all your hauling needs.</p>\n<p data-mce-fragment=\"1\">Our knowledgeable and friendly sales team is here to assist you in finding the ideal trailer that suits your requirements. With years of expertise, we're dedicated to helping you make the right choice. Stryker Dealership Group is your trusted partner for top-notch trailers in Paris, Texas. Visit our location or browse online to discover the perfect trailer that fits both your needs and your budget</p>",
+  "location": {
+   "id": "paris-texas",
+   "name": "Powderly, TX",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/alabama.png?v=1704450742",
+    "width": 739,
+    "height": 465
+   },
+   "address": "263 CR 44050, Powderly, TX 75473",
+   "phone": "(602) 641-8777",
+   "email": "Elizabeth@StrykerTrailers.com",
+   "hours": {
+    "weekdays": "Appointment Only",
+    "weekend": "Appointment Only"
+   },
+   "maps": {
+    "google": "https://www.google.com/maps/dir//263+County+Road+44050,+Powderly,+TX/@33.8055969,-95.562599,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x864af0ffbdce1a1d:0x89330bed92bc5309!2m2!1d-95.5213995!2d33.8056037!3e0?entry=ttu",
+    "apple": "https://maps.apple.com/?address=263%20County%20Road%2044050,%20Powderly,%20TX%20%2075473,%20United%20States&ll=33.805389,-95.521341&q=263%20County%20Road%2044050&t=m"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3315.25979898901!2d-95.52627041195585!3d33.80560806175484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864af0ffbdce1a1d%3A0x89330bed92bc5309!2s263%20County%20Rd%2044050%2C%20Powderly%2C%20TX%2075473%2C%20USA!5e0!3m2!1sen!2snp!4v1691575097679!5m2!1sen!2snp",
+   "active": false,
+   "reviews": []
+  }
+ },
+ {
+  "handle": "north-carolina",
+  "title": "North Carolina",
+  "updatedAt": "2025-12-30T12:08:24Z",
+  "kind": "location",
+  "bodyHtml": "<p data-mce-fragment=\"1\">Welcome to Stryker Dealership Group - North Carolina's premier destination for high-quality trailers at exceptional prices. Explore our extensive selection of trailers designed to meet diverse needs, from hauling equipment to transporting livestock and everything in between. Our knowledgeable and friendly sales team is here to guide you towards the perfect trailer solution that fits your requirements.</p>\n<p data-mce-fragment=\"1\">At Stryker Dealership Group, we pride ourselves on delivering unparalleled customer service and top-grade trailers, making us the preferred choice for trailer enthusiasts in North Carolina and beyond. Browse our collection online or visit our North Carolina location to experience excellence in trailers like never before.</p>",
+  "location": {
+   "id": "north-carolina",
+   "name": "North Carolina",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/kentucky.png?v=1704457047",
+    "width": 739,
+    "height": 465
+   },
+   "address": "2440 N Church St, Rocky Mount, NC 27804",
+   "phone": "252-888-7729",
+   "email": "Elizabeth@StrykerTrailers.com",
+   "hours": {
+    "weekdays": "10 am to 5 pm",
+    "weekend": "Appointment Only"
+   },
+   "maps": {
+    "google": "https://www.google.com/maps/dir//2440+North+Church+Street,+Rocky+Mount,+NC/@35.9746757,-77.8269145,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x89ae878364e3b3e1:0xd763854ceca9aaac!2m2!1d-77.785715!2d35.9746827!3e0?entry=ttu",
+    "apple": "https://maps.apple.com/?address=2440%20N%20Church%20St,%20Rocky%20Mount,%20NC%20%2027804,%20United%20States&ll=35.974632,-77.785711&q=2440%20N%20Church%20St&t=m"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3228.8665888307282!2d-77.78828992369229!3d35.97468701379708!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89ae878364e3b3e1%3A0xd763854ceca9aaac!2s2440%20N%20Church%20St%2C%20Rocky%20Mount%2C%20NC%2027804%2C%20USA!5e0!3m2!1sen!2snp!4v1691575678414!5m2!1sen!2snp",
+   "active": false,
+   "reviews": []
+  }
+ },
+ {
+  "handle": "ohio",
+  "title": "OHIO",
+  "updatedAt": "2025-12-30T12:08:24Z",
+  "kind": "location",
+  "bodyHtml": "<p data-mce-fragment=\"1\">The Alabama location of Stryker Dealership Group is a trusted provider of high-quality trailers for customers in the surrounding area. With a wide selection of trailers available for purchase, customers can find the perfect trailer to suit their needs at a competitive price.</p>\n<p data-mce-fragment=\"1\">Our lot is staffed by knowledgeable and friendly salespeople who are dedicated to helping customers find the right trailer for their needs. Whether you're hauling equipment, livestock, or other goods, Stryker Dealership Group can help you find the trailer that fits your needs and budget.</p>",
+  "location": {
+   "id": "ohio",
+   "name": "Zanesville, Ohio",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/alabama.png?v=1704450742",
+    "width": 739,
+    "height": 465
+   },
+   "address": "4249 West Pike, Zanesville, OH 43701",
+   "phone": "(602) 641-8777",
+   "email": "Elizabeth@StrykerTrailers.com",
+   "hours": {
+    "weekdays": "7 am to 4 pm Central",
+    "weekend": "Appointment Only"
+   },
+   "maps": {
+    "google": "https://www.google.com/maps/dir//6450+West+Pike,+Zanesville,+OH/@39.9507342,-82.120594,15z/data=!4m9!4m8!1m0!1m5!1m1!1s0x8837f15b2f19b37d:0x8ff2f0264ed3b7e9!2m2!1d-82.1137657!2d39.9491908!3e0?entry=ttu",
+    "apple": "https://maps.apple.com/?address=6450%20West%20Pike,%20Zanesville,%20OH%20%2043701,%20United%20States&ll=39.949560,-82.113704&q=6450%20West%20Pike&t=m"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3058.65121249481!2d-82.1137657!3d39.949190800000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8837f15b2f19b37d%3A0x8ff2f0264ed3b7e9!2s6450%20W%20Pike%2C%20Zanesville%2C%20OH%2043701%2C%20USA!5e0!3m2!1sen!2snp!4v1709092937312!5m2!1sen!2snp",
+   "active": false,
+   "reviews": []
+  }
+ },
+ {
+  "handle": "horizon-trailers",
+  "title": "Horizon Trailers",
+  "updatedAt": "2025-09-18T19:47:15Z",
+  "kind": "brand",
+  "brand": "horizon"
+ },
+ {
+  "handle": "rawmaxx",
+  "title": "RawMaxx",
+  "updatedAt": "2025-09-18T19:47:15Z",
+  "kind": "brand",
+  "brand": "rawmaxx"
+ },
+ {
+  "handle": "ascend",
+  "title": "Ascend",
+  "updatedAt": "2025-09-18T19:47:15Z",
+  "kind": "brand",
+  "brand": "ascend"
+ },
+ {
+  "handle": "big-tex",
+  "title": "Big Tex",
+  "updatedAt": "2025-09-12T18:17:51Z",
+  "kind": "brand",
+  "brand": "big tex"
+ },
+ {
+  "handle": "delco",
+  "title": "Delco",
+  "updatedAt": "2024-07-05T06:22:08Z",
+  "kind": "brand",
+  "brand": "delco"
+ },
+ {
+  "handle": "diamond-c",
+  "title": "Diamond C",
+  "updatedAt": "2025-11-04T20:21:55Z",
+  "kind": "brand",
+  "brand": "diamond c"
+ },
+ {
+  "handle": "dura-haul",
+  "title": "Dura-Haul",
+  "updatedAt": "2025-09-18T19:47:15Z",
+  "kind": "brand",
+  "brand": "dura-haul"
+ },
+ {
+  "handle": "ed-trailers",
+  "title": "ED Trailers",
+  "updatedAt": "2025-09-12T18:17:51Z",
+  "kind": "brand",
+  "brand": "ed trailers"
+ },
+ {
+  "handle": "hd-trailers",
+  "title": "HD Trailers",
+  "updatedAt": "2024-07-05T06:23:56Z",
+  "kind": "brand",
+  "brand": "hd trailers"
+ },
+ {
+  "handle": "lamar-trailers",
+  "title": "Lamar",
+  "updatedAt": "2025-09-18T19:47:15Z",
+  "kind": "brand",
+  "brand": "lamar"
+ },
+ {
+  "handle": "max-built",
+  "title": "Max Built",
+  "updatedAt": "2025-09-12T18:17:51Z",
+  "kind": "brand",
+  "brand": "max built"
+ },
+ {
+  "handle": "novae",
+  "title": "Novae",
+  "updatedAt": "2025-09-12T18:17:51Z",
+  "kind": "brand",
+  "brand": "novae"
+ },
+ {
+  "handle": "qualitec",
+  "title": "Qualitec",
+  "updatedAt": "2024-07-05T06:25:25Z",
+  "kind": "brand",
+  "brand": "qualitec"
+ },
+ {
+  "handle": "stryker",
+  "title": "Stryker",
+  "updatedAt": "2025-09-18T19:47:48Z",
+  "kind": "brand",
+  "brand": "stryker"
+ },
+ {
+  "handle": "trailmaxx",
+  "title": "TrailMaxx",
+  "updatedAt": "2025-09-12T18:17:51Z",
+  "kind": "brand",
+  "brand": "trailmaxx"
+ },
+ {
+  "handle": "locations",
+  "title": "Locations",
+  "updatedAt": "2025-03-25T16:02:23Z",
+  "kind": "locations",
+  "subtitle": "Discover Stryker Trailer Sales at locations across the nation, offering top-quality trailers and exceptional customer service. Experience the Stryker difference today!",
+  "locations": [
+   {
+    "id": "piedmont-alabama",
+    "name": "Piedmont, Alabama",
+    "subheading": "Your Premium Trailer Destination",
+    "banner": {
+     "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/florida-new-location-banner.png?v=1745841735",
+     "width": 1920,
+     "height": 483
+    },
+    "address": "4971 AL-21, Piedmont, AL 36272",
+    "phone": "(602) 641-8777",
+    "email": "Will@StrykerTrailers.com",
+    "hours": {
+     "weekdays": "7 am to 4 pm Central",
+     "weekend": "Appointment Only"
+    },
+    "maps": {
+     "google": "https://www.google.com/maps/dir//stryker+trailers+alabama/@33.9409476,-85.6813344,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x888a59780443846f:0xe58ed7e90c451513!2m2!1d-85.6401349!2d33.9409545!3e0?entry=ttu",
+     "apple": "https://maps.apple.com/?address=4971%20SR-21%20S,%20Piedmont,%20AL%20%2036272,%20United%20States&auid=1936172087922887143&ll=33.874560,-85.723391&lsp=9902&q=Stryker%20Trailers&t=m"
+    },
+    "mapEmbed": "https://maps.google.com/maps?width=740&height=572&hl=en&q=4971%20AL.%20Hwy%2021%20S.%20Piedmont,%20Piedmont,%20AL.%2036272+(Srtyker%20trailers)&t=&z=14&ie=UTF8&iwloc=B&output=embed",
+    "detailsHtml": "<p>Stop by our Ocala location or get in touch with us to learn more about our premium trailer offerings. Our friendly staff is here to answer any questions and guide you through every aspect of your trailer purchase and service needs.<br><br><strong>Experience the Stryker Dealership Group difference—where quality, service, and customer satisfaction are always on the road ahead.</strong><br><br></p>",
+    "reviews": [
+     {
+      "name": "Tyler Fielding",
+      "text": "Mr.Tim was very professional and knowledgeable about the trailer I was purchasing. He even stayed late to help me with my Purchase 10/10 service ."
+     },
+     {
+      "name": "Dany Garcia",
+      "text": "thanks to Will, I was able to buy my trailer thanks to his good service, he helped me and explained the entire purchase process. I recommend Will for the purchase of your trailer."
+     },
+     {
+      "name": "Adrian Stephenson",
+      "text": "Bought 2 trailers from Will at Stryker trailers location in Alabama. One in April and came back for the second one in June. Extremely happy with my purchase and customer service is top tier. Parts are ALWAYS less than a day out if not in stock. Thanks once again to Will and the team."
+     },
+     {
+      "name": "Joseph Kropushek",
+      "text": "I reached out to Stryker to inquire about a trailer after hours. I immediately got a response back from Elizabeth who sent me the details on the trailer I was interested in. She was very prompt in answering my questions and made the whole purchase process painless. I could not be happier with the whole experience. Love the trailer!"
+     },
+     {
+      "name": "Michael Sides",
+      "text": "We had a great experience with Stryker group We bought 3 trailers from Elizabeth and she did a great job. Financing and paper work was easy and trailers were ready to go to work when we picked them up."
+     }
+    ],
+    "collection": "alabama",
+    "active": true,
+    "page": "/pages/alabama"
+   },
+   {
+    "id": "ocala-florida",
+    "name": "Ocala, Florida",
+    "subheading": "Your Premium Trailer Destination",
+    "banner": {
+     "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/florida-new-location-banner-no-overlay.png?v=1745841921",
+     "width": 1920,
+     "height": 483
+    },
+    "address": "5455 N US Hwy 441 Unit A, Ocala, FL 34475",
+    "phone": "(352) 559-8997",
+    "email": "Riley@StrykerTrailers.com",
+    "hours": {
+     "weekdays": "8 am to 5 pm Eastern",
+     "weekend": "Appointment Only"
+    },
+    "maps": {
+     "google": "https://www.google.com/maps/dir//Stryker+Trailers+of+Florida,+5455+N+US+Hwy+441+Unit+A,+Ocala,+FL+34475/@29.2434836,-82.192302,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x88e62b5c2852f4bf:0x10718c70af7c0afa!2m2!1d-82.1511025!2d29.2434899!3e0?entry=ttu",
+     "apple": "https://maps.apple.com/?address=5455%20N%20US-441,%20Ocala,%20FL%20%2034475,%20United%20States&auid=12059509885783057363&ll=29.243428,-82.151095&lsp=9902&q=Stryker%20Trailers&t=m"
+    },
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3481.3218811296515!2d-82.15367742387426!3d29.243494556073454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e62ba2ed0ee0df%3A0x97c3ee73833335e3!2s5455%20N%20US%20Hwy%20441%2C%20Ocala%2C%20FL%2034475%2C%20USA!5e0!3m2!1sen!2snp!4v1688378525852!5m2!1sen!2snp",
+    "social": {
+     "facebook": "https://www.facebook.com/StrykerTrailersFL/",
+     "instagram": "https://www.instagram.com/stryker_trailers_florida/"
+    },
+    "detailsHtml": "<p>Stop by our Ocala location or get in touch with us to learn more about our premium trailer offerings. Our friendly staff is here to answer any questions and guide you through every aspect of your trailer purchase and service needs.<br><br><strong>Experience the Stryker Dealership Group difference—where quality, service, and customer satisfaction are always on the road ahead.</strong><br><br></p>",
+    "reviews": [
+     {
+      "name": "Charles De La Torre",
+      "text": "Elizabeth and Jose were exceptionally helpful and I’m so grateful from numbers (pricing) and making the process stress free. Even from driving from Florida, drive was worth it. Have had 2 of their trailers 👌 #LATEPOST purchased 5/21/24, loving it. Thank you Jose and Elizabeth."
+     },
+     {
+      "name": "Jerry Stephens",
+      "text": "Trailers are all the same right?….. WRONG This company goes above and beyond to build a trailer that stands out from the rest of the pack. I’ve purchased numerous wreckers, trailers and other new equipment and I have to say this trailer really impressed me. I look forward to using this trailer for years and rest assured that Kara and the rest of the crew will always be my first choice for my trailer needs. Thanks again for all your help!"
+     },
+     {
+      "name": "Diane Sullivan",
+      "text": "Congratulations to my Hot Shot driver and owner of DC COASTAL LOGISTICS LLC. I am so proud of you Craig Pearce. ❤️ I highly recommend Glen from Stryker Trailers for your trailer needs. He’s very professional and answers all your questions with honesty. Which is hard to find these days. We couldn’t be more pleased."
+     },
+     {
+      "name": "Juvencio Luna",
+      "text": "Stout quality trailers and great small town customer services feel. Riley and Zack stayed there till almost 9 p.m to make sure the deal was done same day. Saving me 6 extra hours of driving. They have a wide variety of trailers for all your hauling needs. SiteWorx US and H&M equipment rental look forward to future business with the guys at Stryker Trailers."
+     },
+     {
+      "name": "Todd Chandler",
+      "text": "Glenn is awsome and the product is top quality. I went in and didn’t see exactly what I was looking for on the lot so He sat down with me and put it together right away. Three weeks later I had the best trailer I’ve found on the market. Built to my specks and couldn’t be happier. 18x7 and super sturdy.Great color selection as well."
+     }
+    ],
+    "collection": "florida",
+    "active": true,
+    "page": "/pages/florida"
+   },
+   {
+    "id": "mc-kinney-texas",
+    "name": "Distribution Center",
+    "subheading": "Welcome to the Stryker Dealership Group Distribution Center!",
+    "banner": {
+     "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/michigan.webp?v=1704456513",
+     "width": 739,
+     "height": 387
+    },
+    "phone": "(602) 641-8777",
+    "email": "Dean@strykertrailers.com",
+    "hours": {
+     "weekdays": "Weekdays 9 AM–5:30 PM",
+     "weekend": "Saturday 9 AM–1 PM"
+    },
+    "collection": "princeton-tx",
+    "active": true,
+    "reviews": [],
+    "page": "/pages/distribution-center"
+   },
+   {
+    "id": "eloy-az",
+    "name": "Eloy, Arizona",
+    "subheading": "Welcome to Arizona Trailers by Stryker Dealership Group in Eloy, Arizona!",
+    "banner": {
+     "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/arizona-trailers-banner_0c8c997a-0ebf-46b5-82ad-28f801051d66.jpg?v=1764882909",
+     "width": 1920,
+     "height": 600
+    },
+    "address": "226 S Sunshine Blvd, Eloy, AZ 85131",
+    "phone": "(602) 641-8777",
+    "email": "Kellen@strykertrailers.com",
+    "hours": {
+     "weekdays": "Weekdays: 8:30 AM - 5:00 PM",
+     "weekend": "Sat: 9 AM - 1 PM | Sun: Closed"
+    },
+    "maps": {
+     "google": "https://www.google.com/maps/dir/?api=1&destination=226+S+Sunshine+Blvd,+Eloy,+AZ+85131",
+     "apple": "https://maps.apple.com/?daddr=226+S+Sunshine+Blvd,+Eloy,+AZ+85131"
+    },
+    "mapEmbed": "https://maps.google.com/maps?width=600&height=450&hl=en&q=226%20S%20Sunshine%20Blvd,%20Eloy,%20AZ%2085131&t=&z=15&ie=UTF8&iwloc=B&output=embed",
+    "social": {
+     "instagram": "https://www.instagram.com/arizona.trailers/"
+    },
+    "collection": "arizona",
+    "active": true,
+    "reviews": [],
+    "page": "/pages/arizona-trailers"
+   }
+  ],
+  "offices": [
+   {
+    "title": "Stryker Accounting / Title Office",
+    "address": "5455 N US Hwy 441 Unit A, Ocala, FL 34475",
+    "phone": "(352) 505-1117",
+    "maps": {
+     "google": "https://maps.app.goo.gl/UuYuGbDUfQLojUJY8"
+    }
+   }
+  ]
+ },
+ {
+  "handle": "return-policy",
+  "title": "Return Policy",
+  "updatedAt": "2025-02-07T16:28:41Z",
+  "kind": "content",
+  "bodyHtml": "<h3 dir=\"ltr\">\n<span>Trailers</span><b></b>\n</h3>\n<p dir=\"ltr\"><span>All new and used trailer sales are final.  No refunds, returns or exchanges are available.</span><b></b></p>\n<p dir=\"ltr\"><span>Deposits and shipping/transportation costs are non-refundable unless notified in writing.</span><b></b></p>\n<p dir=\"ltr\"><span>All new trailers sold by Stryker Dealership Group are backed exclusively by a manufacturer factory warranty. </span><b></b></p>\n<p dir=\"ltr\"><span>Stryker Dealership Group is not responsible for manufacturing defects and/or damages which may or may not occur due to manufacturer defects.</span><b></b></p>\n<p dir=\"ltr\"><span>All trailers are inspected upon delivery. There will be a secondary inspection walkthrough at the time of sale with a Stryker Dealership Group sales representative and the customer to ensure the trailer is in proper working order. A signed inspection document between Stryker Dealership Group will be completed at the time of final sale.</span><b></b></p>\n<p dir=\"ltr\"><span>All used and scratch &amp; dent trailers sold by Stryker Dealership Group are sold as-is without warranty unless written documentation is provided otherwise.</span><b></b></p>\n<h3 dir=\"ltr\">\n<span>Trailer Parts and Accessories</span><b></b>\n</h3>\n<p dir=\"ltr\"><span>Returns must be made within 14 days of receipt. For any item over 14 days, products are covered under manufacturer's warranty, if applicable. Special order products are non-refundable.</span><b></b></p>\n<p dir=\"ltr\"><span>LTL freight items are not eligible for returns except under limited circumstances. </span><span>Some products we offer exceed the weight or packaging limits of traditional shippers such as UPS, FedEx or USPS.  In these cases, your product will be shipped via LTL truck freight.  In these cases, once a product ships, the driver or delivery company will reach out to you to schedule delivery of your item on a specific date and within a certain time window.  Someone 18 years of age or older must be present to sign for freight deliveries when they are scheduled.</span><b></b></p>\n<p dir=\"ltr\"><span>Any shipments that go out via LTL truck freight are not eligible for return or refund unless there is a manufacturer defect or you received a different product than you actually ordered. Customers must inspect freight orders upon delivery.  Do not accept delivery if the package is visibly damaged or not what you ordered. If either of these occur, you should refuse delivery. Do not sign for or accept the package and contact us immediately.</span><b></b></p>\n<h3 dir=\"ltr\">\n<span>Returns Process</span><b></b>\n</h3>\n<p dir=\"ltr\"><span>Items sent to us for return or exchange must be accompanied by a Return Merchandise Authorization. Any return without an RMA number assigned will not be refunded.</span><b></b></p>\n<p dir=\"ltr\"><span>If a product is defective, damaged in transit or not what you ordered, then we will provide a return shipping label. Once the product has been received back, we will send out a replacement or process a refund.</span><b></b></p>\n<p dir=\"ltr\"><span>If a product has to be returned for any other reason, we will still accept returns up to 14 days after receipt, however the customer will be responsible for return shipping and the product may be subject to a restocking fee depending on manufacturer or supplier policies.</span><b></b></p>\n<h3 dir=\"ltr\">\n<span>Not Eligible For Returns</span><b></b>\n</h3>\n<p dir=\"ltr\"><span>Some other items are not eligible for return for any reason other than factory defects or damage during shipping.</span><b></b></p>\n<p dir=\"ltr\"><span>These items include, but are not limited to:</span><b></b></p>\n<ul>\n<li dir=\"ltr\"><span>Wheels and/or tires that have been mounted.</span></li>\n<li dir=\"ltr\">Any opened electrical items such as programmers, brake controllers, or GPS equipment.</li>\n<li dir=\"ltr\">Special order or custom painted items.</li>\n<li dir=\"ltr\">Closeout or scratch and dent items.</li>\n<li dir=\"ltr\">Gift cards.</li>\n</ul>"
+ },
+ {
+  "handle": "buckeye",
+  "title": "Buckeye",
+  "updatedAt": "2025-09-18T19:47:15Z",
+  "kind": "brand",
+  "brand": "buckeye"
+ },
+ {
+  "handle": "rock-solid-cargo",
+  "title": "Rock Solid Cargo",
+  "updatedAt": "2025-09-18T19:53:58Z",
+  "kind": "brand",
+  "brand": "rock solid cargo"
+ },
+ {
+  "handle": "sundowner",
+  "title": "Sundowner",
+  "updatedAt": "2025-09-18T19:47:15Z",
+  "kind": "brand",
+  "brand": "sundowner"
+ },
+ {
+  "handle": "distribution-center",
+  "title": "Distribution Center",
+  "updatedAt": "2026-11-12T11:56:01Z",
+  "kind": "location",
+  "bodyHtml": "",
+  "location": {
+   "id": "mc-kinney-texas",
+   "name": "Distribution Center",
+   "subheading": "Welcome to the Stryker Dealership Group Distribution Center!",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/michigan.webp?v=1704456513",
+    "width": 739,
+    "height": 387
+   },
+   "phone": "(602) 641-8777",
+   "email": "Dean@strykertrailers.com",
+   "hours": {
+    "weekdays": "Weekdays 9 AM–5:30 PM",
+    "weekend": "Saturday 9 AM–1 PM"
+   },
+   "collection": "princeton-tx",
+   "active": true,
+   "reviews": []
+  }
+ },
+ {
+  "handle": "arizona-trailers",
+  "title": "Arizona Trailers",
+  "updatedAt": "2025-12-30T12:08:24Z",
+  "kind": "location",
+  "bodyHtml": "<p><meta charset=\"utf-8\"><strong data-start=\"52\" data-end=\"130\">Same old Arizona Trailers—now proudly run by the Stryker Dealership Group.</strong> Your trusted local brand remains right here where it’s always been, keeping the familiar name and service you know, now backed by Stryker’s expanded support and resources.</p>",
+  "location": {
+   "id": "eloy-az",
+   "name": "Eloy, Arizona",
+   "subheading": "Welcome to Arizona Trailers by Stryker Dealership Group in Eloy, Arizona!",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/arizona-trailers-banner_0c8c997a-0ebf-46b5-82ad-28f801051d66.jpg?v=1764882909",
+    "width": 1920,
+    "height": 600
+   },
+   "address": "226 S Sunshine Blvd, Eloy, AZ 85131",
+   "phone": "(602) 641-8777",
+   "email": "Kellen@strykertrailers.com",
+   "hours": {
+    "weekdays": "Weekdays: 8:30 AM - 5:00 PM",
+    "weekend": "Sat: 9 AM - 1 PM | Sun: Closed"
+   },
+   "maps": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=226+S+Sunshine+Blvd,+Eloy,+AZ+85131",
+    "apple": "https://maps.apple.com/?daddr=226+S+Sunshine+Blvd,+Eloy,+AZ+85131"
+   },
+   "mapEmbed": "https://maps.google.com/maps?width=600&height=450&hl=en&q=226%20S%20Sunshine%20Blvd,%20Eloy,%20AZ%2085131&t=&z=15&ie=UTF8&iwloc=B&output=embed",
+   "social": {
+    "instagram": "https://www.instagram.com/arizona.trailers/"
+   },
+   "collection": "arizona",
+   "active": true,
+   "reviews": []
+  }
+ },
+ {
+  "handle": "kansas-city-missouri",
+  "title": "Kansas City, Missouri",
+  "updatedAt": "2025-12-30T12:08:24Z",
+  "kind": "location",
+  "bodyHtml": "<p><meta charset=\"utf-8\"><strong data-start=\"52\" data-end=\"130\">Same old Trailer Town—now proudly run by the Stryker Dealership Group.</strong> Your trusted local brand remains right here where it’s always been, keeping the familiar name and service you know, now backed by Stryker’s expanded support and resources.</p>",
+  "location": {
+   "id": "kansas-city-missouri",
+   "name": "Kansas City, Missouri",
+   "subheading": "Welcome to Trailer Town by Stryker Dealership Group in Kansas City, Missouri!",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/trailer_town_splash_1.jpg?v=1766432463",
+    "width": 1920,
+    "height": 600
+   },
+   "address": "7762 SE Haynesville Rd, Holt, MO 64048",
+   "phone": "(816) 890 - 9111",
+   "email": "Barb@strykertrailers.com",
+   "hours": {
+    "weekdays": "Weekdays: 8:00 AM - 5:00 PM",
+    "weekend": "Closed"
+   },
+   "maps": {
+    "google": "https://maps.app.goo.gl/D8xkspGP8ykRU8U3A"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d504415.51587329124!2d-94.70276358579507!3d39.343213154203774!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87c1b7aaa64cda1f%3A0xdae1863b89dbf245!2sTrailer%20Town%20Sales!5e0!3m2!1sen!2sus!4v1766430322693!5m2!1sen!2sus",
+   "active": false,
+   "reviews": []
+  }
+ },
+ {
+  "handle": "vienna-missouri",
+  "title": "Vienna, Missouri",
+  "updatedAt": "2026-06-19T17:07:09Z",
+  "kind": "location",
+  "bodyHtml": "<p><meta charset=\"utf-8\"><strong>Stryker Dealership Group.</strong> Your trusted local brand remains right here where it’s always been, keeping the familiar name and service you know, now backed by Stryker’s expanded support and resources.</p>",
+  "location": {
+   "id": "vienna-missouri",
+   "name": "Vienna, Missouri",
+   "subheading": "Your Premium Trailer Destination",
+   "banner": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/florida-new-location-banner-no-overlay.png?v=1745841921",
+    "width": 1920,
+    "height": 483
+   },
+   "address": "1213 Hwy 63 N Vienna, Missouri 65582",
+   "phone": "(602) 641-8777",
+   "email": "Elizabeth@strykertrailers.com",
+   "maps": {
+    "google": "https://www.google.com/maps/dir//263+County+Road+44050,+Powderly,+TX/@33.8055969,-95.562599,13z/data=!4m9!4m8!1m0!1m5!1m1!1s0x864af0ffbdce1a1d:0x89330bed92bc5309!2m2!1d-95.5213995!2d33.8056037!3e0?entry=ttu",
+    "apple": "https://maps.apple.com/?address=263%20County%20Road%2044050,%20Powderly,%20TX%20%2075473,%20United%20States&ll=33.805389,-95.521341&q=263%20County%20Road%2044050&t=m"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105364.2651426595!2d-91.91402104730814!3d38.17069033610532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87db0f40ed8b4cf1%3A0xd598b5ff7578b144!2sStryker%20Trailers!5e0!3m2!1sen!2sus!4v1752761662018!5m2!1sen!2sus",
+   "active": false,
+   "reviews": []
+  }
+ },
+ {
+  "handle": "seminole-tx-sun-city",
+  "title": "Seminole, TX - Sun City",
+  "updatedAt": "2026-06-19T17:11:46Z",
+  "kind": "location",
+  "bodyHtml": "<p><meta charset=\"utf-8\"><strong>Same old Seminole, TX - Sun City — now proudly partnered with the Stryker Dealership Group.</strong> Your trusted local brand remains right here where it’s always been, keeping the familiar name and service you know, now backed by Stryker’s expanded support and resources.</p>",
+  "location": {
+   "id": "sun-city-trailers-seminole-tx",
+   "name": "Sun City Trailers - Seminole, TX",
+   "address": "173 Co Rd 315, Seminole, TX 79360",
+   "phone": "(806) 500-2224",
+   "hours": {
+    "weekdays": "Mon - Fri 8AM-5PM",
+    "weekend": "Saturday 8 AM–2 PM | Sunday Closed"
+   },
+   "maps": {
+    "google": "https://maps.app.goo.gl/sL2C5m4QAMUXawEn8"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3356.9244881176714!2d-102.7768134!3d32.714634200000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86fc61c06b35cc8d%3A0xab009a7f524afabc!2sSun%20City%20Trailer%20Sales%20(Seminole%2C%20TX)!5e0!3m2!1sen!2sus!4v1777045400446!5m2!1sen!2sus",
+   "active": false,
+   "reviews": []
+  }
+ },
+ {
+  "handle": "springdale-ar-sun-city",
+  "title": "Springdale, AR - Sun City",
+  "updatedAt": "2026-06-19T17:12:59Z",
+  "kind": "location",
+  "bodyHtml": "<p><meta charset=\"utf-8\"><strong>Same old Seminole, TX - Sun City — now proudly partnered with the Stryker Dealership Group.</strong> Your trusted local brand remains right here where it’s always been, keeping the familiar name and service you know, now backed by Stryker’s expanded support and resources.</p>",
+  "location": {
+   "id": "sun-city-trailers-springdale-ar",
+   "name": "Sun City Trailers - Springdale, AR",
+   "address": "16593 E Hwy 412, Springdale, AR 72764",
+   "phone": "(479) 448-6442",
+   "hours": {
+    "weekdays": "Mon-Fri 8 AM–5 PM",
+    "weekend": "Sat 8 AM–2PM | Sun Closed"
+   },
+   "maps": {
+    "google": "https://maps.app.goo.gl/t8B7x5HBs61F7xBH8"
+   },
+   "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4395.720097140323!2d-94.06663960520767!3d36.15947120136738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87c91396fefef2a9%3A0xee068e5f609ce225!2sSun%20City%20Trailer%20Sales%20(Springdale%2C%20AR)!5e1!3m2!1sen!2sus!4v1778870738327!5m2!1sen!2sus",
+   "active": false,
+   "reviews": []
+  }
+ }
+]

@@ -21,10 +21,13 @@ export function InventorySlider({ dealer, title, href, units }: { dealer: Dealer
   );
 }
 
-/** "Brands We Carry": logos of the brands found on the hub's models, in the order they appear. */
-export function BrandsWeCarry({ dealer, models }: { dealer: DealerConfig; models: Model[] }) {
-  const seen = [...new Set(models.map((m) => m.brand?.trim().toLowerCase()).filter(Boolean))];
-  const brands = seen.flatMap((b) => dealer.brands.filter((x) => x.name.toLowerCase() === b));
+/**
+ * "Brands We Carry": logos of the brands found on the hub's models, in the order they appear,
+ * or every brand the dealer carries when no models are given (location pages).
+ */
+export function BrandsWeCarry({ dealer, models }: { dealer: DealerConfig; models?: Model[] }) {
+  const seen = models && [...new Set(models.map((m) => m.brand?.trim().toLowerCase()).filter(Boolean))];
+  const brands = seen ? seen.flatMap((b) => dealer.brands.filter((x) => x.name.toLowerCase() === b)) : dealer.brands;
   if (brands.length === 0) return null;
   const { brandsHeading, brandsText } = dealer.hubBlocks;
   return (

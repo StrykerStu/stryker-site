@@ -61,7 +61,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const { dealer } = data;
   if (data.kind === "hub") {
     return {
-      title: `${data.mc.title} | ${dealer.name}`,
+      title: data.mc.title,
       description: `Explore ${data.mc.title.toLowerCase()} at ${dealer.name}: ${data.sections.map((s) => s.title).join(", ")}.`,
       alternates: { canonical: `/collections/${data.mc.handle}` },
     };
@@ -74,7 +74,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     ? `Shop ${listing.total} ${title.replace(/ inventory$/i, "").toLowerCase()} in stock and on order at ${dealer.name}.`
     : `Build and price ${listing.total} ${title.toLowerCase()} at ${dealer.name}. Compare specs and list prices, then get a quote.`);
   return {
-    title: seo?.title ?? `${title} | ${dealer.name}`,
+    title: seo?.title ? { absolute: seo.title } : title, // the layout adds " | dealer"
     description,
     alternates: { canonical: `${data.base.path}${page}` },
     // Filtered views stay usable and linkable but out of search results; the plain pages are indexed.

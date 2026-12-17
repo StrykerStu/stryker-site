@@ -167,3 +167,56 @@ export interface ModelCollection {
   /** Hub: the matching inventory collection, for the inventory slider. */
   inventoryCollection?: string;
 }
+
+/** A lot's public details for its location page (live metaobject `locations_details`). */
+export interface LocationInfo {
+  /** Metaobject handle. */
+  id: string;
+  name: string;
+  subheading?: string;
+  banner?: { url: string; width: number; height: number };
+  address?: string;
+  phone?: string;
+  email?: string;
+  hours?: { weekdays?: string; weekend?: string };
+  maps?: { google?: string; apple?: string };
+  /** Google Maps embed URL for the "Visit Us Today" map. */
+  mapEmbed?: string;
+  social?: { facebook?: string; instagram?: string };
+  /** Short rich text under the contact details. */
+  detailsHtml?: string;
+  reviews: { name: string; text: string }[];
+  /** Inventory collection for this lot (only when it is one of ours). */
+  collection?: string;
+  /** In the live "Locations" list; other location pages stay reachable by URL. */
+  active: boolean;
+  /** Only in the locations list: the lot's own page. */
+  page?: string;
+}
+
+/**
+ * A page at /pages/{handle}. Content is copied from Shopify; HTML is sanitized when rendered.
+ * - location: one lot (live templates `location-new`, `location`, `location-distribution-center`)
+ * - locations: the lots list with the map (live `locations`)
+ * - brand: a brand's models across the model grids (live `brand-landing-page`); `brand` is the lowercase brand name to match
+ * - content: title and body only
+ */
+export type SitePage = {
+  handle: string;
+  title: string;
+  updatedAt: string;
+  seo?: { title?: string; description?: string };
+} & (
+  | { kind: "location"; bodyHtml: string; location: LocationInfo }
+  | { kind: "locations"; subtitle: string; locations: LocationInfo[]; offices: { title: string; address?: string; phone?: string; maps?: { google?: string; apple?: string } }[] }
+  | { kind: "brand"; brand: string }
+  | { kind: "content"; bodyHtml: string }
+);
+
+/** A store policy at /policies/{handle}. */
+export interface Policy {
+  handle: string;
+  title: string;
+  bodyHtml: string;
+  updatedAt: string;
+}

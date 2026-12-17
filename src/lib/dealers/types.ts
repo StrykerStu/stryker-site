@@ -34,6 +34,24 @@ export interface ServiceBox {
   button?: { label: string; href: string };
 }
 
+export interface ImageRef {
+  src: string;
+  width: number;
+  height: number;
+}
+
+/** The blocks every location page shares (live template `page.location-new`). */
+export interface LocationPageConfig {
+  inventoryHeading: string;
+  service: { heading: string; text: string; listTitle: string; items: { title: string; icon: ImageRef }[]; image: ImageRef };
+  financing: { heading: string; text: string; button: { label: string; href: string }; note: string; image: ImageRef };
+  /** Lender logos under the financing block; `name` is the alt text. */
+  lenders: (ImageRef & { name?: string })[];
+  reviews: { heading: string; subheading: string };
+  visitHeading: string;
+  careers: { heading: string; text: string; button: { label: string; href: string } };
+}
+
 export interface MenuLink {
   title: string;
   url: string;
@@ -156,6 +174,8 @@ export interface DealerConfig {
     locationsHeading: string;
     locationsMap?: { src: string; width: number; height: number; alt: string };
   };
+  /** Shared blocks on /pages/{location} pages. */
+  locationPage: LocationPageConfig;
   /** Filters on model listings (live: Pull Type, Brand, Model, Axle Capacity, Length). */
   modelFacets: ModelFacetConfig[];
   /** Units per listing page (live: 12). */

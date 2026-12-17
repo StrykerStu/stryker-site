@@ -20,3 +20,11 @@ description's `h3` / `dt` / `dd` spec layout. Only 5 have a price file here, so 
 `stryker/build-price/<key>.json`: the live theme's retail price files (`assets/build-price-<key>.json`) for those
 models, copied through `BUILD_PRICE_FIELDS`, with Dexter/Apex removed. The key is the first three SKU parts,
 lowercased. No cost fields exist in these files; dealer-cost catalogs are never used.
+
+`stryker/pages.json`: published Shopify pages copied read-only on 2026-12-17 for the page types built so far:
+13 location pages (with their `locations_details` metaobject: address, phone, email, hours, map links, Google map
+embed, reviews, and the lot's inventory collection when it is one of ours), the locations list, 18 brand pages
+(title and the brand name to match on models) and the return policy. Placeholder social links
+(`https://facebook.com`) were left out. `active` marks the four lots in the live Locations list.
+
+`stryker/policies.json`: the five store policies (privacy, terms, refund, shipping, contact) from `shop.shopPolicies`.

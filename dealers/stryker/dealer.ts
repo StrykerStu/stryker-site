@@ -33,7 +33,7 @@ const stryker: DealerConfig = {
     },
     {
       id: "princeton-tx", aliases: ["Distribution Center", "Princeton, TX"], name: "Distribution Center", city: "Princeton", state: "TX",
-      phone: "(602) 641-8777", collection: "princeton-tx", email: "Dean@strykertrailers.com", page: "/collections/princeton-tx",
+      phone: "(602) 641-8777", collection: "princeton-tx", email: "Dean@strykertrailers.com", page: "/pages/distribution-center",
       hours: { weekdays: "Weekdays 9 AM–5:30 PM", weekend: "Saturday 9 AM–1 PM" },
     },
     {
@@ -190,6 +190,46 @@ const stryker: DealerConfig = {
     ],
     locationsHeading: "Locations",
     locationsMap: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/stryker-locations-map-2026-10.png?v=1794483532", width: 1140, height: 914, alt: "Map of Stryker Dealership Group locations" },
+  },
+  // Live template `page.location-new` (theme v1.95), read 2026-12-17.
+  locationPage: {
+    inventoryHeading: "Browse Inventory",
+    service: {
+      heading: "Expert Trailer Service",
+      text: "Our service department is fully equipped to handle all your trailer maintenance and repair needs. We prioritize safety and ensure your trailer remains in peak condition for every journey.",
+      listTitle: "Our Services Include:",
+      // Metaobjects `title_and_icon_section`, in the live order (title, descending).
+      items: [
+        { title: "Routine Maintenance", icon: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Button_container.png?v=1745833287", width: 48, height: 49 } },
+        { title: "Electrical System Repairs", icon: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/electrical_46230e75-3237-47c5-a470-6c8494596ec4.svg?v=1745911331", width: 48, height: 49 } },
+        { title: "Custom Trailer Modifications", icon: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/trailer_60c52235-782c-4c08-8a5a-4f2c42274b44.svg?v=1745911201", width: 48, height: 49 } },
+        { title: "Brake & Axle Repair", icon: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/breake_72b1f711-2145-4b1d-9890-ca22a9cbe207.svg?v=1745911353", width: 48, height: 49 } },
+        { title: "And More!", icon: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/add-more.svg?v=1745911255", width: 48, height: 48 } },
+      ],
+      image: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/heavy-duty-equipment-gn_55f2732b-7a56-4f5f-b956-e270e93c689b.png?v=1764945499", width: 1600, height: 1200 },
+    },
+    financing: {
+      heading: "Flexible Financing",
+      text: "We offer competitive financing options tailored to your budget. Our finance experts work with you to find the best solutions, making it easier for you to drive away with confidence.",
+      button: { label: "Get Pre-Approved", href: "/pages/pre-approval" },
+      note: "We'll run a soft credit inquiry that has zero credit impact.",
+      image: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/baa05f349057851108178cae3ae6b9c22c72da43.png?v=1745836822", width: 793, height: 595 },
+    },
+    lenders: [
+      { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/505bf69e96d49d242a525a3412512d52f4750a34.png?v=1745837006", width: 250, height: 250 },
+      { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b667cd56d6b1a000e990de3030568b8e6b3296da.png?v=1745837021", width: 715, height: 140, name: "ClickLease" },
+      { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/33aab5d16eb306a26fd4fe51c0770c04163b6f7a.png?v=1745837042", width: 2500, height: 1317, name: "Octane" },
+      { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/synchrony-logo-rgb-pos.png?v=1705061198", width: 9423, height: 2008, name: "Synchrony" },
+      { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b0c691fc324c9350f6596d1038bc4801ca1021b8.png?v=1745837083", width: 640, height: 288, name: "Sheffield Financial" },
+      { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/824640c5a42a31e2e90e71a2cd676eda69711ba4.png?v=1745837096", width: 411, height: 225, name: "Campus USA Credit Union" },
+    ],
+    reviews: { heading: "Customer Reviews", subheading: "See what our happy customers have to say about their experience at Stryker Dealership Group!" },
+    visitHeading: "Visit Us Today",
+    careers: {
+      heading: "Careers at Stryker Dealership Group",
+      text: "Join our dynamic team! At Stryker Dealership Group, we value talent, dedication, and a passion for excellence. We’re always looking for motivated individuals to contribute to our success in trailer sales, service, and customer care.",
+      button: { label: "Careers", href: "/pages/job-board" },
+    },
   },
   unitsPerPage: 12,
   financing: undefined, // monthly payment comes per unit from PRO (desc_finance), not computed here
