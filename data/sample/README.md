@@ -14,9 +14,10 @@ The PRO export replaces this file.
 inventory collection (only when it names one of our inventory collections), and Product Details parsed from the
 description's `h3` / `dt` / `dd` spec layout. Only 5 have a price file here, so the rest show specs and the quote form.
 
-`stryker/model-collections.json`: 23 model listings (grids and hubs) with their models in the collection's own order
+`stryker/model-collections.json`: 26 model listings (grids and hubs) with their models in the collection's own order
 (active models only), cross links, tile images and, for hubs, the child grids from the live "Bold Grid" menu.
-`heavy-duty-car-hauler` (a home page category) was added by hand from Shopify on 2026-12-17, not by the exporter.
+`heavy-duty-car-hauler` (a home page category) was added by hand from Shopify on 2026-12-17, not by the exporter. The three roll off listings (`roll-off`,
+`roll-off-builds`, `roll-off-base-trailers`) come from the roll off exporter, active models only.
 
 `stryker/build-price/<key>.json`: the live theme's retail price files (`assets/build-price-<key>.json`) for those
 models, copied through `BUILD_PRICE_FIELDS`, with Dexter/Apex removed. The key is the first three SKU parts,
@@ -32,3 +33,8 @@ redirects. Section text for these comes from the live templates' settings. Place
 (`https://facebook.com`) were left out. `active` marks the four lots in the live Locations list.
 
 `stryker/policies.json`: the five store policies (privacy, terms, refund, shipping, contact) from `shop.shopPolicies`.
+
+`stryker/package-parts.json`: the 9 "Build to Order" products the live roll off package templates name (trailers per
+hitch and bins), with their selling and compare-at prices. Their price files are in `build-price/` (same whitelist),
+and the three package models in `models.json` carry a `package` setting (hitches, bin, most bins, bin note) copied
+from the live templates (`product.build-package*.json`). Copied read-only from Shopify on 2026-12-17.

@@ -1,0 +1,449 @@
+{
+ "model": "RDZ",
+ "code": "RDZ",
+ "pull": "BP",
+ "name": "Horizon RDZ Bumper Pull Roll Off Trailer",
+ "title": "ROLL OFF DUMP TRAILER HORIZON",
+ "category": "Roll Off",
+ "priceBook": "2026-09-28",
+ "variants": [
+  {
+   "sku": "HZN-RDZ-BP-14",
+   "length": 14,
+   "col": 0,
+   "name": "RDZ 14' X 61\" X 30\" BP ROLL OFF TRAILER",
+   "axleCount": 2,
+   "axleRating": 7,
+   "price": 13241
+  },
+  {
+   "sku": "HZN-RDZ-BP-16",
+   "length": 16,
+   "col": 0,
+   "name": "RDZ 16' X 61\" X 30\" BP ROLL OFF TRAILER",
+   "axleCount": 2,
+   "axleRating": 7,
+   "price": 13612
+  }
+ ],
+ "options": [
+  {
+   "desc": "2' Extension Bars",
+   "section": "ACCESSORIES",
+   "col": -1,
+   "price": 1159
+  },
+  {
+   "desc": "Adjustable Rails (14'-16' Roll Off Bin)",
+   "section": "ACCESSORIES",
+   "col": -1,
+   "price": 489
+  },
+  {
+   "id": "RDZ-103",
+   "desc": "12k Ram 2 Speed Jack",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 307
+  },
+  {
+   "id": "RDZ-105",
+   "desc": "12k Hydraulic Jack",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 915
+  },
+  {
+   "id": "RDZ-705",
+   "desc": "Bracket For Electric Tarp Kit BP (contains pair of fender brackets)",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 768
+  },
+  {
+   "id": "RDZ-117",
+   "desc": "12k Hydraulic Jacks w/ Low Temperature Hydraulic Oil",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 971
+  },
+  {
+   "id": "RDZ-613",
+   "desc": "10\" I-Beam (15 lbs/ft) Frame Upgrade",
+   "section": "CHASSIS",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 18.1584
+  },
+  {
+   "id": "RDZ-703",
+   "desc": "Electric Tarp Kit 14', 16' Dump",
+   "section": "DUMP",
+   "col": -1,
+   "price": 2081
+  },
+  {
+   "id": "509-005",
+   "desc": "Tuff Wireless 2 Button Remote (Hoist or Telescopic)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 799
+  },
+  {
+   "id": "509-017",
+   "desc": "Tuff Wireless 2 Button Remote (Hoist - Hydraulic Jacks)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 799
+  },
+  {
+   "id": "509-020",
+   "desc": "Tuff Wireless 4 Button Remote (Hoist - Winch)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 971
+  },
+  {
+   "id": "509-007",
+   "desc": "Tuff Wireless 4 Button Remote (Hoist - Hydraulic Jacks - Winch)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 971
+  },
+  {
+   "id": "509-014",
+   "desc": "Tuff Wireless 4 Button Remote (Telescopic - Hydraulic Jacks)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 971
+  },
+  {
+   "id": "509-021",
+   "desc": "Tuff Wireless 4 Button Remote (Telescopic - Winch) 8 BUTTON REMOTE *6 BUTTONS OPERATIONAL ON FOLLOWING OPTIONS*",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 971
+  },
+  {
+   "id": "509-025",
+   "desc": "Tuff Wireless 8 Button Remote (Hoist - Winch - Tarp)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 1418
+  },
+  {
+   "id": "509-023",
+   "desc": "Tuff Wireless 8 Button Remote (Hoist - Hydraulic Jacks - Winch - Tarp)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 1418
+  },
+  {
+   "id": "509-008",
+   "desc": "Tuff Wireless 8 Button Remote (Telescopic - Winch - Tarp)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 1418
+  },
+  {
+   "id": "509-024",
+   "desc": "Tuff Wireless 8 Button Remote (Telescopic - Hydraulic Jacks - Winch)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 1418
+  },
+  {
+   "id": "509-027",
+   "desc": "Tuff Wireless 8 Button Remote (Telescopic - Hydraulic Jacks - Tarp) 8 BUTTON REMOTE *ALL BUTTONS OPERATIONAL ON FOLLOWING OPTION*",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 1418
+  },
+  {
+   "id": "509-022",
+   "desc": "Tuff Wireless 8 Button Remote (Telescopic - Hydraulic Jacks - Winch - Tarp)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 1418
+  },
+  {
+   "id": "RDZ-516",
+   "desc": "Telescopic Cylinder 14' Dump",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 852
+  },
+  {
+   "id": "RDZ-517",
+   "desc": "Telescopic Cylinder 16' Dump",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 1159
+  },
+  {
+   "id": "504-007",
+   "desc": "17.5k Synthetic Rope Upgrade",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 696
+  },
+  {
+   "id": "504-008",
+   "desc": "20k Steel Cable Winchmax Winch Upgrade",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 696
+  },
+  {
+   "id": "504-009",
+   "desc": "20k Synthetic Rope Upgrade",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 1250
+  },
+  {
+   "id": "509-029",
+   "desc": "8 Ton Snatch Block w/ 6\" Sheave",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 258
+  },
+  {
+   "id": "509-028",
+   "desc": "Low Temperature Hydraulic Oil",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 53
+  },
+  {
+   "id": "501-004",
+   "desc": "ST235/85R16 14 Ply Tires Singles (4,400 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "7K AXLE TIRE UPGRADE OPTION:",
+   "col": -1,
+   "price": 251
+  },
+  {
+   "id": "501-018",
+   "desc": "Aluminum Rims w/ ST235/80R16 10 Ply Tires (3,520 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "7K AXLE ALUMINUM WHEELS OPTIONS:",
+   "col": -1,
+   "price": 1076
+  },
+  {
+   "id": "501-036",
+   "desc": "Aluminum Rims w/ ST235/85R16 14 Ply Tires (4,400 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "7K AXLE ALUMINUM WHEELS OPTIONS:",
+   "col": -1,
+   "price": 1327
+  },
+  {
+   "id": "501-005",
+   "desc": "ST235/80R16 10 Ply Tire Single (3,520 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "7K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 210
+  },
+  {
+   "id": "501-006",
+   "desc": "ST235/85R16 14 Ply Tire Single (4,400 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "7K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 272
+  },
+  {
+   "id": "501-020",
+   "desc": "Aluminum Rims w/ ST235/80R16 10 Ply Tire (3,520 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "7K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 482
+  },
+  {
+   "id": "501-021",
+   "desc": "Aluminum Rims w/ ST235/85R16 14 Ply Tire (4,400 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "7K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "RDZ-A02",
+   "desc": "2 - 8k Electric Brake Oil Bath Spring Axles **(10\" I-Beam (15 LBS/FT) Frame Upgrade / 16\"-14 PLY Tires Included)**",
+   "section": "RUNNING GEAR",
+   "group": "8K TANDEM AXLE UPGRADE OPTION: (17,000 lbs GVWR)",
+   "col": -1,
+   "price": 2312
+  },
+  {
+   "id": "501-007",
+   "desc": "ST235/75R17.5 18 Ply Tires Super Singles (6,005 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "8K AXLES TIRE UPGRADE OPTION:",
+   "col": -1,
+   "price": 922
+  },
+  {
+   "id": "501-006",
+   "desc": "ST235/85R16 14 Ply Tire Single (4,400 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "8K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 272
+  },
+  {
+   "id": "501-008",
+   "desc": "ST235/75R17.5 18 Ply Tire Super Single (6,005 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "8K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 433
+  },
+  {
+   "id": "RDZ-805",
+   "desc": "14ft Zinc Primer Undercoat",
+   "section": "FINISH",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "RDZ-806",
+   "desc": "16ft Zinc Primer Undercoat",
+   "section": "FINISH",
+   "col": -1,
+   "price": 810
+  }
+ ],
+ "standard": [
+  [
+   "WEIGHT RATINGS",
+   "GVWR",
+   "15,200 lbs ATTENTION! PRIOR TO OPERATING THE TRAILER YOU MUST CONFIRM THE COMBINED DRY 1. Weigh the empty trailer & roll off unit. 2. Deduct the combined weight from the maximum allowable loaded trailer weight (GVWR) (check VIN/SERIAL NO. tag)."
+  ],
+  [
+   "TONGUE",
+   "TONGUE",
+   "Neckboss 10\" Tapered Engineered I-Beam"
+  ],
+  [
+   "TONGUE",
+   "TOOLBOX",
+   "Mega Lockable Toolbox Houses Battery & Pump"
+  ],
+  [
+   "TONGUE",
+   "COUPLER",
+   "Adjustable Auto Latch 2-5/16\" BP Coupler (17,000 lbs)"
+  ],
+  [
+   "TONGUE",
+   "JACK",
+   "1 Side Wind Spring Loaded Drop Jack Leg (12,000 lbs)"
+  ],
+  [
+   "TONGUE",
+   "SAFETY CHAINS",
+   "3/8\" Grade 70 Safety Chain w/Clevis Hook (2 each)"
+  ],
+  [
+   "TONGUE",
+   "SPARE",
+   "Weld On Spare Tire Mount"
+  ],
+  [
+   "CHASSIS",
+   "MAIN FRAME",
+   "10\" I-Beam (12 lbs/ft)"
+  ],
+  [
+   "CHASSIS",
+   "SIDES",
+   "Side Step On Both Sides"
+  ],
+  [
+   "DECK",
+   "FRAME",
+   "2\" x 4\" x 7ga. Tubing Bed Frame"
+  ],
+  [
+   "DECK",
+   "CROSSMEMBERS",
+   "2\" x 4\" x 7ga. Crossmembers"
+  ],
+  [
+   "DECK",
+   "SIDES",
+   "3\" x 4\" x 1/4\" Angle Iron"
+  ],
+  [
+   "DECK",
+   "BOTTOM RAIL DECK WIDTH",
+   "61\""
+  ],
+  [
+   "LIFT SYSTEM",
+   "HOIST 14', 16' Deck",
+   "6\" x 21\" Single Push Cylinder Hoist 20,000 lbs"
+  ],
+  [
+   "LIFT SYSTEM",
+   "KTI 12V HYDRAULIC PUMP",
+   "2 Button Hydraulic - Power Up / Power Down"
+  ],
+  [
+   "LIFT SYSTEM",
+   "WINCH",
+   "17.5k Steel Cable Winchmax Winch"
+  ],
+  [
+   "RUNNING GEAR",
+   "TIRES",
+   "ST235/80R16 10 Ply Tires Single (3,520 lbs)"
+  ],
+  [
+   "RUNNING GEAR",
+   "RIMS",
+   "16\" Black Mod Wheels"
+  ],
+  [
+   "RUNNING GEAR",
+   "AXLES",
+   "2 - 7k Electric Brake EZ Lube Spring Axles"
+  ],
+  [
+   "RUNNING GEAR",
+   "SUSPENSION",
+   "Spring"
+  ],
+  [
+   "ELECTRICAL AND LIGHTING",
+   "BATTERY",
+   "2 - Interstate 27 Deep Cycle Batteries"
+  ],
+  [
+   "ELECTRICAL AND LIGHTING",
+   "SOLAR",
+   "7.5 Watt Solar Panel"
+  ],
+  [
+   "ELECTRICAL AND LIGHTING",
+   "CHARGING SYSTEM",
+   "110V Integrated Trickle Charger"
+  ],
+  [
+   "ELECTRICAL AND LIGHTING",
+   "LIGHTS",
+   "DOT Approved Tecniq LED Lights"
+  ],
+  [
+   "FINISH",
+   "PAINT",
+   "6 Stage Powdercoat"
+  ]
+ ],
+ "colors": null
+}

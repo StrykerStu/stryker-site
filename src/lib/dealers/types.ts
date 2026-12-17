@@ -101,7 +101,7 @@ export interface Review {
 
 /** Labels and blocks on the inventory product page (live: product_form_block / glance_block settings). */
 export interface ProductPageConfig {
-  labels: { msrp: string; savings: string; yourPrice: string; closeoutPrice: string; taxNote: string; upgrades: string };
+  labels: { msrp: string; savings: string; yourPrice: string; closeoutPrice: string; taxNote: string; upgrades: string; /** Under the package builder total. */ packageNote?: string };
   /** "Price. Qualify. Reserve. All online." block; omit to hide. */
   priceQualifyReserve?: { heading: string; steps: string[]; portalTitle: string; options: string[] };
   reviews: { heading: string; subheading: string; items: Review[] };

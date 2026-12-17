@@ -140,11 +140,34 @@ export interface Model {
   details: SpecGroup[];
   images: UnitImage[];
   seo?: { title?: string; description?: string };
+  /** Package builder (live `build-package*` templates): a trailer per hitch plus matching bins. */
+  package?: ModelPackage;
+}
+
+/** A roll off package: one build-to-order trailer per hitch, plus 1 to `maxBins` bins built to the trailer's deck length. */
+export interface ModelPackage {
+  heading: string;
+  subheading: string;
+  /** Hitch choices in order; `part` is a PackagePart handle. */
+  trailers: { label: string; part: string }[];
+  bin?: string;
+  maxBins: number;
+  /** Shown under the bins step. */
+  binNote?: string;
+}
+
+/** A build-to-order part a package is built from (a Shopify product the live templates name), public prices only. */
+export interface PackagePart {
+  handle: string;
+  title: string;
+  /** Build-and-price file key. */
+  buildPrice: string;
+  variants: { sku: string; length: number; price: number; compareAtPrice?: number }[];
 }
 
 export const PUBLIC_MODEL_FIELDS = [
   "handle", "title", "brand", "model", "category", "pullType", "inventoryCollection", "leadFormRef",
-  "buildPrice", "template", "listedAt", "glances", "variants", "details", "images", "seo",
+  "buildPrice", "template", "listedAt", "glances", "variants", "details", "images", "seo", "package",
 ] as const satisfies readonly (keyof Model)[];
 
 /**

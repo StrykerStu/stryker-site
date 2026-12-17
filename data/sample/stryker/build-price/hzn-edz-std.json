@@ -1,0 +1,112 @@
+{
+ "model": "EDZ",
+ "code": "EDZ",
+ "pull": "STD",
+ "name": "Horizon EDZ Economy Roll Off Dumpster",
+ "title": "ECONOMIC DUMPSTER HORIZON",
+ "category": "Roll Off",
+ "priceBook": "2026-09-28",
+ "variants": [
+  {
+   "sku": "HZN-EDZ-STD-14",
+   "length": 14,
+   "col": 0,
+   "name": "EDZ 14' x 83\" (BED RAIL 60\") ROLL OFF DUMPSTER",
+   "price": 5718
+  },
+  {
+   "sku": "HZN-EDZ-STD-16",
+   "length": 16,
+   "col": 0,
+   "name": "EDZ 16' x 83\" (BED RAIL 60\") ROLL OFF DUMPSTER",
+   "price": 6096
+  }
+ ],
+ "options": [
+  {
+   "id": "EDZ-701",
+   "desc": "Manual Tarp Kit",
+   "section": "DUMP",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "EDZ-402",
+   "desc": "12\" Crossmember Spacing",
+   "section": "DUMP",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 18.1584
+  },
+  {
+   "id": "EDZ-801",
+   "desc": "Zinc Primer Undercoat",
+   "section": "FINISH",
+   "col": -1,
+   "price": 545
+  }
+ ],
+ "standard": [
+  [
+   "CHASSIS",
+   "MAIN FRAME",
+   "1,1/2\" x 3\" x 11ga. Tubing Bed Frame"
+  ],
+  [
+   "CHASSIS",
+   "CROSSMEMBERS",
+   "3\" Channel (3.50 lbs/ft) 16\" Spacing"
+  ],
+  [
+   "CHASSIS",
+   "FRONT",
+   "4\" Greasable Rollers / Heavy Duty D-Ring for Winch Attachment"
+  ],
+  [
+   "CHASSIS",
+   "REAR",
+   "6\" Greasable Rollers"
+  ],
+  [
+   "DUMP",
+   "SIDES",
+   "4' High, 10ga Reinforced Steel"
+  ],
+  [
+   "DUMP",
+   "TOP RAIL",
+   "3\" x 4\" x 11ga. Tubing"
+  ],
+  [
+   "DUMP",
+   "FLOORING",
+   "10ga. Steel Bed"
+  ],
+  [
+   "DUMP",
+   "GATE",
+   "1 Heavy Duty Rear Door"
+  ],
+  [
+   "DUMP",
+   "D-RINGS",
+   "4 D Rings Welded Inside Box"
+  ],
+  [
+   "DUMP",
+   "BOTTOM RAIL BED WIDTH",
+   "60\""
+  ],
+  [
+   "DUMP",
+   "TOP RAIL WIDTH",
+   "83\""
+  ],
+  [
+   "FINISH",
+   "PAINT",
+   "6 Stage Powdercoat"
+  ]
+ ],
+ "colors": null
+}

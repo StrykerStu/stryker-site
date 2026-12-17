@@ -4,7 +4,7 @@
  */
 import type { DealerConfig, Lot } from "@/lib/dealers/types";
 import type { BuildPriceFile } from "@/lib/build-price/types";
-import type { Model, ModelCollection, Policy, SitePage, Unit } from "./types";
+import type { Model, ModelCollection, ModelPackage, PackagePart, Policy, SitePage, Unit } from "./types";
 import strykerUnits from "../../../data/sample/stryker/units.json";
 import strykerModels from "../../../data/sample/stryker/models.json";
 import strykerModelCollections from "../../../data/sample/stryker/model-collections.json";
@@ -15,6 +15,16 @@ import bpHznHetBp from "../../../data/sample/stryker/build-price/hzn-het-bp.json
 import bpHznHetGn from "../../../data/sample/stryker/build-price/hzn-het-gn.json";
 import bpHznHz7Gn from "../../../data/sample/stryker/build-price/hzn-hz7-gn.json";
 import bpStrSctGn from "../../../data/sample/stryker/build-price/str-sct-gn.json";
+import bpHznEdzStd from "../../../data/sample/stryker/build-price/hzn-edz-std.json";
+import bpHznHdzStd from "../../../data/sample/stryker/build-price/hzn-hdz-std.json";
+import bpHznHrdGn from "../../../data/sample/stryker/build-price/hzn-hrd-gn.json";
+import bpHznHrdPh from "../../../data/sample/stryker/build-price/hzn-hrd-ph.json";
+import bpHznRdzBp from "../../../data/sample/stryker/build-price/hzn-rdz-bp.json";
+import bpHznRdzGn from "../../../data/sample/stryker/build-price/hzn-rdz-gn.json";
+import bpStrBinStd from "../../../data/sample/stryker/build-price/str-bin-std.json";
+import bpStrSr1Bp from "../../../data/sample/stryker/build-price/str-sr1-bp.json";
+import bpStrSr1Gn from "../../../data/sample/stryker/build-price/str-sr1-gn.json";
+import strykerPackageParts from "../../../data/sample/stryker/package-parts.json";
 
 const SAMPLE_UNITS: Record<string, Unit[]> = {
   stryker: (strykerUnits as Unit[]).map((u) => ({ ...u, title: scrubCopy(u.title), upgrades: scrubCopy(u.upgrades), description: scrubCopy(u.description), specs: scrubCopy(u.specs), glances: scrubCopy(u.glances) })),
@@ -32,7 +42,11 @@ const SAMPLE_POLICIES: Record<string, Policy[]> = {
   stryker: strykerPolicies as Policy[],
 };
 const SAMPLE_BUILD_PRICE: Record<string, Record<string, unknown>> = {
-  stryker: { "hzn-fhz-gn": bpHznFhzGn, "hzn-het-bp": bpHznHetBp, "hzn-het-gn": bpHznHetGn, "hzn-hz7-gn": bpHznHz7Gn, "str-sct-gn": bpStrSctGn },
+  stryker: { "hzn-fhz-gn": bpHznFhzGn, "hzn-het-bp": bpHznHetBp, "hzn-het-gn": bpHznHetGn, "hzn-hz7-gn": bpHznHz7Gn, "str-sct-gn": bpStrSctGn,
+    "hzn-edz-std": bpHznEdzStd, "hzn-hdz-std": bpHznHdzStd, "hzn-hrd-gn": bpHznHrdGn, "hzn-hrd-ph": bpHznHrdPh, "hzn-rdz-bp": bpHznRdzBp, "hzn-rdz-gn": bpHznRdzGn, "str-bin-std": bpStrBinStd, "str-sr1-bp": bpStrSr1Bp, "str-sr1-gn": bpStrSr1Gn },
+};
+const SAMPLE_PACKAGE_PARTS: Record<string, PackagePart[]> = {
+  stryker: strykerPackageParts as PackagePart[],
 };
 
 /**
@@ -84,6 +98,23 @@ export async function getBuildPrice(dealer: DealerConfig, key: string): Promise<
   return f ? scrubCopy(f as unknown as BuildPriceFile) : undefined;
 }
 
+/** A package's parts with their price files; parts without a price file are left out. */
+export async function getPackage(dealer: DealerConfig, pkg: ModelPackage) {
+  const parts = SAMPLE_PACKAGE_PARTS[dealer.id] ?? [];
+  const load = async (handle: string) => {
+    const part = parts.find((p) => p.handle === handle);
+    const file = part && (await getBuildPrice(dealer, part.buildPrice));
+    return part && file ? { part: scrubCopy(part), file } : undefined;
+  };
+  const trailers = (await Promise.all(pkg.trailers.map(async (t) => {
+    const x = await load(t.part);
+    return x ? { label: t.label, ...x } : undefined;
+  }))).filter((t) => t !== undefined);
+  const bin = pkg.bin ? await load(pkg.bin) : undefined;
+  return { trailers, bin };
+}
+export type LoadedPackage = Awaited<ReturnType<typeof getPackage>>;
+
 /** Units of a model when it has no inventory collection: same model code (first word) and pull type. */
 export async function getModelUnits(dealer: DealerConfig, model: Model): Promise<Unit[]> {
   const code = model.model?.split(/\s+/)[0]?.toLowerCase();
@@ -121,4 +152,4 @@ export async function getPolicies(dealer: DealerConfig): Promise<Policy[]> {
   return SAMPLE_POLICIES[dealer.id] ?? [];
 }
 
-export type { LocationInfo, Model, ModelCollection, Policy, SitePage, Unit } from "./types";
+export type { LocationInfo, Model, ModelCollection, ModelPackage, PackagePart, Policy, SitePage, Unit } from "./types";

@@ -1,0 +1,97 @@
+{
+ "model": "Stryker",
+ "code": "SR1GN",
+ "pull": "GN",
+ "name": "Stryker Gooseneck Roll Off Trailer",
+ "title": "STRYKER GOOSENECK ROLL OFF TRAILER",
+ "category": "Roll Off",
+ "priceBook": "2026-10-11",
+ "variants": [
+  {
+   "sku": "STR-SR1-GN-14-7K",
+   "length": 14,
+   "gvwr": "15,900 lb",
+   "axleLabel": "7K axles · scissor lift",
+   "col": 0,
+   "name": "14' Stryker Gooseneck Roll Off Base Trailer - (2) 7K Axles",
+   "axleCount": 2,
+   "axleRating": 7,
+   "price": 13295
+  },
+  {
+   "sku": "STR-SR1-GN-16-7K",
+   "length": 16,
+   "gvwr": "15,920 lb",
+   "axleLabel": "7K axles · scissor lift",
+   "col": 0,
+   "name": "16' Stryker Gooseneck Roll Off Base Trailer - (2) 7K Axles",
+   "axleCount": 2,
+   "axleRating": 7,
+   "price": 13995
+  },
+  {
+   "sku": "STR-SR1-GN-16-8KT",
+   "length": 16,
+   "gvwr": "18,000 lb",
+   "axleLabel": "8K axles · telescopic lift",
+   "col": 0,
+   "name": "16' Stryker Gooseneck Roll Off Base Trailer - (2) 8K Axles Telescopic Lift",
+   "axleCount": 2,
+   "axleRating": 8,
+   "price": 14995
+  },
+  {
+   "sku": "STR-SR1-GN-16-10KT",
+   "length": 16,
+   "gvwr": "25,000 lb",
+   "axleLabel": "10K axles · telescopic lift",
+   "col": 0,
+   "name": "16' Stryker Gooseneck Roll Off Base Trailer - (2) 10K Axles Telescopic Lift",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 17995
+  },
+  {
+   "sku": "STR-SR1-GN-20-10KT",
+   "length": 20,
+   "gvwr": "25,000 lb",
+   "axleLabel": "10K axles · telescopic lift",
+   "col": 0,
+   "name": "20' Stryker Gooseneck Roll Off Base Trailer - (2) 10K Axles Telescopic Lift",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 18995
+  }
+ ],
+ "options": [],
+ "standard": [
+  [
+   "CHASSIS",
+   "WIDTH",
+   "83\""
+  ],
+  [
+   "RUNNING GEAR",
+   "AXLES",
+   "(2) axles"
+  ],
+  [
+   "RUNNING GEAR",
+   "TIRES",
+   "14 ply (18 ply on 10K axles)"
+  ],
+  [
+   "FINISH",
+   "PAINT",
+   "Black powder coat"
+  ]
+ ],
+ "palette": [
+  [
+   "Black",
+   "#000000"
+  ]
+ ],
+ "colors": null,
+ "variantLabel": "Axles & lift"
+}

@@ -4117,7 +4117,23 @@
     "height": 750,
     "alt": "Horizon 20' HRD GN Roll off Bundle (2) 10k Axles + 3 Bins w/ 4' Walls - Roll Off Packages/20' Gooseneck - Stryker Dealership Group"
    }
-  ]
+  ],
+  "package": {
+   "heading": "Build your roll off package",
+   "subheading": "Pick your hitch and deck length, then the matching bins. Your package price updates as you go, and your build is attached to your quote.",
+   "trailers": [
+    {
+     "label": "Gooseneck",
+     "part": "horizon-hrd-gooseneck-heavy-duty-roll-off-trailer-build-to-order"
+    },
+    {
+     "label": "Pintle Hitch",
+     "part": "horizon-hrd-pintle-hitch-heavy-duty-roll-off-trailer-build-to-order"
+    }
+   ],
+   "bin": "horizon-hdz-heavy-duty-roll-off-dumpster-build-to-order",
+   "maxBins": 4
+  }
  },
  {
   "handle": "horizon-rdz-roll-off-package-15-2k-17-9k-gvwr-gooseneck",
@@ -4363,7 +4379,23 @@
     "height": 750,
     "alt": "Horizon 16' RDZ GN Roll off Bundle (2) 8k Axles + 3 Bins w/ 4' Walls - Roll Off Packages/16' Gooseneck - Stryker Dealership Group"
    }
-  ]
+  ],
+  "package": {
+   "heading": "Build your roll off package",
+   "subheading": "Pick your hitch and deck length, then the matching bins. Your package price updates as you go, and your build is attached to your quote.",
+   "trailers": [
+    {
+     "label": "Bumper Pull",
+     "part": "horizon-rdz-bumper-pull-roll-off-trailer-build-to-order"
+    },
+    {
+     "label": "Gooseneck",
+     "part": "horizon-rdz-gooseneck-roll-off-trailer-build-to-order"
+    }
+   ],
+   "bin": "horizon-edz-economy-roll-off-dumpster-build-to-order",
+   "maxBins": 4
+  }
  },
  {
   "handle": "horizon-fhz-gooseneck-flatbed",
@@ -8583,7 +8615,24 @@
     "height": 750,
     "alt": "Stryker Gooseneck Roll Off Package - Stryker Dealership Group"
    }
-  ]
+  ],
+  "package": {
+   "heading": "Build your roll off package",
+   "subheading": "Pick your hitch and deck length, then the matching bins. Your package price updates as you go, and your build is attached to your quote.",
+   "trailers": [
+    {
+     "label": "Gooseneck",
+     "part": "stryker-gooseneck-roll-off-trailer-build-to-order"
+    },
+    {
+     "label": "Bumper Pull",
+     "part": "stryker-bumper-pull-roll-off-trailer-build-to-order"
+    }
+   ],
+   "bin": "stryker-roll-off-bin-build-to-order",
+   "maxBins": 4,
+   "binNote": "Every Stryker bin has a 7 gauge steel floor, heavier than the 10 gauge floors common on roll off bins"
+  }
  },
  {
   "handle": "horizon-etz-equipment-tilt-trailer",
@@ -12292,7 +12341,8 @@
     "height": 1200,
     "alt": "Horizon HRD Gooseneck Roll Off Trailer - Stryker Dealership Group"
    }
-  ]
+  ],
+  "buildPrice": "hzn-hrd-gn"
  },
  {
   "handle": "dura-haul-bumper-pull-roll-off-package",

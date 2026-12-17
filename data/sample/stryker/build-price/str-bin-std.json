@@ -1,0 +1,118 @@
+{
+ "model": "Stryker",
+ "code": "SRBIN",
+ "pull": "STD",
+ "name": "Stryker Roll Off Bin",
+ "title": "STRYKER ROLL OFF BIN",
+ "category": "Roll Off",
+ "priceBook": "2026-10-11",
+ "variants": [
+  {
+   "sku": "STR-BIN-STD-14-4",
+   "length": 14,
+   "axleLabel": "4′ walls · 14 yd",
+   "col": 0,
+   "name": "14' Stryker Roll Off Bin - 4' Side Walls",
+   "price": 5000
+  },
+  {
+   "sku": "STR-BIN-STD-16-4",
+   "length": 16,
+   "axleLabel": "4′ walls · 16 yd",
+   "col": 0,
+   "name": "16' Stryker Roll Off Bin - 4' Side Walls",
+   "price": 5500
+  },
+  {
+   "sku": "STR-BIN-STD-16-6",
+   "length": 16,
+   "axleLabel": "6′ walls with tarp · 20 yd",
+   "col": 0,
+   "name": "16x6 20 Yard Stryker Roll Off Bin 6' Walls with Tarp",
+   "price": 6500
+  },
+  {
+   "sku": "STR-BIN-STD-20-4",
+   "length": 20,
+   "axleLabel": "4′ walls · 22 yd",
+   "col": 0,
+   "name": "20' Stryker Roll Off Bin - 4' Side Walls",
+   "price": 6000
+  },
+  {
+   "sku": "STR-BIN-STD-20-6",
+   "length": 20,
+   "axleLabel": "6′ walls with tarp · 30 yd",
+   "col": 0,
+   "name": "20x6 30 Yard Stryker Roll Off Bin 6' Walls with Tarp",
+   "price": 7500
+  }
+ ],
+ "options": [],
+ "standard": [
+  [
+   "DUMP",
+   "FLOORING",
+   "7 ga. steel"
+  ],
+  [
+   "DUMP",
+   "WIDTH",
+   "83\""
+  ],
+  [
+   "DUMP",
+   "DOORS",
+   "Double rear swing-out doors"
+  ],
+  [
+   "FINISH",
+   "PAINT",
+   "Powder coat"
+  ]
+ ],
+ "palette": [
+  [
+   "Black",
+   "#000000"
+  ],
+  [
+   "Charcoal",
+   "#333333"
+  ],
+  [
+   "Cloud Gray",
+   "#dce3ea"
+  ],
+  [
+   "White",
+   "#ffffff"
+  ],
+  [
+   "Red",
+   "#ff0000"
+  ],
+  [
+   "Pink",
+   "#f89bcf"
+  ],
+  [
+   "Orange",
+   "#ff6200"
+  ],
+  [
+   "Blue",
+   "#0000ff"
+  ],
+  [
+   "Bright Green",
+   "#00ff00"
+  ],
+  [
+   "Hunter Green",
+   "#355e3b"
+  ]
+ ],
+ "colors": null,
+ "variantLabel": "Bin walls"
+}

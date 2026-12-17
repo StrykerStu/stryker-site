@@ -676,5 +676,76 @@
   },
   "defaultSort": "created-descending",
   "models": []
+ },
+ {
+  "handle": "roll-off",
+  "title": "Roll Off Models",
+  "kind": "hub",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Roll_Off.png?v=1770910041",
+   "width": 800,
+   "height": 600
+  },
+  "defaultSort": "manual",
+  "children": [
+   {
+    "title": "Roll Off Packages",
+    "handle": "roll-off-builds"
+   },
+   {
+    "title": "Roll Off Base Trailers",
+    "handle": "roll-off-base-trailers"
+   }
+  ],
+  "inventoryCollection": "roll-off-packages"
+ },
+ {
+  "handle": "roll-off-builds",
+  "title": "Roll Off Builds",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Roll_Off_Packages.png?v=1770910733",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/roll-off-builds",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/roll-off-packages",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "stryker-gooseneck-roll-off-package",
+   "horizon-rdz-roll-off-package-15-2k-17-9k-gvwr-gooseneck",
+   "horizon-20-roll-off-package-18-5-cuyds-25k-gvwr-gooseneck"
+  ]
+ },
+ {
+  "handle": "roll-off-base-trailers",
+  "title": "Roll Off Base Trailer Models",
+  "kind": "grid",
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/roll-off-base-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/roll-off-base-trailer-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "created-descending",
+  "models": [
+   "horizon-hrd-gooseneck-roll-off-trailer"
+  ]
  }
 ]

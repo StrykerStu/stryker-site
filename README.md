@@ -170,6 +170,25 @@ live store were made site-relative in the export.
   those units are sold and no longer in Shopify, so the newest units stand in.
 - The live testimonials (names, avatars, Google review link), then the three service boxes.
 
+## Roll off packages
+
+- Listings: `/collections/roll-off` (hub: Roll Off Packages, Roll Off Base Trailers), `/collections/roll-off-builds`
+  (the three package models) and `/collections/roll-off-base-trailers` (Horizon HRD, with its own build & price).
+- Package builder (`src/components/build/PackageBuilder.tsx`), after the live `build-package*` templates: pick a
+  hitch, that trailer's deck length, color and options, then 1 to 4 bins built to the trailer's deck length, their
+  color and options (priced per bin). Each part keeps its own price file and site price; Standard Price / You Save
+  shows where a part has a compare-at price (the Stryker parts). The quote form gets the build in the live package
+  text format. `?hitch=pintle&length=20` preselects, as on the live page. The parts are the live "Build to Order"
+  products the templates name (`data/sample/stryker/package-parts.json`).
+- The configurator steps are shared by the single-model builder and the package builder (`PartSteps.tsx`), and so
+  is the quote form sync (`useQuoteForm.ts`).
+- `/collections/<handle>/<tag>`: a collection's units with that tag, as on Shopify. A tag no unit has goes to the
+  whole collection (temporary redirect) rather than an empty page. The live menu's Roll Off Packages link
+  (`/collections/roll-off-packages/Roll-off-Trailer-Packages`) is one: no product on Shopify has that tag, so the
+  live link shows an empty list today.
+- Not built yet: the bins step's "Same as trailer" color swatch, and the inventory roll off page (`inventory-rolloff`
+  template: a unit plus bins and extensions).
+
 ## Out of scope for now (owner, 17 December 2026)
 
 - Parts (e.g. Dexter and Apex axle parts): no parts pages or parts data.
@@ -182,10 +201,9 @@ live store were made site-relative in the export.
 - Form host lookup by PRO unit ID instead of Shopify product ID; per-lot testimonials (live uses one list).
 - The product page's video and feature blocks (`product-description-no-tab`), not yet in PRO's data.
 - Listing grid/list switch and the collection banner images (`custom.desktop_banner` / `mobile_banner`).
-- `/collections/<handle>/<tag>` URLs (e.g. the Roll Off Packages menu link).
-- Roll Off and payload hubs (packages, and payload collections not exported); the "Chat Now!" link (no chat widget
+- Payload hubs (payload collections not exported); the "Chat Now!" link (no chat widget
   yet); hub banner images (`custom.desktop_banner` / `mobile_banner`).
-- Package builders (`build-package*` templates: roll off bins, extensions), the model page's featured video, and the
-  options table under Product Details.
+- The inventory roll off page (`inventory-rolloff`: a unit plus bins and extensions), the model page's featured
+  video, and the options table under Product Details.
 - `/pages/truck` (truck accessories, out of scope) and the `/blogs/news` footer link.
 - Redirects and the PRO export.

@@ -1,0 +1,64 @@
+{
+ "model": "Stryker",
+ "code": "SR1BP",
+ "pull": "BP",
+ "name": "Stryker Bumper Pull Roll Off Trailer",
+ "title": "STRYKER BUMPER PULL ROLL OFF TRAILER",
+ "category": "Roll Off",
+ "priceBook": "2026-10-11",
+ "variants": [
+  {
+   "sku": "STR-SR1-BP-14-7K",
+   "length": 14,
+   "gvwr": "14,000 lb",
+   "axleLabel": "7K axles",
+   "col": 0,
+   "name": "14' Stryker Bumper Pull Roll Off Base Trailer - (2) 7K Axles",
+   "axleCount": 2,
+   "axleRating": 7,
+   "price": 11995
+  },
+  {
+   "sku": "STR-SR1-BP-16-7K",
+   "length": 16,
+   "gvwr": "14,000 lb",
+   "axleLabel": "7K axles · scissor lift",
+   "col": 0,
+   "name": "16' Stryker Bumper Pull Roll Off Base Trailer - (2) 7K Axles",
+   "axleCount": 2,
+   "axleRating": 7,
+   "price": 12995
+  }
+ ],
+ "options": [],
+ "standard": [
+  [
+   "CHASSIS",
+   "WIDTH",
+   "83\""
+  ],
+  [
+   "RUNNING GEAR",
+   "AXLES",
+   "(2) axles"
+  ],
+  [
+   "RUNNING GEAR",
+   "TIRES",
+   "14 ply"
+  ],
+  [
+   "FINISH",
+   "PAINT",
+   "Black powder coat"
+  ]
+ ],
+ "palette": [
+  [
+   "Black",
+   "#000000"
+  ]
+ ],
+ "colors": null,
+ "variantLabel": "Axles & lift"
+}

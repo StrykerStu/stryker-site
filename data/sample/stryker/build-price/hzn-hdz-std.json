@@ -1,0 +1,127 @@
+{
+ "model": "HDZ",
+ "code": "HDZ",
+ "pull": "STD",
+ "name": "Horizon HDZ Heavy Duty Roll Off Dumpster",
+ "title": "HEAVY DUTY DUMPSTER HORIZON",
+ "category": "Roll Off",
+ "priceBook": "2026-09-28",
+ "variants": [
+  {
+   "sku": "HZN-HDZ-STD-14",
+   "length": 14,
+   "col": 0,
+   "name": "HDZ 14' x 83\" (BED RAIL 60\") ROLL OFF DUMPSTER",
+   "price": 5718
+  },
+  {
+   "sku": "HZN-HDZ-STD-16",
+   "length": 16,
+   "col": 0,
+   "name": "HDZ 16' x 83\" (BED RAIL 60\") ROLL OFF DUMPSTER",
+   "price": 6104
+  },
+  {
+   "sku": "HZN-HDZ-STD-20",
+   "length": 20,
+   "col": 0,
+   "name": "HDZ 20' x 83\" (BED RAIL 60\") ROLL OFF DUMPSTER",
+   "price": 6897
+  }
+ ],
+ "options": [
+  {
+   "id": "HDZ-512",
+   "desc": "6' High Sides",
+   "section": "DUMP",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 111.744
+  },
+  {
+   "id": "HDZ-701",
+   "desc": "Manual Tarp Kit",
+   "section": "DUMP",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "HDZ-402",
+   "desc": "12\" Crossmember Spacing",
+   "section": "DUMP",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 18.1584
+  },
+  {
+   "id": "HDZ-801",
+   "desc": "Zinc Primer Undercoat",
+   "section": "FINISH",
+   "col": -1,
+   "price": 545
+  }
+ ],
+ "standard": [
+  [
+   "CHASSIS",
+   "MAIN FRAME",
+   "1,1/2\" x 3\" x 11ga. Tubing Bed Frame"
+  ],
+  [
+   "CHASSIS",
+   "CROSSMEMBERS",
+   "3\" Channel (3.50 lbs/ft) 16\" Spacing"
+  ],
+  [
+   "CHASSIS",
+   "FRONT",
+   "4\" Greasable Rollers / Heavy Duty D-Ring for Winch Attachment"
+  ],
+  [
+   "CHASSIS",
+   "REAR",
+   "6\" Greasable Rollers"
+  ],
+  [
+   "DUMP",
+   "SIDES",
+   "4' High, 10ga Reinforced Steel"
+  ],
+  [
+   "DUMP",
+   "TOP RAIL",
+   "3\" x 4\" x 11ga. Tubing"
+  ],
+  [
+   "DUMP",
+   "FLOORING",
+   "10ga. Steel Bed"
+  ],
+  [
+   "DUMP",
+   "GATE",
+   "1 Heavy Duty Rear Door"
+  ],
+  [
+   "DUMP",
+   "D-RINGS",
+   "4 D Rings Welded Inside Box"
+  ],
+  [
+   "DUMP",
+   "BOTTOM RAIL BED WIDTH",
+   "60\""
+  ],
+  [
+   "DUMP",
+   "TOP RAIL WIDTH",
+   "83\""
+  ],
+  [
+   "FINISH",
+   "PAINT",
+   "6 Stage Powdercoat"
+  ]
+ ],
+ "colors": null
+}

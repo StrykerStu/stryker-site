@@ -284,6 +284,7 @@ const stryker: DealerConfig = {
       yourPrice: "Your Price:",
       closeoutPrice: "Closeout Price:",
       taxNote: "*Plus tax, title, license, and doc fees where applicable",
+      packageNote: "Price before delivery, tax, tag and registration. Delivery available, just ask in your quote.",
       upgrades: "Upgrades:",
     },
     // snippets/price-qualify-reserve.liquid

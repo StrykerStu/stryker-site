@@ -122,11 +122,13 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const loaded = await load(handle);
   if (loaded.kind === "model") {
     const { dealer, model, file } = loaded;
-    const v = (await searchParams).variant;
+    const q = await searchParams;
+    const v = q.variant, hitch = q.hitch, length = Number(q.length) || undefined;
     return (
       <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(modelJsonLd(dealer, model)) }} />
-        <ModelProduct dealer={dealer} model={model} file={file} variant={typeof v === "string" ? v : undefined} />
+        <ModelProduct dealer={dealer} model={model} file={file} variant={typeof v === "string" ? v : undefined}
+          hitch={typeof hitch === "string" ? hitch : undefined} length={length} />
       </>
     );
   }

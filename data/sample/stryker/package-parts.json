@@ -1,0 +1,212 @@
+[
+ {
+  "handle": "horizon-hrd-gooseneck-heavy-duty-roll-off-trailer-build-to-order",
+  "title": "Horizon HRD Gooseneck Heavy Duty Roll Off Trailer - Build to Order",
+  "buildPrice": "hzn-hrd-gn",
+  "variants": [
+   {
+    "sku": "HZN-HRD-GN-14",
+    "length": 14,
+    "price": 18777.0
+   },
+   {
+    "sku": "HZN-HRD-GN-16",
+    "length": 16,
+    "price": 19766.0
+   },
+   {
+    "sku": "HZN-HRD-GN-20",
+    "length": 20,
+    "price": 21047.0
+   }
+  ]
+ },
+ {
+  "handle": "horizon-hrd-pintle-hitch-heavy-duty-roll-off-trailer-build-to-order",
+  "title": "Horizon HRD Pintle Hitch Heavy Duty Roll Off Trailer - Build to Order",
+  "buildPrice": "hzn-hrd-ph",
+  "variants": [
+   {
+    "sku": "HZN-HRD-PH-14",
+    "length": 14,
+    "price": 17584.0
+   },
+   {
+    "sku": "HZN-HRD-PH-16",
+    "length": 16,
+    "price": 18580.0
+   },
+   {
+    "sku": "HZN-HRD-PH-20",
+    "length": 20,
+    "price": 20370.0
+   }
+  ]
+ },
+ {
+  "handle": "horizon-hdz-heavy-duty-roll-off-dumpster-build-to-order",
+  "title": "Horizon HDZ Heavy Duty Roll Off Dumpster - Build to Order",
+  "buildPrice": "hzn-hdz-std",
+  "variants": [
+   {
+    "sku": "HZN-HDZ-STD-14",
+    "length": 14,
+    "price": 5718.0
+   },
+   {
+    "sku": "HZN-HDZ-STD-16",
+    "length": 16,
+    "price": 6104.0
+   },
+   {
+    "sku": "HZN-HDZ-STD-20",
+    "length": 20,
+    "price": 6897.0
+   }
+  ]
+ },
+ {
+  "handle": "stryker-gooseneck-roll-off-trailer-build-to-order",
+  "title": "Stryker Gooseneck Roll Off Trailer - Build to Order",
+  "buildPrice": "str-sr1-gn",
+  "variants": [
+   {
+    "sku": "STR-SR1-GN-14-7K",
+    "length": 14,
+    "price": 11995.0,
+    "compareAtPrice": 15295.0
+   },
+   {
+    "sku": "STR-SR1-GN-16-7K",
+    "length": 16,
+    "price": 12995.0,
+    "compareAtPrice": 15995.0
+   },
+   {
+    "sku": "STR-SR1-GN-16-8KT",
+    "length": 16,
+    "price": 13995.0,
+    "compareAtPrice": 16995.0
+   },
+   {
+    "sku": "STR-SR1-GN-16-10KT",
+    "length": 16,
+    "price": 15995.0,
+    "compareAtPrice": 19995.0
+   },
+   {
+    "sku": "STR-SR1-GN-20-10KT",
+    "length": 20,
+    "price": 17995.0,
+    "compareAtPrice": 20995.0
+   }
+  ]
+ },
+ {
+  "handle": "stryker-bumper-pull-roll-off-trailer-build-to-order",
+  "title": "Stryker Bumper Pull Roll Off Trailer - Build to Order",
+  "buildPrice": "str-sr1-bp",
+  "variants": [
+   {
+    "sku": "STR-SR1-BP-14-7K",
+    "length": 14,
+    "price": 11495.0,
+    "compareAtPrice": 13995.0
+   },
+   {
+    "sku": "STR-SR1-BP-16-7K",
+    "length": 16,
+    "price": 12495.0,
+    "compareAtPrice": 14995.0
+   }
+  ]
+ },
+ {
+  "handle": "stryker-roll-off-bin-build-to-order",
+  "title": "Stryker Roll Off Bin - Build to Order",
+  "buildPrice": "str-bin-std",
+  "variants": [
+   {
+    "sku": "STR-BIN-STD-14-4",
+    "length": 14,
+    "price": 5000.0,
+    "compareAtPrice": 6000.0
+   },
+   {
+    "sku": "STR-BIN-STD-16-4",
+    "length": 16,
+    "price": 5500.0,
+    "compareAtPrice": 6500.0
+   },
+   {
+    "sku": "STR-BIN-STD-16-6",
+    "length": 16,
+    "price": 6500.0,
+    "compareAtPrice": 7500.0
+   },
+   {
+    "sku": "STR-BIN-STD-20-4",
+    "length": 20,
+    "price": 6000.0,
+    "compareAtPrice": 7000.0
+   },
+   {
+    "sku": "STR-BIN-STD-20-6",
+    "length": 20,
+    "price": 7500.0,
+    "compareAtPrice": 8500.0
+   }
+  ]
+ },
+ {
+  "handle": "horizon-rdz-bumper-pull-roll-off-trailer-build-to-order",
+  "title": "Horizon RDZ Bumper Pull Roll Off Trailer - Build to Order",
+  "buildPrice": "hzn-rdz-bp",
+  "variants": [
+   {
+    "sku": "HZN-RDZ-BP-14",
+    "length": 14,
+    "price": 13241.0
+   },
+   {
+    "sku": "HZN-RDZ-BP-16",
+    "length": 16,
+    "price": 13612.0
+   }
+  ]
+ },
+ {
+  "handle": "horizon-rdz-gooseneck-roll-off-trailer-build-to-order",
+  "title": "Horizon RDZ Gooseneck Roll Off Trailer - Build to Order",
+  "buildPrice": "hzn-rdz-gn",
+  "variants": [
+   {
+    "sku": "HZN-RDZ-GN-14",
+    "length": 14,
+    "price": 13619.0
+   },
+   {
+    "sku": "HZN-RDZ-GN-16",
+    "length": 16,
+    "price": 14019.0
+   }
+  ]
+ },
+ {
+  "handle": "horizon-edz-economy-roll-off-dumpster-build-to-order",
+  "title": "Horizon EDZ Economy Roll Off Dumpster - Build to Order",
+  "buildPrice": "hzn-edz-std",
+  "variants": [
+   {
+    "sku": "HZN-EDZ-STD-14",
+    "length": 14,
+    "price": 5718.0
+   },
+   {
+    "sku": "HZN-EDZ-STD-16",
+    "length": 16,
+    "price": 6096.0
+   }
+  ]
+ }
+]

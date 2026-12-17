@@ -830,3 +830,18 @@ a.pagination__item:hover { background: rgba(var(--color-foreground), 0.06); }
 .home__services { padding-bottom: 6.4rem; }
 img.review__avatar { object-fit: cover; }
 .reviews__link { margin: 3.2rem 0 0; }
+
+/* ---------- Roll off package builder (live build-package templates) ---------- */
+.bpk__intro { margin-bottom: 2rem; }
+.bpk__intro p { margin: 0.6rem 0 0; color: rgba(var(--color-foreground), 0.75); font-size: 1.5rem; }
+.bpk__bins { margin-top: 1rem; }
+.bp-step__tag { margin-left: auto; font-size: 1.3rem; font-weight: 600; color: rgba(var(--color-foreground), 0.65); }
+.bpk-save { margin-top: 1.4rem; padding: 1.2rem 1.4rem; border: 1px solid rgba(var(--color-foreground), 0.12); border-radius: 0.6rem; font-size: 1.4rem; max-width: 36rem; }
+.bpk-save > div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.2rem 0; }
+.bpk-save s { color: rgba(var(--color-foreground), 0.6); }
+.bpk-save .is-save b { color: rgb(var(--color-base-accent-1)); }
+.bpk-save__title { margin: 0 0 0.4rem; font-weight: 700; }
+.bpk-save--sum { margin: 0 0 1rem; max-width: none; border: 0; padding: 0; }
+.bp-standard__part + .bp-standard__part { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid rgba(var(--color-foreground), 0.12); }
+.bp-standard__part-title { margin: 1rem 0 0; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; font-size: 1.2rem; }
+.bp-summary__note { margin: 1.2rem 0 0; font-size: 1.2rem; color: rgba(var(--color-foreground), 0.65); }

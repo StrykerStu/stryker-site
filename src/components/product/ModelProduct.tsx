@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { BuildAndPrice } from "@/components/build/BuildAndPrice";
+import { PackageBuilder } from "@/components/build/PackageBuilder";
 import { Gallery } from "@/components/Gallery";
 import { LeadForm } from "@/components/LeadForm";
 import { UnitCard } from "@/components/UnitCard";
 import { Pqr } from "@/components/product/Pqr";
 import { Reviews } from "@/components/product/Reviews";
 import type { BuildPriceFile } from "@/lib/build-price/types";
-import { getModelUnits, getUnits, type Model } from "@/lib/data";
+import { getModelUnits, getPackage, getUnits, type Model } from "@/lib/data";
 import type { DealerConfig } from "@/lib/dealers/types";
 import { moneyWhole } from "@/lib/format";
 import { getCollection, matchesCollection } from "@/lib/listing";
@@ -23,7 +24,11 @@ export function modelPriceRange(model: Model) {
  * gallery, the build & price configurator (or specs and quote when the model has no
  * price file), Product Details, in-stock units of the model, testimonials.
  */
-export async function ModelProduct({ dealer, model, file, variant }: { dealer: DealerConfig; model: Model; file?: BuildPriceFile; variant?: string }) {
+export async function ModelProduct({ dealer, model, file, variant, hitch, length }: {
+  dealer: DealerConfig; model: Model; file?: BuildPriceFile; variant?: string;
+  /** Package pages: ?hitch=pintle&length=16 preselects. */
+  hitch?: string; length?: number;
+}) {
   const { priceQualifyReserve: pqr, reviews } = dealer.productPage;
   const collection = model.inventoryCollection ? getCollection(dealer, model.inventoryCollection) : undefined;
   const units = collection
@@ -32,6 +37,8 @@ export async function ModelProduct({ dealer, model, file, variant }: { dealer: D
   const range = modelPriceRange(model);
   const formSrc = `${dealer.leadForm.src}${model.leadFormRef ? `&${dealer.leadForm.refParam}=${encodeURIComponent(model.leadFormRef)}` : ""}`;
   const initialSku = model.variants.find((v) => v.sku && v.sku.toLowerCase() === variant?.toLowerCase())?.sku;
+  const pkg = model.package ? await getPackage(dealer, model.package) : undefined;
+  const quoteForm = { src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title };
   const specs = model.details.filter((g) => !g.options);
   const optionSpecs = model.details.filter((g) => g.options);
 
@@ -51,12 +58,27 @@ export async function ModelProduct({ dealer, model, file, variant }: { dealer: D
 
         <Gallery images={model.images} title={model.title} />
 
-        {file ? (
+        {model.package && pkg && pkg.trailers.length > 0 ? (
+          <PackageBuilder
+            heading={model.package.heading}
+            subheading={model.package.subheading}
+            trailers={pkg.trailers}
+            bin={pkg.bin}
+            maxBins={model.package.maxBins}
+            binNote={model.package.binNote}
+            productTitle={model.title}
+            form={quoteForm}
+            initialHitch={hitch}
+            initialLength={length}
+            disclaimer={dealer.productPage.labels.packageNote}
+            after={pqr && <Pqr pqr={pqr} />}
+          />
+        ) : file ? (
           <BuildAndPrice
             file={file}
             shopVariants={model.variants.map((v) => ({ sku: v.sku, length: v.length, price: v.price }))}
             productTitle={model.title}
-            form={{ src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title }}
+            form={quoteForm}
             initialSku={initialSku}
             after={pqr && <Pqr pqr={pqr} />}
           />
