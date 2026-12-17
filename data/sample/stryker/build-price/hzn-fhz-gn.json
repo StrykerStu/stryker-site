@@ -1,0 +1,866 @@
+{
+ "model": "FHZ",
+ "code": "FHZ",
+ "pull": "GN",
+ "name": "Horizon FHZ Gooseneck Deckover Trailer",
+ "title": "FLATDECK HOT SHOT TRAILER HORIZON",
+ "category": "Deckover",
+ "priceBook": "2026-09-28",
+ "variants": [
+  {
+   "sku": "HZN-FHZ-GN-20",
+   "length": 20,
+   "col": 1,
+   "name": "FHZ 20' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 15503
+  },
+  {
+   "sku": "HZN-FHZ-GN-22",
+   "length": 22,
+   "col": 1,
+   "name": "FHZ 22' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 16383
+  },
+  {
+   "sku": "HZN-FHZ-GN-24",
+   "length": 24,
+   "col": 1,
+   "name": "FHZ 24' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 17424
+  },
+  {
+   "sku": "HZN-FHZ-GN-26",
+   "length": 26,
+   "col": 1,
+   "name": "FHZ 26' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 18449
+  },
+  {
+   "sku": "HZN-FHZ-GN-28",
+   "length": 28,
+   "col": 1,
+   "name": "FHZ 28' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 18820
+  },
+  {
+   "sku": "HZN-FHZ-GN-30",
+   "length": 30,
+   "col": 1,
+   "name": "FHZ 30' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 19337
+  },
+  {
+   "sku": "HZN-FHZ-GN-32",
+   "length": 32,
+   "col": 1,
+   "name": "FHZ 32' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 19781
+  },
+  {
+   "sku": "HZN-FHZ-GN-34",
+   "length": 34,
+   "col": 1,
+   "name": "FHZ 34' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 20152
+  },
+  {
+   "sku": "HZN-FHZ-GN-36",
+   "length": 36,
+   "col": 1,
+   "name": "FHZ 36' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 20588
+  },
+  {
+   "sku": "HZN-FHZ-GN-38",
+   "length": 38,
+   "col": 1,
+   "name": "FHZ 38' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 20814
+  },
+  {
+   "sku": "HZN-FHZ-GN-40",
+   "length": 40,
+   "col": 1,
+   "name": "FHZ 40' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 21774
+  },
+  {
+   "sku": "HZN-FHZ-GN-42",
+   "length": 42,
+   "col": 1,
+   "name": "FHZ 42' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 23549
+  },
+  {
+   "sku": "HZN-FHZ-GN-44",
+   "length": 44,
+   "col": 1,
+   "name": "FHZ 44' x 102\" x 34\" GN FLATDECK TRAILER",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 23760
+  }
+ ],
+ "options": [
+  {
+   "id": "FHZ-104",
+   "desc": "12k Ram 2 Speed Jacks",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 307
+  },
+  {
+   "id": "FHZ-102",
+   "desc": "17.5k Jost 2 Speed Jacks",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 1313
+  },
+  {
+   "id": "FHZ-106",
+   "desc": "12k Hydraulic Jacks",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 2207
+  },
+  {
+   "id": "FHZ-201",
+   "desc": "Locker Style Toolbox",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 1327
+  },
+  {
+   "id": "FHZ-302",
+   "desc": "6\" GN Riser Increase",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 559
+  },
+  {
+   "id": "FHZ-301",
+   "desc": "Deck on the Neck (96\"L X 102\"W) *Flip Down Spare Tire Mount Included*",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 1844
+  },
+  {
+   "id": "508-005",
+   "desc": "2 - D-Rings (1/2\" - 12,000 lbs) Welded Across Deck On The Neck",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 56
+  },
+  {
+   "id": "508-006",
+   "desc": "4 - D-Rings (1/2\" - 12,000 lbs) Welded Across Deck On The Neck",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 98
+  },
+  {
+   "id": "503-007",
+   "desc": "Shocker Hitch 2,5/16\" GN Coupler (30,000 lbs)",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 1844
+  },
+  {
+   "id": "FHZ-115",
+   "desc": "12k Hydraulic Jacks w/ Low Temperature Hydraulic Oil",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 2256
+  },
+  {
+   "id": "FHZ-203",
+   "desc": "20' - 44' Deck 1 - Side Mount Undercarriage Toolbox (44\"L x 17\"W x 14\"H)",
+   "section": "CHASSIS",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "FHZ-214",
+   "desc": "20' - 44' Deck 2 - Side Mount Undercarriage Toolboxes (44\"L x 17\"W x 14\"H)",
+   "section": "CHASSIS",
+   "col": -1,
+   "price": 1090
+  },
+  {
+   "id": "FHZ-215",
+   "desc": "30' - 44' Deck 3 - Side Mount Undercarriage Toolboxes (44\"L x 17\"W x 14\"H)",
+   "section": "CHASSIS",
+   "col": -1,
+   "price": 1620
+  },
+  {
+   "id": "FHZ-216",
+   "desc": "30' - 44' Deck 4 - Side Mount Undercarriage Toolboxes (44\"L x 17\"W x 14\"H)",
+   "section": "CHASSIS",
+   "col": -1,
+   "price": 2158
+  },
+  {
+   "id": "FHZ-204",
+   "desc": "1 - Side Mount Undercarriage Dunnage Rack (44\"L x 22\"W x 14\"H)",
+   "section": "CHASSIS",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "FHZ-218",
+   "desc": "1 - Side Mount Undercarriage Dunnage Rack (9'L x 22\"W x 14\"H)",
+   "section": "CHASSIS",
+   "col": -1,
+   "price": 852
+  },
+  {
+   "id": "FHZ-631",
+   "desc": "Bridged 12\" I-Beam (22 lbs/ft) Frame Upgrade",
+   "section": "CHASSIS",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 25.1424
+  },
+  {
+   "id": "FHZ-410",
+   "desc": "5' Dovetail With 2 Mountain Ramps",
+   "section": "DECK",
+   "col": -1,
+   "price": 1159
+  },
+  {
+   "id": "FHZ-430",
+   "desc": "5' Dove Tail Lumber Floor w/ 24\" x 5' Heavy Duty 4\" Channel Stand Up - Fold Down Ramps w/ 10ga. Mesh Covering (6,000 LBS WHEEL RATING EACH ONLY OVER AREA OF 12\" OR MORE)",
+   "section": "DECK",
+   "col": -1,
+   "price": 1543
+  },
+  {
+   "id": "FHZ-402",
+   "desc": "12\" Crossmember Spacing",
+   "section": "DECK",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 18.1584
+  },
+  {
+   "id": "506-004",
+   "desc": "Deck Sides Blackwood \"Classic\" Rubber Infused Lumber",
+   "section": "DECK",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 23.7456
+  },
+  {
+   "id": "506-005",
+   "desc": "Full Deck Blackwood \"Classic\" Rubber Infused Lumber",
+   "section": "DECK",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 44.6976
+  },
+  {
+   "id": "508-001",
+   "desc": "4 Additional D-Rings Welded Across Deck (1/2\" - 12,000 lbs)",
+   "section": "DECK",
+   "col": -1,
+   "price": 98
+  },
+  {
+   "id": "508-002",
+   "desc": "6 Additional D-Rings Welded Across Deck (1/2\" - 12,000 lbs)",
+   "section": "DECK",
+   "col": -1,
+   "price": 140
+  },
+  {
+   "id": "508-003",
+   "desc": "8 Additional D-Rings Welded Across Deck (1/2\" - 12,000 lbs)",
+   "section": "DECK",
+   "col": -1,
+   "price": 184
+  },
+  {
+   "id": "FHZ-411",
+   "desc": "Ratchet Slide Track Left Side",
+   "section": "DECK",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 25.1424
+  },
+  {
+   "id": "FHZ-412",
+   "desc": "Ratchet Slide Track Right Side",
+   "section": "DECK",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 25.1424
+  },
+  {
+   "id": "507-007",
+   "desc": "6 - 4\" Sliding Ratchets",
+   "section": "DECK",
+   "col": -1,
+   "price": 650
+  },
+  {
+   "id": "507-008",
+   "desc": "8 - 4\" Sliding Ratchets",
+   "section": "DECK",
+   "col": -1,
+   "price": 866
+  },
+  {
+   "id": "507-009",
+   "desc": "10 - 4\" Sliding Ratchets",
+   "section": "DECK",
+   "col": -1,
+   "price": 1076
+  },
+  {
+   "id": "507-010",
+   "desc": "12 - 4\" Sliding Ratchets",
+   "section": "DECK",
+   "col": -1,
+   "price": 1292
+  },
+  {
+   "id": "507-011",
+   "desc": "6 - Weld On 4\" Ratchets Right Side",
+   "section": "DECK",
+   "col": -1,
+   "price": 650
+  },
+  {
+   "id": "507-012",
+   "desc": "8 - Weld On 4\" Ratchets Right Side",
+   "section": "DECK",
+   "col": -1,
+   "price": 866
+  },
+  {
+   "id": "507-013",
+   "desc": "10 - Weld On 4\" Ratchets Right Side",
+   "section": "DECK",
+   "col": -1,
+   "price": 1076
+  },
+  {
+   "id": "507-014",
+   "desc": "12 - Weld On 4\" Ratchets Right Side",
+   "section": "DECK",
+   "col": -1,
+   "price": 1292
+  },
+  {
+   "id": "507-004",
+   "desc": "4\" x 30' Gearmax Winch Strap with Flat Hook (5,400 lbs)",
+   "section": "DECK",
+   "unit": "EACH",
+   "col": -1,
+   "price": 45
+  },
+  {
+   "id": "509-016",
+   "desc": "Tuff Wireless 2 Button Remote (Hydraulic Jacks)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 799
+  },
+  {
+   "id": "509-018",
+   "desc": "Tuff Wireless 4 Button Remote (Hydraulic Jacks - Winch)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 971
+  },
+  {
+   "id": "504-012",
+   "desc": "13.5k Steel Cable Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 2004
+  },
+  {
+   "id": "504-013",
+   "desc": "13.5k Synthetic Rope Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 2312
+  },
+  {
+   "id": "504-014",
+   "desc": "17.5k Steel Cable Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 2549
+  },
+  {
+   "id": "504-015",
+   "desc": "17.5k Synthetic Rope Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 3317
+  },
+  {
+   "id": "504-016",
+   "desc": "20k Steel Cable Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 3199
+  },
+  {
+   "id": "504-017",
+   "desc": "20k Synthetic Rope Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 3883
+  },
+  {
+   "id": "500-016",
+   "desc": "2 - 10k Elec / Hydraulic Disc Brake Dual Oil Bath Spring Axles w/ Hydrastar CAM",
+   "section": "RUNNING GEAR",
+   "group": "AXLE UPGRADE OPTIONS: 2 - 12K AXLES 19lbs I-BEAM 25,900 lbs GVWR / 2 - 12K OR 16K AXLES 22lbs I-BEAM 30,000 lbs GVWR",
+   "col": -1,
+   "price": 2137
+  },
+  {
+   "id": "500-022",
+   "desc": "2 - 12k Electric Brake Dual Oil Bath Spring Axles",
+   "section": "RUNNING GEAR",
+   "group": "AXLE UPGRADE OPTIONS: 2 - 12K AXLES 19lbs I-BEAM 25,900 lbs GVWR / 2 - 12K OR 16K AXLES 22lbs I-BEAM 30,000 lbs GVWR",
+   "col": -1,
+   "price": 2179
+  },
+  {
+   "id": "500-025",
+   "desc": "2 - 12k Elec / Hydraulic Disc Brake Dual Oil Bath Spring Axles w/ Hydrastar CAM",
+   "section": "RUNNING GEAR",
+   "group": "AXLE UPGRADE OPTIONS: 2 - 12K AXLES 19lbs I-BEAM 25,900 lbs GVWR / 2 - 12K OR 16K AXLES 22lbs I-BEAM 30,000 lbs GVWR",
+   "col": -1,
+   "price": 4833
+  },
+  {
+   "id": "FHZ-H01",
+   "desc": "Standard 10k Dual Axles w/ Heavy Duty Suspension",
+   "section": "RUNNING GEAR",
+   "group": "TANDEM HEAVY DUTY SLIPPER SPRING SUSPENSION UPGRADE / AXLE OPTIONS:",
+   "col": -1,
+   "price": 1034
+  },
+  {
+   "id": "FHZ-H02",
+   "desc": "2 - 10k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar CAM w/ Heavy Duty Suspension",
+   "section": "RUNNING GEAR",
+   "group": "TANDEM HEAVY DUTY SLIPPER SPRING SUSPENSION UPGRADE / AXLE OPTIONS:",
+   "col": -1,
+   "price": 3241
+  },
+  {
+   "id": "FHZ-H03",
+   "desc": "2 - 12k Electric Brake Dual Oil Bath Axles w/ Heavy Duty Suspension",
+   "section": "RUNNING GEAR",
+   "group": "TANDEM HEAVY DUTY SLIPPER SPRING SUSPENSION UPGRADE / AXLE OPTIONS:",
+   "col": -1,
+   "price": 2556
+  },
+  {
+   "id": "FHZ-H04",
+   "desc": "2 - 12k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar CAM w/ Heavy Duty Suspension",
+   "section": "RUNNING GEAR",
+   "group": "TANDEM HEAVY DUTY SLIPPER SPRING SUSPENSION UPGRADE / AXLE OPTIONS:",
+   "col": -1,
+   "price": 5238
+  },
+  {
+   "id": "FHZ-H06",
+   "desc": "2 - 16k Electric Brake Dual Oil Bath Axles w/ Heavy Duty Suspension / **(12\" I-Beam (22 LBS/FT) Frame Upgrade / 17.5\" - 18 Ply Tires Included**",
+   "section": "RUNNING GEAR",
+   "group": "TANDEM HEAVY DUTY SLIPPER SPRING SUSPENSION UPGRADE / AXLE OPTIONS:",
+   "col": -1,
+   "price": 5189
+  },
+  {
+   "id": "FHZ-H07",
+   "desc": "2 - 16k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar Cam w/ Heavy Duty Suspension / **(12\" I-Beam (22 LBS/FT) Frame Upgrade / 17.5\" - 18 Ply Tires Included**",
+   "section": "RUNNING GEAR",
+   "group": "TANDEM HEAVY DUTY SLIPPER SPRING SUSPENSION UPGRADE / AXLE OPTIONS:",
+   "col": -1,
+   "price": 9065
+  },
+  {
+   "id": "FHZ-R01",
+   "desc": "Standard 10k Dual Axles w/ Air Ride Suspension",
+   "section": "RUNNING GEAR",
+   "group": "RIDEWELL TANDEM AIR RIDE SUSPENSION UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 9205
+  },
+  {
+   "id": "FHZ-R02",
+   "desc": "2 - 10k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar CAM w/ Air Ride Suspension",
+   "section": "RUNNING GEAR",
+   "group": "RIDEWELL TANDEM AIR RIDE SUSPENSION UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 12152
+  },
+  {
+   "id": "FHZ-R03",
+   "desc": "2 - 12k Electric Brake Dual Oil Bath Axles w/ Air Ride Suspension",
+   "section": "RUNNING GEAR",
+   "group": "RIDEWELL TANDEM AIR RIDE SUSPENSION UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 10141
+  },
+  {
+   "id": "FHZ-R04",
+   "desc": "2 - 12k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar CAM w/ Air Ride Suspension",
+   "section": "RUNNING GEAR",
+   "group": "RIDEWELL TANDEM AIR RIDE SUSPENSION UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 13486
+  },
+  {
+   "id": "FHZ-R06",
+   "desc": "2 - 16k Electric Brake Dual Oil Bath Axles w/ Air Ride Suspension / **(12\" I-Beam (22 LBS/FT) Frame Upgrade / 17.5\" - 18 Ply Tires Included**",
+   "section": "RUNNING GEAR",
+   "group": "RIDEWELL TANDEM AIR RIDE SUSPENSION UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 12697
+  },
+  {
+   "id": "FHZ-R07",
+   "desc": "2 - 16k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar CAM w/ Air Ride Suspension **(12\" I-Beam (22 LBS/FT) Frame Upgrade / 17.5\" - 18 Ply Tires Included**",
+   "section": "RUNNING GEAR",
+   "group": "RIDEWELL TANDEM AIR RIDE SUSPENSION UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 18633
+  },
+  {
+   "id": "FHZ-R09",
+   "desc": "Standard 10k Dual Axles w/ Air Ride Suspension w/ 1 Lift Axle",
+   "section": "RUNNING GEAR",
+   "group": "LIFT AXLE TANDEM AIR RIDE UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 10127
+  },
+  {
+   "id": "FHZ-R10",
+   "desc": "2 - 10k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar CAM w/ Air Ride Suspension w/ 1 Lift Axle",
+   "section": "RUNNING GEAR",
+   "group": "LIFT AXLE TANDEM AIR RIDE UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 13074
+  },
+  {
+   "id": "FHZ-R11",
+   "desc": "2 - 12k Electric Brake Dual Oil Bath Axles w/ Air Ride Suspension w/ 1 Lift Axle",
+   "section": "RUNNING GEAR",
+   "group": "LIFT AXLE TANDEM AIR RIDE UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 11077
+  },
+  {
+   "id": "FHZ-R12",
+   "desc": "2 - 12k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar CAM w/ Air Ride Suspension w/ 1 Lift Axle",
+   "section": "RUNNING GEAR",
+   "group": "LIFT AXLE TANDEM AIR RIDE UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 14415
+  },
+  {
+   "id": "FHZ-R14",
+   "desc": "2 - 16k Electric Brake Dual Oil Bath Axles w/ Air Ride Suspension / w/ 1 Lift Axle **(12\" I-Beam (22 LBS/FT) Frame Upgrade / 17.5\" - 18 Ply Tires Included**",
+   "section": "RUNNING GEAR",
+   "group": "LIFT AXLE TANDEM AIR RIDE UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 13612
+  },
+  {
+   "id": "FHZ-R15",
+   "desc": "2 - 16k Elec / Hydraulic Disc Brake Dual Oil Bath Axles w/ Hydrastar CAM w/ Air Ride Suspension w/ 1 Lift Axle **(12\" I-Beam (22 LBS/FT) Frame Upgrade / 17.5\" - 18 Ply Tires Included**",
+   "section": "RUNNING GEAR",
+   "group": "LIFT AXLE TANDEM AIR RIDE UPGRADE / AXLES OPTIONS:",
+   "col": -1,
+   "price": 18165
+  },
+  {
+   "id": "501-052",
+   "desc": "8 - ST235/85R16 14 Ply Tires Duals (3,860 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K TANDEM AXLE TIRE UPGRADE OPTIONS:",
+   "col": -1,
+   "price": 489
+  },
+  {
+   "id": "501-053",
+   "desc": "8 - ST235/75R17.5 18 Ply Tires Duals (4,960 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K TANDEM AXLE TIRE UPGRADE OPTIONS:",
+   "col": -1,
+   "price": 2032
+  },
+  {
+   "id": "501-054",
+   "desc": "4 - Aluminum Rims w/ ST235/80R16 10 Ply Tires Duals (3,080 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K TANDEM AXLE ALUMINUM WHEELS OPTIONS: (OUTER WHEELS ONLY)",
+   "col": -1,
+   "price": 1543
+  },
+  {
+   "id": "501-055",
+   "desc": "4 - Aluminum Rims w/ ST235/85R16 14 Ply Tires Duals (3,860 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K TANDEM AXLE ALUMINUM WHEELS OPTIONS: (OUTER WHEELS ONLY)",
+   "col": -1,
+   "price": 2703
+  },
+  {
+   "id": "501-010",
+   "desc": "1 - ST235/80R16 10 Ply Tire (3,080 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 210
+  },
+  {
+   "id": "501-011",
+   "desc": "1 - ST235/85R16 14 Ply Tire (3,860 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 272
+  },
+  {
+   "id": "501-039",
+   "desc": "1 - Aluminum Rim w/ ST235/80R16 10 Ply Tire Dual (3,080 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 482
+  },
+  {
+   "id": "501-040",
+   "desc": "1 - Aluminum Rim w/ ST235/85R16 14 Ply Tire Dual (3,860 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "501-050",
+   "desc": "1 - ST235/75R17.5 18 Ply Tire Dual (4,960 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "10K - 12K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 461
+  },
+  {
+   "id": "501-034",
+   "desc": "1 - ST235/75R17.5 18 Ply Tire (5,675 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "16K AXLE SPARE TIRE OPTIONS:",
+   "col": -1,
+   "price": 461
+  },
+  {
+   "id": "505-001",
+   "desc": "7.5 Watt Solar Panel",
+   "section": "ELECTRICAL AND LIGHTING",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "FHZ-305",
+   "desc": "2 - Cargo Lights Mounted On Riser",
+   "section": "ELECTRICAL AND LIGHTING",
+   "col": -1,
+   "price": 629
+  },
+  {
+   "id": "FHZ-801",
+   "desc": "Zinc Primer Undercoat",
+   "section": "FINISH",
+   "col": -1,
+   "price": 1090
+  },
+  {
+   "id": "FHZ-817",
+   "desc": "Ramps Painted Black",
+   "section": "FINISH",
+   "col": -1,
+   "price": 461
+  },
+  {
+   "id": "FHZ-821",
+   "desc": "Side Mount Undercarriage Toolboxes Painted Black",
+   "section": "FINISH",
+   "unit": "PER TOOLBOX",
+   "col": -1,
+   "price": 307
+  },
+  {
+   "id": "FHZ-823",
+   "desc": "Side Mount Undercarriage Dunnage Racks Painted Black",
+   "section": "FINISH",
+   "unit": "PER RACK",
+   "col": -1,
+   "price": 307
+  }
+ ],
+ "standard": [
+  [
+   "WEIGHT RATINGS",
+   "GVWR",
+   "25,000 lbs"
+  ],
+  [
+   "TONGUE",
+   "TONGUE",
+   "Neckboss 12\" Engineered I-Beam"
+  ],
+  [
+   "TONGUE",
+   "TOOLBOX",
+   "Mega Lockable Toolbox"
+  ],
+  [
+   "TONGUE",
+   "COUPLER",
+   "Adjustable 2-5/16\" GN Coupler (30,000 lbs)"
+  ],
+  [
+   "TONGUE",
+   "JACKS",
+   "2 Side Wind Spring Loaded Drop Jack Legs (12,000 lbs)"
+  ],
+  [
+   "TONGUE",
+   "SAFETY CHAINS",
+   "3/8\" Grade 70 Safety Chain w/Clevis Hook (2 each)"
+  ],
+  [
+   "TONGUE",
+   "SPARE",
+   "Weld On Spare Tire Mount"
+  ],
+  [
+   "TONGUE",
+   "STORAGE BEHIND NECK",
+   "Storage Box / Winch Ready"
+  ],
+  [
+   "CHASSIS",
+   "MAIN FRAME",
+   "Bridged 12\" I-Beam (19 lbs/ft)"
+  ],
+  [
+   "CHASSIS",
+   "TORQUE TUBE 30' & UP ONLY",
+   "4,1/2\" Tube"
+  ],
+  [
+   "CHASSIS",
+   "SIDES",
+   "Slide In Side Step On Both Sides"
+  ],
+  [
+   "DECK",
+   "DECK HEIGHT",
+   "34\""
+  ],
+  [
+   "DECK",
+   "DECK",
+   "Straight Deck"
+  ],
+  [
+   "DECK",
+   "FLOORING",
+   "Pine Lumber Floor"
+  ],
+  [
+   "DECK",
+   "FRAME",
+   "2\" x 6\" x 11ga. Tubing Bed Frame"
+  ],
+  [
+   "DECK",
+   "CROSSMEMBERS",
+   "3\" Channel (3.50 lbs/ft) 16\" Spacing"
+  ],
+  [
+   "DECK",
+   "SIDES",
+   "1,5/8\" x 3,5/8\" (ID) Stake Pockets (Spaced At 24\")"
+  ],
+  [
+   "DECK",
+   "RAMPS",
+   "Ramp Pockets w/ 8' Long Heavy Duty Slide In 4\" Channel Ramps (5,000 LBS WHEEL RATING EACH ONLY OVER AREA OF 12\" OR MORE)"
+  ],
+  [
+   "RUNNING GEAR",
+   "TIRES",
+   "ST235/80R16 10 Ply Tires Dual (3,080 lbs)"
+  ],
+  [
+   "RUNNING GEAR",
+   "RIMS",
+   "16\" Black Mod Wheels"
+  ],
+  [
+   "RUNNING GEAR",
+   "AXLES",
+   "2 - 10k Electric Brake Dual Oil Bath Spring Axles"
+  ],
+  [
+   "RUNNING GEAR",
+   "SUSPENSION",
+   "Spring"
+  ],
+  [
+   "ELECTRICAL AND LIGHTING",
+   "LIGHTS",
+   "DOT Approved Tecniq LED Lights"
+  ],
+  [
+   "FINISH",
+   "PAINT",
+   "6 Stage Powdercoat"
+  ]
+ ],
+ "colors": null
+}

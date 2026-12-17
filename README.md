@@ -75,6 +75,31 @@ from "Filter and sort".
 - Sold units redirect to the first trailer-type collection they match (`soldRedirect`), else their lot, else
   `shop-trailers`. The product page breadcrumb uses the same rule.
 
+## Model pages
+
+`/products/[handle]` also serves models (build-to-order lines, e.g. `horizon-het-gooseneck-tilt-trailer`): the route
+tries a unit first, then a model. Layout after the live `main-product-line-specs` section: breadcrumb, title, gallery,
+the configurator, "Price. Qualify. Reserve.", Product Details (spec groups, then option groups), Shop Inventory (units
+in the model's inventory collection), testimonials. Product JSON-LD with an AggregateOffer.
+
+- **Configurator** (`src/components/build/BuildAndPrice.tsx`) on a pure rules engine (`src/lib/build-price/engine.ts`),
+  ported from the live `assets/build-price.js`: (1) length, plus an axle row when one length has several builds and an
+  axle & suspension block when there are 6 or fewer packages; (2) powder coat color; (3) upgrades and options in
+  sections. Rules come from the price book's wording: length limits, axle ratings and counts, parts that need another
+  part, pick-one sets, telescopic/hoist and cab exclusions, per-foot and per-toolbox pricing, included options.
+  Options that don't fit the current picks are hidden until they do, as on live.
+- **Your build** card: total ("List price as built", or the file's `priceWord`), base + options, options added with
+  remove buttons, standard features with "Upgraded on your build". A bar with "Get my quote" slides up when neither
+  the total nor the form is on screen (phones; the column is sticky on desktop).
+- **Quote form** gets the build as `build_details`, in the live text format. It reloads 900 ms after a change until the
+  visitor starts typing; after that it shows "You've changed your build…" with an update link instead.
+- `?variant=<SKU>` preselects a build and follows changes, so a build link can be shared. Live uses Shopify variant IDs
+  there; old links with a numeric ID fall back to the default build.
+- Models with no price file (e.g. `max-light-48-wedge-trailer`) show specs, "Starting at" (when priced) and the form.
+- Price files are retail-only (`BUILD_PRICE_FIELDS` whitelist in `src/lib/build-price/types.ts`).
+- Supplier names (Dexter, Apex) are removed from all copy: the exporter strips them, and `scrubCopy` in the data
+  layer does it again for units, models and price files.
+
 ## Not done yet
 
 - Glance icons (Shopify metaobject `templates_glance_groups` images) and the "Get a Quote" card button.
@@ -82,4 +107,6 @@ from "Filter and sort".
 - The product page's video and feature blocks (`product-description-no-tab`), not yet in PRO's data.
 - Listing grid/list switch and the collection banner images (`custom.desktop_banner` / `mobile_banner`).
 - `/collections/<handle>/<tag>` URLs (e.g. the Roll Off Packages menu link).
-- The remaining page types in HANDOFF.md (models, model listings, custom and policy pages), redirects, and the PRO export.
+- Package builders (`build-package*` templates: roll off bins, extensions), the model page's featured video, and the
+  options table under Product Details.
+- The remaining page types in HANDOFF.md (model listings, custom and policy pages), redirects, and the PRO export.

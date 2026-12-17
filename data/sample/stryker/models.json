@@ -1,0 +1,2232 @@
+[
+ {
+  "handle": "horizon-hz7-gooseneck-dump-trailer",
+  "title": "Horizon HZ7 Gooseneck Dump Trailer",
+  "brand": "Horizon",
+  "model": "HZ7 GN",
+  "category": "Professional Dump",
+  "pullType": "Gooseneck",
+  "inventoryCollection": "gooseneck-dump-inventory",
+  "leadFormRef": "9018522960161",
+  "buildPrice": "hzn-hz7-gn",
+  "variants": [
+   {
+    "id": "v1",
+    "title": "12'",
+    "sku": "HZN-HZ7-GN-12",
+    "length": 12,
+    "price": 15561.0
+   },
+   {
+    "id": "v2",
+    "title": "14'",
+    "sku": "HZN-HZ7-GN-14",
+    "length": 14,
+    "price": 16369.0
+   },
+   {
+    "id": "v3",
+    "title": "16'",
+    "sku": "HZN-HZ7-GN-16",
+    "length": 16,
+    "price": 17213.0
+   }
+  ],
+  "details": [
+   {
+    "title": "DIMENSIONS",
+    "options": false,
+    "rows": [
+     {
+      "label": "LENGTH",
+      "value": "12' - 16'"
+     },
+     {
+      "label": "BED WIDTH",
+      "value": "83\""
+     },
+     {
+      "label": "SIDE HEIGHT",
+      "value": "2' - 4'"
+     },
+     {
+      "label": "DECK HEIGHT",
+      "value": "28\""
+     }
+    ]
+   },
+   {
+    "title": "WEIGHT RATINGS",
+    "options": false,
+    "rows": [
+     {
+      "label": "AXLE OPTIONS",
+      "value": "7k, 8k"
+     },
+     {
+      "label": "GVWR",
+      "value": "15.2k - 17k"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": false,
+    "rows": [
+     {
+      "label": "TIRES",
+      "value": "ST235/80R16 Radial"
+     },
+     {
+      "label": "TIRE PLY",
+      "value": "10 Ply / 14 Ply (8k)"
+     },
+     {
+      "label": "RIMS",
+      "value": "16\" Black Mod Wheels"
+     },
+     {
+      "label": "AXLE TYPE",
+      "value": "2 - 7k EZ Lube\n2 - 8k Oil Bath"
+     },
+     {
+      "label": "AXLE COUNT",
+      "value": "2"
+     },
+     {
+      "label": "BRAKES",
+      "value": "Electric"
+     },
+     {
+      "label": "BOLT PATTERN",
+      "value": "8 on 6.5\""
+     },
+     {
+      "label": "SUSPENSION",
+      "value": "Spring"
+     }
+    ]
+   },
+   {
+    "title": "ELECTRICAL & LIGHTING",
+    "options": false,
+    "rows": [
+     {
+      "label": "REAR LIGHTS",
+      "value": "DOT Approved LED Lights"
+     },
+     {
+      "label": "WIRING",
+      "value": "Double Insulated Harness"
+     },
+     {
+      "label": "BATTERY",
+      "value": "27M Deep-Cycle Marine"
+     },
+     {
+      "label": "CHARGER",
+      "value": "110V Trickle Charger"
+     },
+     {
+      "label": "BREAKAWAY SYSTEM",
+      "value": "Safety System w/ Cable"
+     }
+    ]
+   },
+   {
+    "title": "GOOSENECK",
+    "options": false,
+    "rows": [
+     {
+      "label": "PULL TYPE",
+      "value": "Gooseneck"
+     },
+     {
+      "label": "TYPE",
+      "value": "10\" Engineered I Beam"
+     },
+     {
+      "label": "LENGTH",
+      "value": "94\" From Riser"
+     },
+     {
+      "label": "JACKS",
+      "value": "Dual 12k Side-Wind Drop-Leg Jacks"
+     },
+     {
+      "label": "COUPLER",
+      "value": "Adjustable 2 5/16\" (30,000 lbs)"
+     },
+     {
+      "label": "TOOLBOX",
+      "value": "Mega Lockable Toolbox"
+     }
+    ]
+   },
+   {
+    "title": "FRAME & CONSTRUCTION",
+    "options": false,
+    "rows": [
+     {
+      "label": "MAIN FRAME",
+      "value": "8\" I-Beam (13lb/ft - 15lb/ft)"
+     },
+     {
+      "label": "BED FRAME",
+      "value": "3\" x 5\" x 1/4\" Angle Iron"
+     },
+     {
+      "label": "CROSSMEMBERS",
+      "value": "3\" Channel, 16\" Centers"
+     },
+     {
+      "label": "FLOORING",
+      "value": "7ga. Steel Bed"
+     },
+     {
+      "label": "SIDES",
+      "value": "10 Ga. Rounded Steel"
+     },
+     {
+      "label": "FENDERS",
+      "value": "12 Ga. Diamond Plate"
+     },
+     {
+      "label": "STAKE POCKETS",
+      "value": "1 5/8\" x 3 5/8\""
+     },
+     {
+      "label": "D-RINGS",
+      "value": "4 D-Rings"
+     }
+    ]
+   },
+   {
+    "title": "FINISH",
+    "options": false,
+    "rows": [
+     {
+      "label": "PAINT TYPE",
+      "value": "Powdercoat"
+     },
+     {
+      "label": "PREP",
+      "value": "Steel Grit Blasted"
+     },
+     {
+      "label": "COLORS",
+      "value": "Military Green, Desert Tan, Flame Orange, Midnight Black, Spectra Yellow, Blue Horizon, Lime Green, Ash Grey, True Red, Pearl White, Cloud Grey, Navy Blue"
+     }
+    ]
+   },
+   {
+    "title": "LIFT SYSTEM",
+    "options": false,
+    "rows": [
+     {
+      "label": "SYSTEM",
+      "value": "Hydraulic"
+     },
+     {
+      "label": "PUMP",
+      "value": "KTI Hydraulic Pump"
+     },
+     {
+      "label": "CONTROLLER",
+      "value": "Wired"
+     },
+     {
+      "label": "12' CYLINDER",
+      "value": "5\" x 16\" Single Push"
+     },
+     {
+      "label": "12' CAPACITY",
+      "value": "15,000 lbs"
+     },
+     {
+      "label": "14', 16'+ CYLINDER",
+      "value": "6\" x 21\" Single Push"
+     },
+     {
+      "label": "14', 16'+ CAPACITY",
+      "value": "20,000 lbs"
+     },
+     {
+      "label": "DUMP ANGLE",
+      "value": "39 - 49 Degrees"
+     }
+    ]
+   },
+   {
+    "title": "CARGO & BODY",
+    "options": false,
+    "rows": [
+     {
+      "label": "GATE",
+      "value": "3 Way Spreader Gate"
+     },
+     {
+      "label": "RAMPS",
+      "value": "6'4\" Slide In Ramps"
+     },
+     {
+      "label": "TARP",
+      "value": "Crank Style Roll-Up Tarp"
+     },
+     {
+      "label": "HOOKS",
+      "value": "3/8\" Round J Hooks"
+     }
+    ]
+   },
+   {
+    "title": "WARRANTY",
+    "options": false,
+    "rows": [
+     {
+      "label": "AXLE WARRANTY",
+      "value": "5 Year Axle Warranty"
+     },
+     {
+      "label": "TRAILER WARRANTY",
+      "value": "3 Year Frame / 1 Year Parts"
+     }
+    ]
+   },
+   {
+    "title": "LIFT SYSTEM",
+    "options": true,
+    "rows": [
+     {
+      "label": "CONTROLLER",
+      "value": "Wireless Remote"
+     },
+     {
+      "label": "CYLINDER TYPE",
+      "value": "Telescopic Cylinder"
+     }
+    ]
+   },
+   {
+    "title": "SAFETY & FEATURES",
+    "options": true,
+    "rows": [
+     {
+      "label": "STABILIZERS",
+      "value": "Rear Stabilizer Stands"
+     },
+     {
+      "label": "CHARGING",
+      "value": "10 Watt Solar Panel"
+     },
+     {
+      "label": "TIRE MOUNT",
+      "value": "Spare Tire & Mount"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": true,
+    "rows": [
+     {
+      "label": "TIRES",
+      "value": "ST235/75R17.5 - 18 Ply"
+     }
+    ]
+   },
+   {
+    "title": "CARGO & BODY",
+    "options": true,
+    "rows": [
+     {
+      "label": "SIDE OPTIONS",
+      "value": "8\" Extension Boards"
+     }
+    ]
+   },
+   {
+    "title": "FINISH",
+    "options": true,
+    "rows": [
+     {
+      "label": "UNDERCOAT",
+      "value": "Zinc Primer Undercoat"
+     }
+    ]
+   },
+   {
+    "title": "GOOSENECK",
+    "options": true,
+    "rows": [
+     {
+      "label": "JACKS",
+      "value": "Dual 12k 2-Speed Jacks"
+     },
+     {
+      "label": "COUPLER",
+      "value": "Shocker Hitch Air Ride"
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-hz7-gooseneck-dump-trailer-6840533.jpg?v=1773774071",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HZ7 Gooseneck Dump Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-hz7-dump-trailer-299278.jpg?v=1773773123",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HZ7 Dump Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-hz7-dump-trailer-791520.jpg?v=1773773123",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HZ7 Dump Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-hz7-dump-trailer-515924.jpg?v=1773773123",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HZ7 Dump Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-hz7-dump-trailer-187788.jpg?v=1773773123",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HZ7 Dump Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-hz7-dump-trailer-835511.jpg?v=1773773123",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HZ7 Dump Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-hz7-dump-trailer-256237.jpg?v=1773773123",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HZ7 Dump Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-hz7-dump-trailer-951530.jpg?v=1773773123",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HZ7 Dump Trailer - Stryker Dealership Group"
+   }
+  ]
+ },
+ {
+  "handle": "horizon-fhz-gooseneck-flatbed",
+  "title": "Horizon FHZ Gooseneck Deckover Trailer",
+  "brand": "Horizon",
+  "model": "FHZ",
+  "category": "Dual Wheel Deckover",
+  "pullType": "Gooseneck",
+  "inventoryCollection": "dual-wheel-deckover-trailers-inventory",
+  "leadFormRef": "9327203746081",
+  "buildPrice": "hzn-fhz-gn",
+  "variants": [
+   {
+    "id": "v1",
+    "title": "20'",
+    "sku": "HZN-FHZ-GN-20",
+    "length": 20,
+    "price": 15503.0
+   },
+   {
+    "id": "v2",
+    "title": "22'",
+    "sku": "HZN-FHZ-GN-22",
+    "length": 22,
+    "price": 16383.0
+   },
+   {
+    "id": "v3",
+    "title": "24'",
+    "sku": "HZN-FHZ-GN-24",
+    "length": 24,
+    "price": 17424.0
+   },
+   {
+    "id": "v4",
+    "title": "26'",
+    "sku": "HZN-FHZ-GN-26",
+    "length": 26,
+    "price": 18449.0
+   },
+   {
+    "id": "v5",
+    "title": "28'",
+    "sku": "HZN-FHZ-GN-28",
+    "length": 28,
+    "price": 18820.0
+   },
+   {
+    "id": "v6",
+    "title": "30'",
+    "sku": "HZN-FHZ-GN-30",
+    "length": 30,
+    "price": 19337.0
+   },
+   {
+    "id": "v7",
+    "title": "32'",
+    "sku": "HZN-FHZ-GN-32",
+    "length": 32,
+    "price": 19781.0
+   },
+   {
+    "id": "v8",
+    "title": "34'",
+    "sku": "HZN-FHZ-GN-34",
+    "length": 34,
+    "price": 20152.0
+   },
+   {
+    "id": "v9",
+    "title": "36'",
+    "sku": "HZN-FHZ-GN-36",
+    "length": 36,
+    "price": 20588.0
+   },
+   {
+    "id": "v10",
+    "title": "38'",
+    "sku": "HZN-FHZ-GN-38",
+    "length": 38,
+    "price": 20814.0
+   },
+   {
+    "id": "v11",
+    "title": "40'",
+    "sku": "HZN-FHZ-GN-40",
+    "length": 40,
+    "price": 21774.0
+   },
+   {
+    "id": "v12",
+    "title": "42'",
+    "sku": "HZN-FHZ-GN-42",
+    "length": 42,
+    "price": 23549.0
+   },
+   {
+    "id": "v13",
+    "title": "44'",
+    "sku": "HZN-FHZ-GN-44",
+    "length": 44,
+    "price": 23760.0
+   }
+  ],
+  "details": [
+   {
+    "title": "DIMENSIONS",
+    "options": false,
+    "rows": [
+     {
+      "label": "LENGTH",
+      "value": "20', 22', 24', 26', 28', 30', 32', 34', 36', 38', 40', 42', 44'"
+     },
+     {
+      "label": "WIDTH",
+      "value": "102\""
+     },
+     {
+      "label": "DECK HEIGHT",
+      "value": "34\""
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": false,
+    "rows": [
+     {
+      "label": "TIRES",
+      "value": "ST235/80R16"
+     },
+     {
+      "label": "TIRE PLY",
+      "value": "10 Ply"
+     },
+     {
+      "label": "TIRE RATING",
+      "value": "3,080 lbs"
+     },
+     {
+      "label": "RIMS",
+      "value": "16\" Black Mod Wheels"
+     },
+     {
+      "label": "AXLES",
+      "value": "2 - 10k Electric Brake Dual Oil Bath Axles"
+     },
+     {
+      "label": "BOLT PATTERN",
+      "value": "8 on 6.5\""
+     },
+     {
+      "label": "SUSPENSION TYPE",
+      "value": "Spring"
+     }
+    ]
+   },
+   {
+    "title": "WEIGHT RATINGS",
+    "options": false,
+    "rows": [
+     {
+      "label": "GAWR",
+      "value": "10k, 12k, 16k"
+     },
+     {
+      "label": "GVWR",
+      "value": "25k - 30k lbs"
+     }
+    ]
+   },
+   {
+    "title": "GOOSENECK",
+    "options": false,
+    "rows": [
+     {
+      "label": "PULL TYPE",
+      "value": "Gooseneck"
+     },
+     {
+      "label": "TONGUE",
+      "value": "Engineered I-Beam, 98\" Long"
+     },
+     {
+      "label": "HEIGHT",
+      "value": "70\" (From Underneath Neck)"
+     },
+     {
+      "label": "COUPLER",
+      "value": "Adjustable 2-5/16\" Coupler (30,000 lbs)"
+     },
+     {
+      "label": "JACKS",
+      "value": "2 Side Wind Drop Jack Legs (12,000 lbs)"
+     },
+     {
+      "label": "TOOLBOX",
+      "value": "Mega Lockable Toolbox"
+     }
+    ]
+   },
+   {
+    "title": "FRAME & CONSTRUCTION",
+    "options": false,
+    "rows": [
+     {
+      "label": "MAIN FRAME",
+      "value": "12\" I-Beam (19 lbs/ft)"
+     },
+     {
+      "label": "CROSSMEMBERS",
+      "value": "3\" Channel, 16\" Spacing"
+     },
+     {
+      "label": "DECK TYPE",
+      "value": "Wood"
+     },
+     {
+      "label": "RAMPS",
+      "value": "8' Slide In Ramps"
+     }
+    ]
+   },
+   {
+    "title": "SAFETY",
+    "options": false,
+    "rows": [
+     {
+      "label": "BREAKAWAY SYSTEM",
+      "value": "2382 Brightway Group Electric Breakaway Kit"
+     },
+     {
+      "label": "REFLECTIVE TAPE",
+      "value": "3M DOT Compliant Reflective Tape"
+     },
+     {
+      "label": "SAFETY CHAINS",
+      "value": "3/8\" Grade 70 Safety Chain w/ Clevis Hook (2 Each)"
+     }
+    ]
+   },
+   {
+    "title": "ELECTRICAL & LIGHTING",
+    "options": false,
+    "rows": [
+     {
+      "label": "WIRING HARNESS",
+      "value": "All-Weather Wiring Harness (7-Way RV)"
+     },
+     {
+      "label": "FRAME WIRING",
+      "value": "Double Insulated Wiring Harness"
+     },
+     {
+      "label": "REAR LIGHTS",
+      "value": "DOT Approved LED Lighting"
+     }
+    ]
+   },
+   {
+    "title": "FINISH",
+    "options": false,
+    "rows": [
+     {
+      "label": "PAINT TYPE",
+      "value": "Powdercoat"
+     },
+     {
+      "label": "PREP",
+      "value": "Steel Grit Blasted"
+     },
+     {
+      "label": "COLORS",
+      "value": "Military Green, Desert Tan, Flame Orange, Midnight Black, Spectra Yellow, Blue Horizon, Lime Green, Ash Grey, True Red, Pearl White, Cloud Grey, Navy Blue"
+     }
+    ]
+   },
+   {
+    "title": "WARRANTY",
+    "options": false,
+    "rows": [
+     {
+      "label": "TRAILER WARRANTY",
+      "value": "3 Year Frame / 1 Year Parts Warranty"
+     },
+     {
+      "label": "AXLE WARRANTY",
+      "value": "5 Year Axle Warranty"
+     }
+    ]
+   },
+   {
+    "title": "GOOSENECK",
+    "options": true,
+    "rows": [
+     {
+      "label": "JACK UPGRADE",
+      "value": "12k Hydraulic Jacks"
+     },
+     {
+      "label": "COUPLER UPGRADE",
+      "value": "Shocker Hitch Coupler"
+     },
+     {
+      "label": "TOOLBOX UPGRADE",
+      "value": "Locker Style Toolbox"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": true,
+    "rows": [
+     {
+      "label": "TIRE UPGRADE",
+      "value": "14 Ply Tires"
+     },
+     {
+      "label": "SPARE TIRE",
+      "value": "Spare Tire"
+     }
+    ]
+   },
+   {
+    "title": "ELECTRICAL & LIGHTING",
+    "options": true,
+    "rows": [
+     {
+      "label": "SOLAR OPTION",
+      "value": "10 Watt Solar Panel"
+     },
+     {
+      "label": "LIGHTING OPTION",
+      "value": "Cargo Lights on Riser"
+     }
+    ]
+   },
+   {
+    "title": "FRAME & CONSTRUCTION",
+    "options": true,
+    "rows": [
+     {
+      "label": "RAIL SYSTEM",
+      "value": "Slide Rails, Right Side, Left Side, or Both"
+     },
+     {
+      "label": "WELD ON RATCHETS",
+      "value": "6, 8, 10, 12 Weld On Ratchets"
+     },
+     {
+      "label": "SLIDE RATCHETS",
+      "value": "6, 8, 10, 12 Sliding Ratchets"
+     },
+     {
+      "label": "D-RINGS",
+      "value": "4, 6, 8, Additional D-Rings"
+     },
+     {
+      "label": "TOOLBOX MOUNT",
+      "value": "Side Mount Toolbox"
+     },
+     {
+      "label": "UNDERCOAT",
+      "value": "Zinc Primer Undercoat"
+     },
+     {
+      "label": "RAMP UPGRADE",
+      "value": "5' Dovetail w/ 2 Mega Ramps"
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-fhz-gooseneck-deckover-trailer-2963602.jpg?v=1773774067",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon FHZ Gooseneck Deckover Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-fhz-gooseneck-flatbed-658963.jpg?v=1773771990",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon FHZ Gooseneck Flatbed - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-fhz-gooseneck-flatbed-794617.jpg?v=1773771990",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon FHZ Gooseneck Flatbed - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-fhz-gooseneck-flatbed-356586.jpg?v=1773771990",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon FHZ Gooseneck Flatbed - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-fhz-gooseneck-flatbed-112112.jpg?v=1773771990",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon FHZ Gooseneck Flatbed - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-fhz-gooseneck-flatbed-197109.jpg?v=1773771990",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon FHZ Gooseneck Flatbed - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-fhz-gooseneck-flatbed-504920.jpg?v=1773771990",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon FHZ Gooseneck Flatbed - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-fhz-gooseneck-flatbed-112693.jpg?v=1773771990",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon FHZ Gooseneck Flatbed - Stryker Dealership Group"
+   }
+  ]
+ },
+ {
+  "handle": "max-light-48-wedge-trailer",
+  "title": "Buckeye Max Light 48\u2032 Wedge Trailer",
+  "brand": "Buckeye",
+  "category": "3 Car Wedge",
+  "pullType": "Fifth Wheel",
+  "inventoryCollection": "heavy-duty-car-hauler",
+  "leadFormRef": "9898579165473",
+  "variants": [
+   {
+    "id": "v1",
+    "title": "Default Title",
+    "sku": null,
+    "length": null,
+    "price": 0.0
+   }
+  ],
+  "details": [
+   {
+    "title": "DIMENSIONS & CAPACITY",
+    "options": false,
+    "rows": [
+     {
+      "label": "MODEL",
+      "value": "MAX Light 48' Wedge"
+     },
+     {
+      "label": "GVWR",
+      "value": "12,000-17,500 lbs"
+     },
+     {
+      "label": "PAYLOAD",
+      "value": "7,000-12,400 lbs"
+     },
+     {
+      "label": "EMPTY WEIGHT",
+      "value": "4,780 lbs (with spare tire and ramps)"
+     },
+     {
+      "label": "DECK LENGTH",
+      "value": "48'"
+     },
+     {
+      "label": "DECK WIDTH",
+      "value": "91\""
+     },
+     {
+      "label": "DECK HEIGHT",
+      "value": "Varies"
+     },
+     {
+      "label": "DECK WIDTH",
+      "value": "102\" Wide Deck Option"
+     }
+    ]
+   },
+   {
+    "title": "FRAME & SUSPENSION",
+    "options": false,
+    "rows": [
+     {
+      "label": "FRAME",
+      "value": "Engineered Truss"
+     },
+     {
+      "label": "SUSPENSION",
+      "value": "Heavy-Duty Slipper Spring"
+     },
+     {
+      "label": "FLOOR",
+      "value": "HD Grate Engineered for 3 Point Soft Tie System"
+     },
+     {
+      "label": "AXLES",
+      "value": "7k HD Axle"
+     },
+     {
+      "label": "RUNNERS",
+      "value": "25\" Wide HD Engineered Grate"
+     },
+     {
+      "label": "AXLES",
+      "value": "Tandem 8k HD Axle"
+     },
+     {
+      "label": "RUNNERS",
+      "value": "30\" Wide HD Engineered Grate"
+     }
+    ]
+   },
+   {
+    "title": "COUPLER & ACCESSORIES",
+    "options": false,
+    "rows": [
+     {
+      "label": "TYPE",
+      "value": "2-5/16\" Ball"
+     },
+     {
+      "label": "TYPE",
+      "value": "12k Spring Loaded Drop Leg Jack"
+     },
+     {
+      "label": "STAKE POCKETS & RUBRAILS",
+      "value": "Included"
+     },
+     {
+      "label": "TIE DOWNS",
+      "value": "Included"
+     },
+     {
+      "label": "STORAGE",
+      "value": "1 Aluminum Side Mount Toolbox With Lock"
+     },
+     {
+      "label": "FINISH",
+      "value": "Automotive Grade Epoxy Primer With Two Top Coats of Industrial Urethane"
+     },
+     {
+      "label": "WARRANTY",
+      "value": "2 Year Structural Frame"
+     },
+     {
+      "label": "JACKS",
+      "value": "2 Speed Dual 12k Spring Loaded Drop Leg Jacks"
+     },
+     {
+      "label": "STORAGE",
+      "value": "Toolbox - Weatherproof, Locking"
+     }
+    ]
+   },
+   {
+    "title": "WINCH UPGRADE",
+    "options": false,
+    "rows": [
+     {
+      "label": "UPGRADE",
+      "value": "12,000lb Winch Kit \u2013 Wireless Remote Included"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR & SAFETY",
+    "options": false,
+    "rows": [
+     {
+      "label": "TIRES",
+      "value": "235-80-R16 Load Range G"
+     },
+     {
+      "label": "WHEELS",
+      "value": "Premium HD Polished Aluminum 16\" 8\""
+     },
+     {
+      "label": "BOLT PATTERN",
+      "value": "8 on 6.5\" Bolt Pattern"
+     },
+     {
+      "label": "SPARE MOUNT",
+      "value": "235-80-R16 Load Range G"
+     },
+     {
+      "label": "BRAKES",
+      "value": "Electric Brakes"
+     },
+     {
+      "label": "RAMPS",
+      "value": "9' Aluminum Ramps Rated for 10,000 lbs"
+     },
+     {
+      "label": "REFLECTIVE TAPE",
+      "value": "DOT Approved Reflective Tape"
+     },
+     {
+      "label": "TRAILER PLUG",
+      "value": "7-Way RV"
+     },
+     {
+      "label": "BREAK-AWAY KIT",
+      "value": "Breakaway Kit & Battery Box"
+     },
+     {
+      "label": "SAFETY CHAINS",
+      "value": "Included"
+     },
+     {
+      "label": "LIGHTS",
+      "value": "DOT Approved LED Lighting"
+     },
+     {
+      "label": "TIRES",
+      "value": "235-75-R17.5 Aluminum or 215-75-R17.5 Steel Tire and Wheel"
+     },
+     {
+      "label": "TIRE UPGRADE",
+      "value": "14 Ply Tire Upgrade"
+     },
+     {
+      "label": "SPARE MOUNT",
+      "value": "235-75-R17.5 Aluminum or 215-75-R17.5 Steel Tire and Wheel"
+     },
+     {
+      "label": "SPARE TIRE",
+      "value": "10 Ply Spare Tire"
+     },
+     {
+      "label": "SPARE TIRE",
+      "value": "14 Ply Spare Tire"
+     },
+     {
+      "label": "RAMPS",
+      "value": "10' Aluminum Ramps"
+     },
+     {
+      "label": "RAMPS",
+      "value": "10' or 12' Aluminum Ramps Rated for 10,000 lbs"
+     },
+     {
+      "label": "LIGHTS",
+      "value": "LED Flood Lights"
+     },
+     {
+      "label": "PACKAGE",
+      "value": "Trailer Hauling Package (102\" Wide Deck, Center Rail, 3 Ball Towers, 12,000lb Winch Kit)"
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/buckeye-max-light-48-wedge-trailer-1657284.jpg?v=1773773358",
+    "width": 1000,
+    "height": 750,
+    "alt": "Buckeye Max Light 48\u2032 Wedge Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/buckeye-max-light-48-wedge-trailer-4399930.jpg?v=1773771429",
+    "width": 1423,
+    "height": 1067,
+    "alt": "Buckeye Max Light 48\u2032 Wedge Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/buckeye-max-light-48-wedge-trailer-3739326.jpg?v=1773771429",
+    "width": 1423,
+    "height": 1067,
+    "alt": "Buckeye Max Light 48\u2032 Wedge Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/buckeye-max-light-48-wedge-trailer-9480806.jpg?v=1773771429",
+    "width": 1423,
+    "height": 1067,
+    "alt": "Buckeye Max Light 48\u2032 Wedge Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/buckeye-max-light-48-wedge-trailer-1604790.jpg?v=1773771429",
+    "width": 1423,
+    "height": 1067,
+    "alt": "Buckeye Max Light 48\u2032 Wedge Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/buckeye-max-light-48-wedge-trailer-4715782.jpg?v=1773771429",
+    "width": 1423,
+    "height": 1067,
+    "alt": "Buckeye Max Light 48\u2032 Wedge Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/buckeye-max-light-48-wedge-trailer-8468403.jpg?v=1773771429",
+    "width": 1423,
+    "height": 1067,
+    "alt": "Buckeye Max Light 48\u2032 Wedge Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/buckeye-max-light-48-wedge-trailer-5967864.jpg?v=1773771429",
+    "width": 996,
+    "height": 747,
+    "alt": "Buckeye Max Light 48\u2032 Wedge Trailer - Stryker Dealership Group"
+   }
+  ]
+ },
+ {
+  "handle": "horizon-het-bumper-pull-tilt-trailer",
+  "title": "Horizon HET Bumper Pull Tilt Trailer",
+  "brand": "Horizon",
+  "model": "HET",
+  "category": "Equipment Tilt",
+  "pullType": "Bumper Pull",
+  "inventoryCollection": "equipment-tilt-trailers-inventory",
+  "leadFormRef": "9980394504481",
+  "buildPrice": "hzn-het-bp",
+  "variants": [
+   {
+    "id": "v1",
+    "title": "20'",
+    "sku": "HZN-HET-BP-20",
+    "length": 20,
+    "price": 19199.0
+   },
+   {
+    "id": "v2",
+    "title": "22'",
+    "sku": "HZN-HET-BP-22",
+    "length": 22,
+    "price": 19795.0
+   },
+   {
+    "id": "v3",
+    "title": "24'",
+    "sku": "HZN-HET-BP-24",
+    "length": 24,
+    "price": 20057.0
+   },
+   {
+    "id": "v4",
+    "title": "26'",
+    "sku": "HZN-HET-BP-26",
+    "length": 26,
+    "price": 20639.0
+   }
+  ],
+  "details": [
+   {
+    "title": "DIMENSIONS",
+    "options": false,
+    "rows": [
+     {
+      "label": "LENGTH",
+      "value": "20' - 26'"
+     },
+     {
+      "label": "WIDTH",
+      "value": "82\" - 102\""
+     },
+     {
+      "label": "DECK HEIGHT",
+      "value": "25\""
+     }
+    ]
+   },
+   {
+    "title": "WEIGHT RATINGS",
+    "options": false,
+    "rows": [
+     {
+      "label": "AXLE OPTIONS",
+      "value": "10k SS"
+     },
+     {
+      "label": "GVWR",
+      "value": "22.4k"
+     }
+    ]
+   },
+   {
+    "title": "TILT SYSTEM",
+    "options": false,
+    "rows": [
+     {
+      "label": "TILT METHOD",
+      "value": "Gravity Tilt System"
+     },
+     {
+      "label": "TILT DECK",
+      "value": "Split Deck (16' Tilt Section)"
+     },
+     {
+      "label": "LIFT CYLINDER",
+      "value": "1 - 3\"x16\" Cylinder"
+     }
+    ]
+   },
+   {
+    "title": "TONGUE",
+    "options": false,
+    "rows": [
+     {
+      "label": "PULL TYPE",
+      "value": "Bumper Pull"
+     },
+     {
+      "label": "TYPE",
+      "value": "10\" (17lbs/ft) I-Beam"
+     },
+     {
+      "label": "LENGTH",
+      "value": "60\""
+     },
+     {
+      "label": "STANDARD COUPLER BP",
+      "value": "Adjustable 2 5/16\" (21,000 lbs) Coupler"
+     },
+     {
+      "label": "FRONT JACK BP",
+      "value": "Single 12k Drop-Leg Jack"
+     },
+     {
+      "label": "TOOLBOX BP",
+      "value": "Mega Lockable Toolbox"
+     }
+    ]
+   },
+   {
+    "title": "FRAME & CONSTRUCTION",
+    "options": false,
+    "rows": [
+     {
+      "label": "FRAME",
+      "value": "10\" (17lbs/ft) I-Beam"
+     },
+     {
+      "label": "CROSSMEMBERS",
+      "value": "3\" Channel, 16\" Spacing"
+     },
+     {
+      "label": "DECK",
+      "value": "Wood"
+     },
+     {
+      "label": "FENDERS",
+      "value": "12 Ga. Removable Fenders\n1/4\" Diamond Plate DOF"
+     }
+    ]
+   },
+   {
+    "title": "WARRANTY",
+    "options": false,
+    "rows": [
+     {
+      "label": "TRAILER WARRANTY",
+      "value": "3 Year Frame / 1 Year Parts Warranty"
+     },
+     {
+      "label": "AXLE WARRANTY",
+      "value": "5 Year Axle Warranty"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": false,
+    "rows": [
+     {
+      "label": "TIRES",
+      "value": "ST235/75R17.5"
+     },
+     {
+      "label": "TIRE PLY",
+      "value": "18 Ply"
+     },
+     {
+      "label": "TIRE RATING",
+      "value": "6005 lbs"
+     },
+     {
+      "label": "RIMS",
+      "value": "17.5\" Black Mod Wheels"
+     },
+     {
+      "label": "BRAKES",
+      "value": "Electric Brake"
+     },
+     {
+      "label": "AXLE TYPE",
+      "value": "2 - 10k SS Oil Bath Axles"
+     },
+     {
+      "label": "AXLE COUNT",
+      "value": "2"
+     },
+     {
+      "label": "BOLT PATTERN",
+      "value": "8 on 6.5\""
+     },
+     {
+      "label": "SUSPENSION TYPE",
+      "value": "Torsion"
+     }
+    ]
+   },
+   {
+    "title": "ELECTRICAL & LIGHTING",
+    "options": false,
+    "rows": [
+     {
+      "label": "WIRING HARNESS",
+      "value": "All-Weather Wiring Harness (7-Way RV)"
+     },
+     {
+      "label": "FRAME WIRING",
+      "value": "Double Insulated Wiring Harness"
+     },
+     {
+      "label": "REAR LIGHTS",
+      "value": "DOT Approved LED Lighting"
+     }
+    ]
+   },
+   {
+    "title": "FINISH",
+    "options": false,
+    "rows": [
+     {
+      "label": "PAINT TYPE",
+      "value": "Powdercoat"
+     },
+     {
+      "label": "PREP",
+      "value": "Steel Grit Blasted"
+     },
+     {
+      "label": "COLORS",
+      "value": "Military Green, Desert Tan, Flame Orange, Midnight Black, Spectra Yellow, Blue Horizon, Lime Green, Ash Grey, True Red, Pearl White, Cloud Grey, Navy Blue"
+     }
+    ]
+   },
+   {
+    "title": "TONGUE",
+    "options": true,
+    "rows": [
+     {
+      "label": "JACKS",
+      "value": "2 - 2-Speed 12k Jacks"
+     },
+     {
+      "label": "HYDRAULIC JACKS",
+      "value": "12k Hydraulic Jacks"
+     }
+    ]
+   },
+   {
+    "title": "SAFETY & FEATURES",
+    "options": true,
+    "rows": [
+     {
+      "label": "WINCH",
+      "value": "13.5k - 17.5k Winchmax Winch"
+     },
+     {
+      "label": "WINCH MOUNT",
+      "value": "Winch Mount"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": true,
+    "rows": [
+     {
+      "label": "SPARE TIRE",
+      "value": "Spare Tire"
+     }
+    ]
+   },
+   {
+    "title": "ELECTRICAL & LIGHTING",
+    "options": true,
+    "rows": [
+     {
+      "label": "SOLAR",
+      "value": "10-Watt Solar Panel"
+     },
+     {
+      "label": "LIGHTS",
+      "value": "Bolt-On LED Loading Lights"
+     }
+    ]
+   },
+   {
+    "title": "FRAME & CONSTRUCTION",
+    "options": true,
+    "rows": [
+     {
+      "label": "RAIL SYSTEM",
+      "value": "Slide Rails, Right Side, Left Side, or Both"
+     },
+     {
+      "label": "WELD ON RATCHETS",
+      "value": "Weld On Ratchets"
+     },
+     {
+      "label": "SLIDE RATCHETS",
+      "value": "Sliding Ratchets"
+     },
+     {
+      "label": "D-RINGS",
+      "value": "Additional D-Rings"
+     },
+     {
+      "label": "TOOLBOX",
+      "value": "Integrated Storage Box In Deck"
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-bumper-pull-tilt-trailer-1906251.jpg?v=1773771392",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HET Bumper Pull Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-bumper-pull-tilt-trailer-7030725.jpg?v=1773764085",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HET Bumper Pull Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-bumper-pull-tilt-trailer-8430076.jpg?v=1773764085",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HET Bumper Pull Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-bumper-pull-tilt-trailer-8530390.jpg?v=1773764085",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HET Bumper Pull Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-bumper-pull-tilt-trailer-4257007.jpg?v=1773764085",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HET Bumper Pull Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-bumper-pull-tilt-trailer-4331850.jpg?v=1773764085",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HET Bumper Pull Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-bumper-pull-tilt-trailer-6840543.jpg?v=1773764085",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HET Bumper Pull Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-bumper-pull-tilt-trailer-6579397.jpg?v=1773764085",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HET Bumper Pull Tilt Trailer - Stryker Dealership Group"
+   }
+  ]
+ },
+ {
+  "handle": "horizon-het-gooseneck-tilt-trailer",
+  "title": "Horizon HET Gooseneck Tilt Trailer",
+  "brand": "Horizon",
+  "model": "HET",
+  "category": "Equipment Tilt",
+  "pullType": "Gooseneck",
+  "inventoryCollection": "equipment-tilt-trailers-inventory",
+  "leadFormRef": "9980398436641",
+  "buildPrice": "hzn-het-gn",
+  "variants": [
+   {
+    "id": "v1",
+    "title": "20'",
+    "sku": "HZN-HET-GN-20",
+    "length": 20,
+    "price": 20603.0
+   },
+   {
+    "id": "v2",
+    "title": "22'",
+    "sku": "HZN-HET-GN-22",
+    "length": 22,
+    "price": 21119.0
+   },
+   {
+    "id": "v3",
+    "title": "24'",
+    "sku": "HZN-HET-GN-24",
+    "length": 24,
+    "price": 21461.0
+   },
+   {
+    "id": "v4",
+    "title": "26'",
+    "sku": "HZN-HET-GN-26",
+    "length": 26,
+    "price": 21920.0
+   }
+  ],
+  "details": [
+   {
+    "title": "DIMENSIONS",
+    "options": false,
+    "rows": [
+     {
+      "label": "LENGTH",
+      "value": "20' - 26'"
+     },
+     {
+      "label": "WIDTH",
+      "value": "82\" - 102\""
+     },
+     {
+      "label": "DECK HEIGHT",
+      "value": "25\""
+     }
+    ]
+   },
+   {
+    "title": "WEIGHT RATINGS",
+    "options": false,
+    "rows": [
+     {
+      "label": "AXLE OPTIONS",
+      "value": "10k SS"
+     },
+     {
+      "label": "GVWR",
+      "value": "22.4k"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": false,
+    "rows": [
+     {
+      "label": "TIRES",
+      "value": "ST235/75R17.5"
+     },
+     {
+      "label": "TIRE PLY",
+      "value": "18 Ply"
+     },
+     {
+      "label": "TIRE RATING",
+      "value": "6005 lbs"
+     },
+     {
+      "label": "RIMS",
+      "value": "17.5\" Black Mod Wheels"
+     },
+     {
+      "label": "AXLE TYPE",
+      "value": "2 - 10k SS Oil Bath Axles"
+     },
+     {
+      "label": "AXLE COUNT",
+      "value": "2"
+     },
+     {
+      "label": "BOLT PATTERN",
+      "value": "8 on 6.5\""
+     },
+     {
+      "label": "BRAKES",
+      "value": "Electric Brake"
+     },
+     {
+      "label": "SUSPENSION",
+      "value": "Torsion"
+     }
+    ]
+   },
+   {
+    "title": "GOOSENECK",
+    "options": false,
+    "rows": [
+     {
+      "label": "PULL TYPE",
+      "value": "Gooseneck"
+     },
+     {
+      "label": "TYPE",
+      "value": "10\" Engineered I-Beam"
+     },
+     {
+      "label": "LENGTH",
+      "value": "98\" Long (From Behind Riser)"
+     },
+     {
+      "label": "HEIGHT",
+      "value": "70\" High (From Underneath Neck)"
+     },
+     {
+      "label": "JACKS",
+      "value": "2 - Dual Side 12,000 lb Drop-Leg Jacks"
+     },
+     {
+      "label": "COUPLER",
+      "value": "Adjustable 2-5/16\" Coupler (30,000 lbs)"
+     },
+     {
+      "label": "TOOLBOX",
+      "value": "Mega Lockable Toolbox"
+     },
+     {
+      "label": "WINCH PLATE",
+      "value": "Storage Box w/ Winch Mounting Plate"
+     }
+    ]
+   },
+   {
+    "title": "FRAME & CONSTRUCTION",
+    "options": false,
+    "rows": [
+     {
+      "label": "MAIN FRAME",
+      "value": "10\" (17lbs/ft) I-Beam"
+     },
+     {
+      "label": "CROSSMEMBERS",
+      "value": "3\" Channel, 16\" Spacing"
+     },
+     {
+      "label": "DECK",
+      "value": "Wood"
+     },
+     {
+      "label": "FENDERS",
+      "value": "12 Ga. Removable Fenders\n1/4\" Diamond Plate DOF"
+     },
+     {
+      "label": "TILT METHOD",
+      "value": "Gravity Tilt System"
+     },
+     {
+      "label": "TILT DECK",
+      "value": "Split Deck (16' Tilt Section)"
+     },
+     {
+      "label": "LIFT CYLINDER",
+      "value": "1 - 3\"x16\" Cylinder"
+     }
+    ]
+   },
+   {
+    "title": "SAFETY SYSTEM",
+    "options": false,
+    "rows": [
+     {
+      "label": "BREAKAWAY SYSTEM",
+      "value": "2382 Brightway Group Electric Breakaway Kit"
+     },
+     {
+      "label": "REFLECTIVE TAPE",
+      "value": "3M DOT Compliant Reflective Tape"
+     },
+     {
+      "label": "SAFETY CHAINS",
+      "value": "3/8\" Grade 70 Safety Chain w/ Clevis Hook (2 Each)"
+     }
+    ]
+   },
+   {
+    "title": "ELECTRICAL & LIGHTING",
+    "options": false,
+    "rows": [
+     {
+      "label": "REAR LIGHTS",
+      "value": "DOT Approved LED Lighting"
+     },
+     {
+      "label": "WIRING",
+      "value": "All-Weather Wiring Harness (7-Way RV)\nDouble Insulated Wiring Harness"
+     }
+    ]
+   },
+   {
+    "title": "CARGO OPTIONS",
+    "options": false,
+    "rows": [
+     {
+      "label": "RAIL SYSTEM",
+      "value": "Slide Rails, Right Side, Left Side, or Both"
+     },
+     {
+      "label": "D-RINGS",
+      "value": "Additional D-Rings"
+     },
+     {
+      "label": "RATCHETS",
+      "value": "Weld On Ratchets\nSliding Ratchets"
+     },
+     {
+      "label": "TOOLBOX",
+      "value": "Integrated Storage Box In Deck"
+     }
+    ]
+   },
+   {
+    "title": "FINISH",
+    "options": false,
+    "rows": [
+     {
+      "label": "PAINT TYPE",
+      "value": "Powdercoat"
+     },
+     {
+      "label": "PREP",
+      "value": "Steel Grit Blasted"
+     },
+     {
+      "label": "COLORS",
+      "value": "Military Green(#949C78), Desert Tan(#D0BCA8), Flame Orange(#DD4B31), Midnight Black(#0B050D), Spectra Yellow(#C0973B), Blue Horizon(#1C4B92), Lime Green(#01A154), Ash Grey(#4F5154), True Red(#C03534), Pearl White(#C4CBCE), Cloud Grey(#ADADAC), Navy Blue(#26245B)"
+     }
+    ]
+   },
+   {
+    "title": "WARRANTY",
+    "options": false,
+    "rows": [
+     {
+      "label": "TRAILER WARRANTY",
+      "value": "3 Year Frame / 1 Year Parts Warranty"
+     },
+     {
+      "label": "AXLE WARRANTY",
+      "value": "5 Year Axle Warranty"
+     }
+    ]
+   },
+   {
+    "title": "GOOSENECK",
+    "options": true,
+    "rows": [
+     {
+      "label": "JACKS",
+      "value": "2 - 2-Speed 12k Jacks\n12k Hydraulic Jacks"
+     },
+     {
+      "label": "COUPLER",
+      "value": "Shocker Hitch Air Ride Coupler"
+     }
+    ]
+   },
+   {
+    "title": "WINCH",
+    "options": true,
+    "rows": [
+     {
+      "label": "WINCH MOUNT",
+      "value": "Winch Mount"
+     },
+     {
+      "label": "WINCH",
+      "value": "13.5k - 17.5k Winchmax Winch"
+     }
+    ]
+   },
+   {
+    "title": "ELECTRICAL & LIGHTING",
+    "options": true,
+    "rows": [
+     {
+      "label": "SOLAR",
+      "value": "10-Watt Solar Panel"
+     },
+     {
+      "label": "LIGHTS",
+      "value": "Bolt-On LED Loading Lights"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": true,
+    "rows": [
+     {
+      "label": "SPARE TIRE",
+      "value": "Spare Tire"
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-gooseneck-tilt-trailer-5561151.jpg?v=1768955226",
+    "width": 1600,
+    "height": 1200,
+    "alt": "Horizon HET Gooseneck Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-gooseneck-tilt-trailer-2341056.jpg?v=1768853715",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HET Gooseneck Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-gooseneck-tilt-trailer-7394805.jpg?v=1768853715",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HET Gooseneck Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-gooseneck-tilt-trailer-9986941.jpg?v=1768853715",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HET Gooseneck Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-gooseneck-tilt-trailer-8669236.jpg?v=1768853715",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HET Gooseneck Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-gooseneck-tilt-trailer-9300182.jpg?v=1768853715",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HET Gooseneck Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-gooseneck-tilt-trailer-3375343.jpg?v=1768853715",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HET Gooseneck Tilt Trailer - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon-het-gooseneck-tilt-trailer-8072287.jpg?v=1768853715",
+    "width": 1000,
+    "height": 750,
+    "alt": "Horizon HET Gooseneck Tilt Trailer - Stryker Dealership Group"
+   }
+  ]
+ },
+ {
+  "handle": "stryker-container-tilt-trailer",
+  "title": "Stryker SCT Container Tilt Trailer - CDL",
+  "brand": "Stryker",
+  "model": "SCT",
+  "category": "Container Tilt",
+  "pullType": "Gooseneck",
+  "inventoryCollection": "container-tilt-deckover-trailers-inventory",
+  "leadFormRef": "10162549227809",
+  "buildPrice": "str-sct-gn",
+  "variants": [
+   {
+    "id": "v1",
+    "title": "40' / (2) 12K axles, CDL",
+    "sku": "STR-SCT-GN-40-12K",
+    "length": 40,
+    "price": 25995.0
+   }
+  ],
+  "details": [
+   {
+    "title": "DIMENSIONS",
+    "options": false,
+    "rows": [
+     {
+      "label": "LENGTH",
+      "value": "40'"
+     },
+     {
+      "label": "WIDTH",
+      "value": "102\""
+     },
+     {
+      "label": "DECK HEIGHT",
+      "value": "38\""
+     }
+    ]
+   },
+   {
+    "title": "WEIGHT RATINGS",
+    "options": false,
+    "rows": [
+     {
+      "label": "AXLE OPTIONS",
+      "value": "12k"
+     },
+     {
+      "label": "GVWR",
+      "value": "25k"
+     },
+     {
+      "label": "GAWR",
+      "value": "12k"
+     }
+    ]
+   },
+   {
+    "title": "RUNNING GEAR",
+    "options": false,
+    "rows": [
+     {
+      "label": "TIRE PLY",
+      "value": "14 Ply"
+     },
+     {
+      "label": "AXLE TYPE",
+      "value": "2 - 12k Oil Bath Axles"
+     },
+     {
+      "label": "AXLE COUNT",
+      "value": "2"
+     },
+     {
+      "label": "BRAKES",
+      "value": "Electric Brakes"
+     }
+    ]
+   },
+   {
+    "title": "GOOSENECK",
+    "options": false,
+    "rows": [
+     {
+      "label": "PULL TYPE",
+      "value": "Gooseneck"
+     },
+     {
+      "label": "TONGUE",
+      "value": "Fabricated I-Beam"
+     },
+     {
+      "label": "JACKS",
+      "value": "2 - 12k Drop-Leg Jacks"
+     },
+     {
+      "label": "COUPLER",
+      "value": "Adjustable 2-5/16\" Coupler (30,000 lbs)"
+     },
+     {
+      "label": "TOOLBOX",
+      "value": "Front Toolbox w/ Gas Shock Assisted Lid"
+     }
+    ]
+   },
+   {
+    "title": "FRAME & CONSTRUCTION",
+    "options": false,
+    "rows": [
+     {
+      "label": "MAIN FRAME",
+      "value": "12\" I-Beam (19lbs/ft)"
+     },
+     {
+      "label": "CROSSMEMBERS",
+      "value": "3\" Channel, 16\" Spacing"
+     },
+     {
+      "label": "DECK",
+      "value": "Metal Mesh Deck"
+     },
+     {
+      "label": "TORQUE TUBE",
+      "value": "Standard On All Stryker Container Tilts"
+     },
+     {
+      "label": "CHAIN SLOTS",
+      "value": "Multiple Front & Rear Slots For Chains"
+     },
+     {
+      "label": "RATCHETS",
+      "value": "Six Ratchets On Passenger Side"
+     },
+     {
+      "label": "CONTAINER LOCKS",
+      "value": "Standard w/ Two Container Locks"
+     },
+     {
+      "label": "CONTAINER CONFIGURATION",
+      "value": "(1) 40' or (2) 20' Containers"
+     }
+    ]
+   },
+   {
+    "title": "SAFETY SYSTEM",
+    "options": false,
+    "rows": [
+     {
+      "label": "BREAKAWAY SYSTEM",
+      "value": "Safety Breakaway System w/ Cable"
+     },
+     {
+      "label": "REFLECTIVE TAPE",
+      "value": "DOT Approved Safety Tape"
+     },
+     {
+      "label": "SAFETY CHAINS",
+      "value": "2 Safety Chains"
+     }
+    ]
+   },
+   {
+    "title": "ELECTRICAL & LIGHTING",
+    "options": false,
+    "rows": [
+     {
+      "label": "BATTERY",
+      "value": "Group 27 Series Battery"
+     },
+     {
+      "label": "CHARGING SYSTEM",
+      "value": "Solar Panel For Battery Charging"
+     },
+     {
+      "label": "WIRING HARNESS",
+      "value": "Weather Resistant Wiring Harness"
+     },
+     {
+      "label": "REAR LIGHTS",
+      "value": "DOT Approved LED Lighting"
+     }
+    ]
+   },
+   {
+    "title": "HYDRAULIC TILT SYSTEM",
+    "options": false,
+    "rows": [
+     {
+      "label": "TILT METHOD",
+      "value": "Power Up & Power Down"
+     },
+     {
+      "label": "TILT DECK",
+      "value": "Full Tilt"
+     },
+     {
+      "label": "PUMP",
+      "value": "12 V Hydraulic Pump"
+     },
+     {
+      "label": "LIFT CYLINDERS",
+      "value": "2 Hydraulic Cylinders"
+     },
+     {
+      "label": "WINCH",
+      "value": "18,000 lb Winch w/ Wireless Remote"
+     },
+     {
+      "label": "WINCH PLATE",
+      "value": "Front of Deck"
+     }
+    ]
+   },
+   {
+    "title": "FINISH",
+    "options": false,
+    "rows": [
+     {
+      "label": "PAINT TYPE",
+      "value": "Powdercoat"
+     },
+     {
+      "label": "PREP",
+      "value": "Steel Grit Blasted"
+     },
+     {
+      "label": "COLORS",
+      "value": "Black (#000000), Gray (#808080), White (#FFFFFF), Light Grey (#D3D3D3), Red (#E20000), Blue (#1D1DBB), Lime Green (#32CD32), Green (#008000), Orange (#FF5414)"
+     }
+    ]
+   },
+   {
+    "title": "WARRANTY",
+    "options": false,
+    "rows": [
+     {
+      "label": "AXLE WARRANTY",
+      "value": "5 Year Axle Warranty"
+     }
+    ]
+   },
+   {
+    "title": "HEAVY-DUTY POWER TILT",
+    "options": true,
+    "rows": [
+     {
+      "label": "SYSTEM",
+      "value": "Full-Power Hydraulic Tilt System"
+     },
+     {
+      "label": "FUNCTION",
+      "value": "Smooth, reliable power-up and power-down operation for effortless loading of equipment or containers."
+     }
+    ]
+   },
+   {
+    "title": "VERSATILE TOOLBOX",
+    "options": true,
+    "rows": [
+     {
+      "label": "LOCATION",
+      "value": "Rugged, lockable side-mount toolbox (Front-mount configuration also available)."
+     }
+    ]
+   },
+   {
+    "title": "DURABLE FINISH",
+    "options": true,
+    "rows": [
+     {
+      "label": "PROCESS",
+      "value": "Steel grit blasting before tough powdercoat finish for maximum adhesion and longevity."
+     },
+     {
+      "label": "COLORS",
+      "value": "12 vibrant color options available."
+     }
+    ]
+   },
+   {
+    "title": "MASSIVE WINCH POWER",
+    "options": true,
+    "rows": [
+     {
+      "label": "CAPACITY",
+      "value": "18,000 lb winch with wireless remote."
+     },
+     {
+      "label": "MOUNT",
+      "value": "Front of deck for ultimate pulling power to load machinery or secure containers."
+     }
+    ]
+   },
+   {
+    "title": "RELIABLE RUNNING GEAR",
+    "options": true,
+    "rows": [
+     {
+      "label": "AXLES",
+      "value": "Dual 12k Oil Bath Axles for constant lubrication, cooler running, and less maintenance."
+     }
+    ]
+   },
+   {
+    "title": "ENGINEERED FRAME STRENGTH",
+    "options": true,
+    "rows": [
+     {
+      "label": "FRAME",
+      "value": "12\" I-Beam main frame with 3\" channel crossmembers on 16\" centers for a solid, dependable platform."
+     }
+    ]
+   }
+  ],
+  "images": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/stryker-sct-container-tilt-trailer-cdl-7210509.jpg?v=1796162589",
+    "width": 1500,
+    "height": 1125,
+    "alt": "Stryker SCT Container Tilt Trailer - CDL - Stryker Dealership Group"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/CONTAINERTILT-09.jpg?v=1767296344",
+    "width": 1200,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/CONTAINERTILT-11.jpg?v=1767296344",
+    "width": 1200,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/CONTAINERTILT-10.jpg?v=1767296344",
+    "width": 1200,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/CONTAINERTILT-07.jpg?v=1767296344",
+    "width": 1200,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/CONTAINERTILT-08.jpg?v=1767296344",
+    "width": 1200,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/CONTAINERTILT-12.jpg?v=1767296344",
+    "width": 1200,
+    "height": 900,
+    "alt": ""
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/CONTAINERTILT-13.jpg?v=1767296344",
+    "width": 1200,
+    "height": 900,
+    "alt": ""
+   }
+  ]
+ }
+]

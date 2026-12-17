@@ -8,3 +8,11 @@ upgrades, On Order, roll off package); the other 46 are the most recently update
 each. The VIN is the variant SKU when it is a valid 17-character VIN. Specs and card glances follow the live
 template's key order. `tags` are the trailer-type tags the collections match on.
 The PRO export replaces this file.
+
+`stryker/models.json`: 6 model products copied read-only from Shopify on 2026-12-17 (`PUBLIC_MODEL_FIELDS`): list
+prices per variant, photos, the inventory collection, and Product Details parsed from the description's `h3` / `dt` /
+`dd` spec layout.
+
+`stryker/build-price/<key>.json`: the live theme's retail price files (`assets/build-price-<key>.json`) for those
+models, copied through `BUILD_PRICE_FIELDS`, with Dexter/Apex removed. The key is the first three SKU parts,
+lowercased. No cost fields exist in these files; dealer-cost catalogs are never used.

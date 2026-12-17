@@ -4,27 +4,73 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { Gallery } from "@/components/Gallery";
 import { LeadForm } from "@/components/LeadForm";
 import { UnitCard } from "@/components/UnitCard";
-import { findLot, getUnit, getUnits, type Unit } from "@/lib/data";
+import { ModelProduct, modelPriceRange } from "@/components/product/ModelProduct";
+import { Pqr } from "@/components/product/Pqr";
+import { Reviews } from "@/components/product/Reviews";
+import { findLot, getBuildPrice, getModel, getUnit, getUnits, type Model, type Unit } from "@/lib/data";
 import { inventoryCollectionFor } from "@/lib/listing";
 import { getDealer } from "@/lib/dealers/current";
 import type { DealerConfig } from "@/lib/dealers/types";
 import { money, telHref } from "@/lib/format";
 import { sanitizeHtml } from "@/lib/html";
 
-type Props = { params: Promise<{ handle: string }> };
+type Props = { params: Promise<{ handle: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
 
-/** Resolve the unit or leave the page: unknown → 404, sold → its inventory collection (HANDOFF rule). */
+/**
+ * /products/{handle} serves both inventory units and models (build-to-order lines), as on Shopify.
+ * Unit first: unknown → 404, sold → its inventory collection (HANDOFF rule).
+ */
 async function load(handle: string) {
   const dealer = await getDealer();
-  const unit = await getUnit(dealer, handle.toLowerCase());
-  if (!unit) notFound();
-  if (unit.status === "Sold") permanentRedirect(`/collections/${inventoryCollectionFor(dealer, unit, findLot(dealer, unit.location)?.collection)}`);
-  return { dealer, unit };
+  const key = handle.toLowerCase();
+  const unit = await getUnit(dealer, key);
+  if (unit) {
+    if (unit.status === "Sold") permanentRedirect(`/collections/${inventoryCollectionFor(dealer, unit, findLot(dealer, unit.location)?.collection)}`);
+    return { kind: "unit", dealer, unit } as const;
+  }
+  const model = await getModel(dealer, key);
+  if (!model) notFound();
+  const file = model.buildPrice ? await getBuildPrice(dealer, model.buildPrice) : undefined;
+  return { kind: "model", dealer, model, file } as const;
+}
+
+function modelMetadata(model: Model): Metadata {
+  const range = modelPriceRange(model);
+  const description = model.seo?.description ??
+    `Build and price the ${model.title}${range ? `, from ${money(range.low)} list` : ""}. Pick a length, color and options and get a quote.`;
+  const image = model.images[0];
+  return {
+    title: model.seo?.title ?? model.title,
+    description,
+    alternates: { canonical: `/products/${model.handle}` },
+    openGraph: { title: model.title, description, type: "website", images: image ? [{ url: image.url, width: image.width, height: image.height }] : undefined },
+  };
+}
+
+function modelJsonLd(dealer: DealerConfig, model: Model) {
+  const range = modelPriceRange(model);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: model.title,
+    brand: model.brand ? { "@type": "Brand", name: model.brand } : undefined,
+    image: model.images.slice(0, 5).map((i) => i.url),
+    offers: range ? {
+      "@type": "AggregateOffer",
+      priceCurrency: "USD",
+      lowPrice: range.low.toFixed(2),
+      highPrice: range.high.toFixed(2),
+      offerCount: model.variants.length,
+      seller: { "@type": "Organization", name: dealer.name },
+    } : undefined,
+  };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { handle } = await params;
-  const { unit } = await load(handle);
+  const loaded = await load(handle);
+  if (loaded.kind === "model") return modelMetadata(loaded.model);
+  const { unit } = loaded;
   const lot = unit.location;
   const description = `${unit.title}. ${unit.status === "In Stock" ? "In stock at" : unit.status + ","} ${lot}. ${money(unit.price)}.`;
   const image = unit.images[0];
@@ -71,9 +117,20 @@ function jsonLd(dealer: DealerConfig, unit: Unit) {
   };
 }
 
-export default async function ProductPage({ params }: Props) {
+export default async function ProductPage({ params, searchParams }: Props) {
   const { handle } = await params;
-  const { dealer, unit } = await load(handle);
+  const loaded = await load(handle);
+  if (loaded.kind === "model") {
+    const { dealer, model, file } = loaded;
+    const v = (await searchParams).variant;
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(modelJsonLd(dealer, model)) }} />
+        <ModelProduct dealer={dealer} model={model} file={file} variant={typeof v === "string" ? v : undefined} />
+      </>
+    );
+  }
+  const { dealer, unit } = loaded;
   const { labels, priceQualifyReserve: pqr, reviews } = dealer.productPage;
   const lot = findLot(dealer, unit.location);
   const status = statusLine(unit);
@@ -167,25 +224,7 @@ export default async function ProductPage({ params }: Props) {
               </section>
             )}
 
-            {pqr && (
-              <section className="pqr" aria-label="How online pricing works">
-                <h2 className="pqr__heading">{pqr.heading}</h2>
-                <ol className="pqr__steps">
-                  {pqr.steps.map((s, i) => (
-                    <li key={s}>
-                      <span className="pqr__marker"><span className="pqr__num">{i + 1}</span><span className="pqr__rule" /></span>
-                      <span className="pqr__label">{s}</span>
-                    </li>
-                  ))}
-                </ol>
-                <div className="pqr__portal">
-                  <p className="pqr__portal-title">{pqr.portalTitle}</p>
-                  <ul className="pqr__tiles">
-                    {pqr.options.map((o) => <li key={o} className="pqr__tile">{o}</li>)}
-                  </ul>
-                </div>
-              </section>
-            )}
+            {pqr && <Pqr pqr={pqr} />}
           </div>
 
           <aside className="pdp__aside">
@@ -211,25 +250,7 @@ export default async function ProductPage({ params }: Props) {
         )}
       </div>
 
-      {reviews.items.length > 0 && (
-        <section className="reviews">
-          <div className="page-width">
-            <h2 className="reviews__heading">{reviews.heading}</h2>
-            <p className="reviews__sub">{reviews.subheading}</p>
-            <ul className="reviews__track">
-              {reviews.items.map((r) => (
-                <li key={r.name} className="review">
-                  <blockquote>{r.text}</blockquote>
-                  <p className="review__author">
-                    <span className="review__avatar" aria-hidden="true">{r.name.charAt(0).toUpperCase()}</span>
-                    <span>{r.name}<span className="review__stars" aria-label="5 stars">★★★★★</span></span>
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      )}
+      <Reviews reviews={reviews} />
 
       {related.length > 0 && (
         <section className="page-width related">

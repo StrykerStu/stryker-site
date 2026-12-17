@@ -1,0 +1,149 @@
+{
+ "model": "Stryker",
+ "code": "SCT",
+ "pull": "GN",
+ "name": "Stryker 40' SCT Gooseneck Container Tilt, (2) 12K Axles, CDL",
+ "title": "STRYKER SCT CONTAINER TILT - CDL",
+ "category": "Container Tilt",
+ "priceBook": "2026-11-16",
+ "variants": [
+  {
+   "sku": "STR-SCT-GN-40-12K",
+   "length": 40,
+   "gvwr": "25,999 lb",
+   "axleLabel": "(2) 12K axles, CDL",
+   "col": 0,
+   "name": "40' Stryker SCT Gooseneck Container Tilt Trailer - (2) 12K Axles - CDL",
+   "axleCount": 2,
+   "axleRating": 12,
+   "price": 25995
+  }
+ ],
+ "options": [
+  {
+   "id": "SCT-WINCH",
+   "desc": "18,000 lb Winch with Wireless Remote",
+   "section": "DECK",
+   "unit": "INCLUDED",
+   "col": -1,
+   "price": 0
+  },
+  {
+   "id": "SCT-AXLES",
+   "desc": "(2) 12K Oil Bath Axles, Electric Brakes",
+   "section": "RUNNING GEAR",
+   "unit": "INCLUDED",
+   "col": -1,
+   "price": 0
+  },
+  {
+   "id": "SCT-14PLY",
+   "desc": "14 Ply Tires",
+   "section": "RUNNING GEAR",
+   "unit": "INCLUDED",
+   "col": -1,
+   "price": 0
+  },
+  {
+   "id": "SCT-SPARE",
+   "desc": "Spare Tire",
+   "section": "OPTIONS",
+   "unit": "INCLUDED",
+   "col": -1,
+   "price": 0
+  }
+ ],
+ "standard": [
+  [
+   "DECK",
+   "LENGTH",
+   "40'"
+  ],
+  [
+   "DECK",
+   "WIDTH",
+   "102\""
+  ],
+  [
+   "DECK",
+   "DECK",
+   "Metal mesh, full power tilt (up and down)"
+  ],
+  [
+   "DECK",
+   "CONTAINERS",
+   "(1) 40' or (2) 20', 2 container locks"
+  ],
+  [
+   "CHASSIS",
+   "MAIN FRAME",
+   "12\" I-Beam (19 lb/ft)"
+  ],
+  [
+   "CHASSIS",
+   "GVWR",
+   "25,999 lbs (CDL)"
+  ],
+  [
+   "RUNNING GEAR",
+   "AXLES",
+   "(2) 12K oil bath axles, electric brakes"
+  ],
+  [
+   "RUNNING GEAR",
+   "TIRES",
+   "14 ply"
+  ],
+  [
+   "ACCESSORIES",
+   "WINCH",
+   "18,000 lb winch with wireless remote"
+  ],
+  [
+   "OPTIONS",
+   "SPARE TIRE",
+   "Included"
+  ]
+ ],
+ "palette": [
+  [
+   "Black",
+   "#000000"
+  ],
+  [
+   "Gray",
+   "#808080"
+  ],
+  [
+   "White",
+   "#ffffff"
+  ],
+  [
+   "Light Grey",
+   "#d3d3d3"
+  ],
+  [
+   "Red",
+   "#e20000"
+  ],
+  [
+   "Blue",
+   "#1d1dbb"
+  ],
+  [
+   "Lime Green",
+   "#32cd32"
+  ],
+  [
+   "Green",
+   "#008000"
+  ],
+  [
+   "Orange",
+   "#ff5414"
+  ]
+ ],
+ "colors": null,
+ "variantLabel": "Axles",
+ "priceWord": "Price"
+}

@@ -1,0 +1,134 @@
+import Link from "next/link";
+import { BuildAndPrice } from "@/components/build/BuildAndPrice";
+import { Gallery } from "@/components/Gallery";
+import { LeadForm } from "@/components/LeadForm";
+import { UnitCard } from "@/components/UnitCard";
+import { Pqr } from "@/components/product/Pqr";
+import { Reviews } from "@/components/product/Reviews";
+import type { BuildPriceFile } from "@/lib/build-price/types";
+import { getModelUnits, getUnits, type Model } from "@/lib/data";
+import type { DealerConfig } from "@/lib/dealers/types";
+import { moneyWhole } from "@/lib/format";
+import { getCollection, matchesCollection } from "@/lib/listing";
+
+const SHOP_INVENTORY_MAX = 8;
+
+export function modelPriceRange(model: Model) {
+  const prices = model.variants.map((v) => v.price).filter((p) => p > 0);
+  return prices.length ? { low: Math.min(...prices), high: Math.max(...prices) } : null;
+}
+
+/**
+ * A model (build-to-order) page, after the live `main-product-line-specs` section:
+ * gallery, the build & price configurator (or specs and quote when the model has no
+ * price file), Product Details, in-stock units of the model, testimonials.
+ */
+export async function ModelProduct({ dealer, model, file, variant }: { dealer: DealerConfig; model: Model; file?: BuildPriceFile; variant?: string }) {
+  const { priceQualifyReserve: pqr, reviews } = dealer.productPage;
+  const collection = model.inventoryCollection ? getCollection(dealer, model.inventoryCollection) : undefined;
+  const units = collection
+    ? (await getUnits(dealer)).filter((u) => matchesCollection(u, collection))
+    : await getModelUnits(dealer, model);
+  const range = modelPriceRange(model);
+  const formSrc = `${dealer.leadForm.src}${model.leadFormRef ? `&${dealer.leadForm.refParam}=${encodeURIComponent(model.leadFormRef)}` : ""}`;
+  const initialSku = model.variants.find((v) => v.sku && v.sku.toLowerCase() === variant?.toLowerCase())?.sku;
+  const specs = model.details.filter((g) => !g.options);
+  const optionSpecs = model.details.filter((g) => g.options);
+
+  return (
+    <>
+      <div className="page-width pdp">
+        <nav aria-label="Breadcrumb" className="breadcrumb">
+          <Link href="/">Home</Link>
+          <span aria-hidden="true">›</span>
+          {collection ? <Link href={`/collections/${collection.handle}`}>{model.category ?? collection.title}</Link> : <span>{model.category ?? "Build a Trailer"}</span>}
+        </nav>
+
+        <header className="pdp__header">
+          {model.brand && <p className="pdp__brand">{model.brand}</p>}
+          <h1 className="pdp__title">{model.title}</h1>
+        </header>
+
+        <Gallery images={model.images} title={model.title} />
+
+        {file ? (
+          <BuildAndPrice
+            file={file}
+            shopVariants={model.variants.map((v) => ({ sku: v.sku, length: v.length, price: v.price }))}
+            productTitle={model.title}
+            form={{ src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title }}
+            initialSku={initialSku}
+            after={pqr && <Pqr pqr={pqr} />}
+          />
+        ) : (
+          <div className="pdp__grid">
+            <div className="pdp__info">
+              {range && (
+                <div className="pdp-card pdp-price">
+                  <div className="pdp-price__row pdp-price__total">
+                    <span className="pdp-price__label">Starting at</span>
+                    <span className="pdp-price__value">{moneyWhole(range.low)}</span>
+                  </div>
+                  <small className="pdp-price__tax">{dealer.productPage.labels.taxNote}</small>
+                </div>
+              )}
+              {pqr && <Pqr pqr={pqr} />}
+            </div>
+            <aside className="pdp__aside">
+              <div className="pdp-card pdp-form">
+                <LeadForm src={formSrc} origin={dealer.leadForm.origin} title={dealer.leadForm.title} />
+              </div>
+            </aside>
+          </div>
+        )}
+
+        {specs.length > 0 && (
+          <section className="model-specs" aria-labelledby="model-specs">
+            <h2 id="model-specs">Product Details</h2>
+            <div className="model-specs__grid">
+              {specs.map((g, i) => <SpecGroupView key={g.title + i} group={g} />)}
+            </div>
+            {optionSpecs.length > 0 && (
+              <>
+                <h3 className="model-specs__options">Options</h3>
+                <div className="model-specs__grid">
+                  {optionSpecs.map((g, i) => <SpecGroupView key={g.title + i} group={g} />)}
+                </div>
+              </>
+            )}
+          </section>
+        )}
+      </div>
+
+      {units.length > 0 && (
+        <section className="page-width related">
+          <div className="related__head">
+            <h2>Shop Inventory</h2>
+            {collection && <Link href={`/collections/${collection.handle}`} className="related__all">View all ({units.length})</Link>}
+          </div>
+          <ul className="unit-grid">
+            {units.slice(0, SHOP_INVENTORY_MAX).map((u) => <li key={u.handle}><UnitCard unit={u} dealer={dealer} /></li>)}
+          </ul>
+        </section>
+      )}
+
+      <Reviews reviews={reviews} />
+    </>
+  );
+}
+
+function SpecGroupView({ group }: { group: Model["details"][number] }) {
+  return (
+    <div className="model-specs__group">
+      <h3>{group.title}</h3>
+      <dl>
+        {group.rows.map((r, i) => (
+          <div key={r.label + i}>
+            <dt>{r.label}</dt>
+            <dd>{r.value.split("\n").map((line, j) => <span key={j}>{line}</span>)}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  );
+}

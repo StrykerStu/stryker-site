@@ -1,0 +1,25 @@
+import type { ProductPageConfig } from "@/lib/dealers/types";
+
+/** Testimonials band shown on every product page. */
+export function Reviews({ reviews }: { reviews: ProductPageConfig["reviews"] }) {
+  if (reviews.items.length === 0) return null;
+  return (
+    <section className="reviews">
+      <div className="page-width">
+        <h2 className="reviews__heading">{reviews.heading}</h2>
+        <p className="reviews__sub">{reviews.subheading}</p>
+        <ul className="reviews__track">
+          {reviews.items.map((r) => (
+            <li key={r.name} className="review">
+              <blockquote>{r.text}</blockquote>
+              <p className="review__author">
+                <span className="review__avatar" aria-hidden="true">{r.name.charAt(0).toUpperCase()}</span>
+                <span>{r.name}<span className="review__stars" aria-label="5 stars">★★★★★</span></span>
+              </p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}

@@ -94,3 +94,49 @@ export function pickPublicUnitFields(record: Record<string, unknown>): Partial<U
   for (const key of PUBLIC_UNIT_FIELDS) if (key in record) out[key] = record[key];
   return out as Partial<Unit>;
 }
+
+/**
+ * A model (build-to-order product line), e.g. "Horizon HET Gooseneck Tilt Trailer".
+ * Public data only: retail list prices and the spec sheet shown on the live page.
+ */
+export interface ModelVariant {
+  id: string;
+  /** As shown, e.g. "20'". */
+  title: string;
+  sku?: string;
+  length?: number;
+  /** Retail list price in dollars. */
+  price: number;
+}
+
+export interface SpecGroup {
+  title: string;
+  /** True for the "Options" spec groups (available upgrades), false for standard specs. */
+  options: boolean;
+  rows: { label: string; value: string }[];
+}
+
+export interface Model {
+  handle: string;
+  title: string;
+  brand?: string;
+  /** Manufacturer model code, e.g. "HET" or "HZ7 GN". */
+  model?: string;
+  category?: string;
+  pullType?: string;
+  /** Collection listing in-stock units of this model. */
+  inventoryCollection?: string;
+  /** See Unit.leadFormRef. */
+  leadFormRef?: string;
+  /** Key of the model's build-and-price file (first three SKU parts, lowercased); none = specs and quote only. */
+  buildPrice?: string;
+  variants: ModelVariant[];
+  details: SpecGroup[];
+  images: UnitImage[];
+  seo?: { title?: string; description?: string };
+}
+
+export const PUBLIC_MODEL_FIELDS = [
+  "handle", "title", "brand", "model", "category", "pullType", "inventoryCollection", "leadFormRef",
+  "buildPrice", "variants", "details", "images", "seo",
+] as const satisfies readonly (keyof Model)[];

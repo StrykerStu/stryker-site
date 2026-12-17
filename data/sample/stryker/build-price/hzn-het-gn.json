@@ -1,0 +1,388 @@
+{
+ "model": "HET",
+ "code": "HET",
+ "pull": "GN",
+ "name": "Horizon HET Gooseneck Deckover Gravity Tilt Trailer",
+ "title": "HET DECK OVER TILT DECK TRAILER HORIZON",
+ "category": "Tilt",
+ "priceBook": "2026-09-28",
+ "variants": [
+  {
+   "sku": "HZN-HET-GN-20",
+   "length": 20,
+   "gvwr": "22.4K",
+   "axleLabel": "22.4K",
+   "col": 1,
+   "name": "HET GN 20' X 102\" 22.4K GRAVITY TILT DECK",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 20603
+  },
+  {
+   "sku": "HZN-HET-GN-22",
+   "length": 22,
+   "gvwr": "22.4K",
+   "axleLabel": "22.4K",
+   "col": 1,
+   "name": "HET GN 22' X 102\" 22.4K GRAVITY TILT DECK",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 21119
+  },
+  {
+   "sku": "HZN-HET-GN-24",
+   "length": 24,
+   "gvwr": "22.4K",
+   "axleLabel": "22.4K",
+   "col": 1,
+   "name": "HET GN 24' X 102\" 22.4K GRAVITY TILT DECK",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 21461
+  },
+  {
+   "sku": "HZN-HET-GN-26",
+   "length": 26,
+   "gvwr": "22.4K",
+   "axleLabel": "22.4K",
+   "col": 1,
+   "name": "HET GN 26' X 102\" 22.4K GRAVITY TILT DECK",
+   "axleCount": 2,
+   "axleRating": 10,
+   "price": 21920
+  }
+ ],
+ "options": [
+  {
+   "id": "HET-104",
+   "desc": "12k Ram 2 Speed Jacks",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 307
+  },
+  {
+   "id": "HET-106",
+   "desc": "12k Hydraulic Jacks",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 2207
+  },
+  {
+   "id": "HET-302",
+   "desc": "6\" GN Riser Increase",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 559
+  },
+  {
+   "id": "503-007",
+   "desc": "Shocker Hitch 2,5/16\" GN Coupler (30,000 lbs)",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 1844
+  },
+  {
+   "id": "HET-115",
+   "desc": "12k Hydraulic Jacks w/ Low Temperature Hydraulic Oil",
+   "section": "TONGUE",
+   "col": -1,
+   "price": 2256
+  },
+  {
+   "id": "HET-402",
+   "desc": "12\" Crossmember Spacing",
+   "section": "DECK",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 18.1584
+  },
+  {
+   "id": "506-005",
+   "desc": "Full Deck Blackwood \"Classic\" Rubber Infused Lumber",
+   "section": "DECK",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 44.6976
+  },
+  {
+   "id": "HET-420",
+   "desc": "12ga. Diamond Plate Steel Deck",
+   "section": "DECK",
+   "unit": "PER LINEAR FT",
+   "col": -1,
+   "price": 62.856
+  },
+  {
+   "id": "508-001",
+   "desc": "4 - D-Rings (1/2\" - 12,000 lbs) Welded Across Deck",
+   "section": "DECK",
+   "col": -1,
+   "price": 98
+  },
+  {
+   "id": "508-002",
+   "desc": "6 - D-Rings (1/2\" - 12,000 lbs) Welded Across Deck",
+   "section": "DECK",
+   "col": -1,
+   "price": 140
+  },
+  {
+   "id": "508-003",
+   "desc": "8 - D-Rings (1/2\" - 12,000 lbs) Welded Across Deck",
+   "section": "DECK",
+   "col": -1,
+   "price": 184
+  },
+  {
+   "id": "HET-219",
+   "desc": "Storage - Box Integrated In Deck In Front Of Trailer (37\"L x 35\"W x 10\"D)",
+   "section": "DECK",
+   "col": -1,
+   "price": 461
+  },
+  {
+   "id": "HET-428",
+   "desc": "1/2\" Bolt On Traction Cleats On Tilt Deck",
+   "section": "DECK",
+   "col": -1,
+   "price": 363
+  },
+  {
+   "id": "509-016",
+   "desc": "Tuff Wireless 2 Button Remote (Hydraulic Jacks)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 799
+  },
+  {
+   "id": "509-018",
+   "desc": "Tuff Wireless 4 Button Remote (Hydraulic Jacks - Winch)",
+   "section": "LIFT SYSTEM",
+   "col": -1,
+   "price": 971
+  },
+  {
+   "id": "504-012",
+   "desc": "13.5k Steel Cable Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 2004
+  },
+  {
+   "id": "504-013",
+   "desc": "13.5k Synthetic Rope Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 2312
+  },
+  {
+   "id": "504-014",
+   "desc": "17.5k Steel Cable Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 2549
+  },
+  {
+   "id": "504-015",
+   "desc": "17.5k Synthetic Rope Winchmax Winch",
+   "section": "LIFT SYSTEM",
+   "group": "WINCH ADD ON (INSTALLED IN STORAGE BOX ON NECK)",
+   "col": -1,
+   "price": 3317
+  },
+  {
+   "id": "501-008",
+   "desc": "ST235/75R17.5 18 Ply Tire Super Single (6,005 lbs)",
+   "section": "RUNNING GEAR",
+   "group": "SPARE TIRE OPTION:",
+   "col": -1,
+   "price": 433
+  },
+  {
+   "id": "505-001",
+   "desc": "7.5 Watt Solar Panel",
+   "section": "ELECTRICAL AND LIGHTING",
+   "col": -1,
+   "price": 545
+  },
+  {
+   "id": "HET-305",
+   "desc": "2 - Cargo Lights Mounted On Riser",
+   "section": "ELECTRICAL AND LIGHTING",
+   "col": -1,
+   "price": 629
+  },
+  {
+   "id": "HET-818",
+   "desc": "18ft Zinc Primer Undercoat",
+   "section": "FINISH",
+   "col": -1,
+   "price": 810
+  },
+  {
+   "id": "HET-815",
+   "desc": "20ft & Up Zinc Primer Undercoat",
+   "section": "FINISH",
+   "col": -1,
+   "price": 1090
+  },
+  {
+   "id": "HET-802",
+   "desc": "Fenders Painted Black",
+   "section": "FINISH",
+   "col": -1,
+   "price": 461
+  }
+ ],
+ "standard": [
+  [
+   "WEIGHT RATINGS",
+   "GVWR",
+   "22,400 lbs"
+  ],
+  [
+   "TONGUE",
+   "TONGUE",
+   "Neckboss 10\" Engineered I-Beam"
+  ],
+  [
+   "TONGUE",
+   "TOOLBOX",
+   "Mega Lockable Toolbox"
+  ],
+  [
+   "TONGUE",
+   "COUPLER",
+   "Adjustable 2-5/16\" GN Coupler (30,000 lbs)"
+  ],
+  [
+   "TONGUE",
+   "JACKS",
+   "2 Side Wind Spring Loaded Drop Jack Legs (12,000 lbs)"
+  ],
+  [
+   "TONGUE",
+   "SAFETY CHAINS",
+   "3/8\" Grade 70 Safety Chain w/ Clevis Hook (2 each)"
+  ],
+  [
+   "TONGUE",
+   "SPARE",
+   "Weld On Spare Tire Mount"
+  ],
+  [
+   "TONGUE",
+   "STORAGE BEHIND NECK",
+   "Chain Rack & Storage Box / Winch Ready"
+  ],
+  [
+   "CHASSIS",
+   "MAIN FRAME",
+   "10\" I-Beam (17 lbs/ft)"
+  ],
+  [
+   "DECK",
+   "DECK",
+   "16' Tilt Deck"
+  ],
+  [
+   "DECK",
+   "DECK WIDTH",
+   "102\""
+  ],
+  [
+   "DECK",
+   "WIDTH BETWEEN FENDERS",
+   "82\""
+  ],
+  [
+   "DECK",
+   "FLOORING",
+   "Pine Lumber Floor"
+  ],
+  [
+   "DECK",
+   "CROSSMEMBERS",
+   "3\" Channel (3.50 lbs/ft) 16\" Spacing"
+  ],
+  [
+   "DECK",
+   "D-RINGS",
+   "2 - D-Rings In Between Fenders"
+  ],
+  [
+   "DECK",
+   "SIDES",
+   "1,5/8\" x 3,5/8\" (ID) Stake Pockets (Spaced At 24\")"
+  ],
+  [
+   "DECK",
+   "TIE DOWN SLOTS",
+   "Slots for Latch On Tie Down Fittings Front End Of Deck BOLT ON SWIVEL 2 - Flush Mount Galvanized Swivel D-Rings D-RINGS Front Of Trailer"
+  ],
+  [
+   "DECK",
+   "FENDERS",
+   "102\" Wide With 1/4\" Thick Drive Over Fenders (2,500 lbs p/fender) when weight Distributed cross length of Fender"
+  ],
+  [
+   "TILT SYSTEM",
+   "FRAME",
+   "2\" x 8\" x 7ga. Tubing Bed Frame (Tilt)"
+  ],
+  [
+   "TILT SYSTEM",
+   "SYSTEM",
+   "Gravity Up / Down"
+  ],
+  [
+   "TILT SYSTEM",
+   "CYLINDER",
+   "1 - 3\" x 16\" Cylinder"
+  ],
+  [
+   "TILT SYSTEM",
+   "TANK",
+   "Large Reservoir"
+  ],
+  [
+   "TILT SYSTEM",
+   "VALVE",
+   "3 Way Valve"
+  ],
+  [
+   "RUNNING GEAR",
+   "TIRES",
+   "ST235/75R17.5 18 Ply Tires Super Single (6,005 lbs)"
+  ],
+  [
+   "RUNNING GEAR",
+   "RIMS",
+   "17.5\" Black Mod Wheels"
+  ],
+  [
+   "RUNNING GEAR",
+   "AXLES",
+   "2 - 10k Electric Brake Super Single Oil Bath Torsion Axles"
+  ],
+  [
+   "RUNNING GEAR",
+   "SUSPENSION",
+   "Torsion"
+  ],
+  [
+   "ELECTRICAL AND LIGHTING",
+   "LIGHTS",
+   "DOT Approved Tecniq LED Lights"
+  ],
+  [
+   "FINISH",
+   "PAINT",
+   "6 Stage Powdercoat"
+  ]
+ ],
+ "colors": null
+}
