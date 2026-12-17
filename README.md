@@ -212,4 +212,4 @@ live store were made site-relative in the export.
 - The model page's featured
   video, and the options table under Product Details.
 - `/pages/truck` (truck accessories, out of scope) and the `/blogs/news` footer link.
-- Redirects and the PRO export.
+- Redirects and the PRO export (field mapping and gaps: `docs/pro-feed.md`).
