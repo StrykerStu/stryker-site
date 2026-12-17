@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { DealerConfig } from "@/lib/dealers/types";
-import { findLot, type Unit } from "@/lib/data";
+import type { Unit } from "@/lib/data";
 import { Badge } from "./Badge";
 import { Price } from "./Price";
 
@@ -25,7 +25,6 @@ function statusInfo(unit: Unit) {
 export function UnitCard({ unit, dealer, priority = false }: { unit: Unit; dealer: DealerConfig; priority?: boolean }) {
   const s = dealer.theme;
   const image = unit.images[0];
-  const lot = findLot(dealer, unit.location);
   const status = statusInfo(unit);
   const showStatusBadge = status.badgeSetting != null && s[status.badgeSetting] === true;
   const href = `/products/${unit.handle}`;
@@ -60,7 +59,14 @@ export function UnitCard({ unit, dealer, priority = false }: { unit: Unit; deale
           <p className="unit-card__subtitle">{unit.upgrades}</p>
         )}
         <p className="unit-card__location">
-          <span>{status.line}</span> <strong>{lot?.name ?? unit.location}</strong>
+          <span>
+            {status.line} <strong>{unit.location}</strong>
+          </span>
+          {unit.stockNumber && (
+            <span className="unit-card__stock">
+              Stock #: <strong>{unit.stockNumber}</strong>
+            </span>
+          )}
         </p>
         {unit.glances && unit.glances.length > 0 && (
           <dl className="unit-card__glances">
@@ -73,11 +79,6 @@ export function UnitCard({ unit, dealer, priority = false }: { unit: Unit; deale
               </div>
             ))}
           </dl>
-        )}
-        {unit.vin6 && (
-          <p className="unit-card__vin">
-            VIN: <strong>…{unit.vin6}</strong>
-          </p>
         )}
       </div>
 

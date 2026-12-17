@@ -5,6 +5,7 @@ import { Gallery } from "@/components/Gallery";
 import { LeadForm } from "@/components/LeadForm";
 import { UnitCard } from "@/components/UnitCard";
 import { findLot, getUnit, getUnits, type Unit } from "@/lib/data";
+import { inventoryCollectionFor } from "@/lib/listing";
 import { getDealer } from "@/lib/dealers/current";
 import type { DealerConfig } from "@/lib/dealers/types";
 import { money, telHref } from "@/lib/format";
@@ -17,7 +18,7 @@ async function load(handle: string) {
   const dealer = await getDealer();
   const unit = await getUnit(dealer, handle.toLowerCase());
   if (!unit) notFound();
-  if (unit.status === "Sold") permanentRedirect(`/collections/${unit.inventoryCollection ?? "shop-trailers"}`);
+  if (unit.status === "Sold") permanentRedirect(`/collections/${inventoryCollectionFor(dealer, unit, findLot(dealer, unit.location)?.collection)}`);
   return { dealer, unit };
 }
 
@@ -117,7 +118,7 @@ export default async function ProductPage({ params }: Props) {
         <nav aria-label="Breadcrumb" className="breadcrumb">
           <Link href="/">Home</Link>
           <span aria-hidden="true">›</span>
-          <Link href={`/collections/${unit.inventoryCollection ?? "shop-trailers"}`}>{unit.category ?? "Trailer Inventory"}</Link>
+          <Link href={`/collections/${inventoryCollectionFor(dealer, unit, lot?.collection)}`}>{unit.category ?? "Trailer Inventory"}</Link>
         </nav>
 
         <header className="pdp__header">

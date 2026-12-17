@@ -4,23 +4,95 @@
     "vin6": "019990",
     "vin": "3H7BT2422VR019990",
     "stockNumber": "019990",
+    "year": "2027",
+    "color": "Black",
     "title": "24' Horizon HET Bumper Pull Equipment Tilt Trailer Drive Over Fenders - (2) 10K Axles 019990",
     "upgrades": "10k Axles, Driver Over Fenders, Tool Box, Spare Tire",
     "brand": "Horizon",
+    "model": "HET",
     "category": "Equipment Tilt",
+    "tags": [
+      "Equipment Tilt"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-07-01T00:00:00Z",
     "condition": "New",
-    "year": "2027",
-    "color": "Black",
     "status": "In Stock",
-    "location": "Ocala, FL",
     "arrivalDate": "2026-09-26",
+    "location": "Ocala, FL",
     "price": 14995,
     "compareAtPrice": 19995,
     "closeout": true,
     "lengthFt": 24,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Height",
+        "value": "25\""
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "18"
+      }
+    ],
+    "description": "<p>24'x102\" Horizon HET Equipment Tilt</p>",
     "inventoryCollection": "equipment-trailers-inventory",
     "leadFormRef": "10538686054689",
-    "description": "<p>24'x102\" Horizon HET Equipment Tilt</p>",
     "images": [
       {
         "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/6e8ebb5b-3218-49a3-bdef-942b15f00788.jpg?v=1796798170",
@@ -92,70 +164,6 @@
         "width": 1600,
         "height": 1200
       }
-    ],
-    "specs": [
-      {
-        "label": "Trailer Type",
-        "value": "Equipment Tilt"
-      },
-      {
-        "label": "Pull type",
-        "value": "Bumper Pull"
-      },
-      {
-        "label": "GVWR",
-        "value": "20,000"
-      },
-      {
-        "label": "Length",
-        "value": "24'"
-      },
-      {
-        "label": "Height",
-        "value": "25\""
-      },
-      {
-        "label": "Width",
-        "value": "102\""
-      },
-      {
-        "label": "Axles",
-        "value": "2"
-      },
-      {
-        "label": "Axle Capacity",
-        "value": "10,000"
-      },
-      {
-        "label": "Tire Ply",
-        "value": "18"
-      }
-    ],
-    "glances": [
-      {
-        "label": "Pull type",
-        "value": "Bumper Pull"
-      },
-      {
-        "label": "GVWR",
-        "value": "20,000"
-      },
-      {
-        "label": "Trailer Type",
-        "value": "Equipment Tilt"
-      },
-      {
-        "label": "Length",
-        "value": "24'"
-      },
-      {
-        "label": "Axles",
-        "value": "2"
-      },
-      {
-        "label": "Axle Capacity",
-        "value": "10,000"
-      }
     ]
   },
   {
@@ -163,22 +171,103 @@
     "vin6": "302134",
     "vin": "46UDD1421S1302134",
     "stockNumber": "302134",
+    "year": "2025",
+    "color": "Blue",
     "title": "14' LPT BP Low Profile Dump Trailer - 8k Axles - Telescopic 302134",
     "upgrades": "Telescopic lift",
     "brand": "Diamond C",
+    "model": "LPT BP",
     "category": "Bumper Pull Dump",
+    "tags": [
+      "Bumper Pull Dump"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "8,000",
+    "rampType": "Slide In Ramps",
+    "listedAt": "2026-06-10T00:00:00Z",
     "condition": "New",
-    "year": "2025",
-    "color": "Blue",
     "status": "In Stock",
-    "location": "Distribution Center",
     "arrivalDate": "2025-06-10",
+    "location": "Distribution Center",
     "price": 16995,
     "compareAtPrice": 21995,
     "lengthFt": 22,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "18,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Length",
+        "value": "22'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "18,000"
+      },
+      {
+        "label": "Length",
+        "value": "22'"
+      },
+      {
+        "label": "Height",
+        "value": "32\""
+      },
+      {
+        "label": "Width",
+        "value": "81\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Slide In Ramps"
+      },
+      {
+        "label": "Lift Type",
+        "value": "Telescopic"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "18"
+      }
+    ],
+    "description": "<p>22'x81\" Diamond C LPT BP Bumper Pull Dump</p>",
     "inventoryCollection": "bumper-pull-dump-inventory",
     "leadFormRef": "10827216847137",
-    "description": "<p>22'x81\" Diamond C LPT BP Bumper Pull Dump</p>",
     "images": [
       {
         "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c0273028-ba17-4889-98cf-0c3d2ba641f7.jpg?v=1797463266",
@@ -265,97 +354,89 @@
         "width": 1000,
         "height": 750
       }
-    ],
-    "specs": [
-      {
-        "label": "Trailer Type",
-        "value": "Bumper Pull Dump"
-      },
-      {
-        "label": "Pull type",
-        "value": "Bumper Pull"
-      },
-      {
-        "label": "GVWR",
-        "value": "18,000"
-      },
-      {
-        "label": "Length",
-        "value": "22'"
-      },
-      {
-        "label": "Height",
-        "value": "32\""
-      },
-      {
-        "label": "Width",
-        "value": "81\""
-      },
-      {
-        "label": "Axles",
-        "value": "2"
-      },
-      {
-        "label": "Axle Capacity",
-        "value": "8,000"
-      },
-      {
-        "label": "Ramp Type",
-        "value": "Slide In Ramps"
-      },
-      {
-        "label": "Lift Type",
-        "value": "Telescopic"
-      },
-      {
-        "label": "Tire Ply",
-        "value": "18"
-      }
-    ],
-    "glances": [
-      {
-        "label": "Pull type",
-        "value": "Bumper Pull"
-      },
-      {
-        "label": "GVWR",
-        "value": "18,000"
-      },
-      {
-        "label": "Trailer Type",
-        "value": "Bumper Pull Dump"
-      },
-      {
-        "label": "Length",
-        "value": "22'"
-      },
-      {
-        "label": "Axles",
-        "value": "2"
-      },
-      {
-        "label": "Axle Capacity",
-        "value": "8,000"
-      }
     ]
   },
   {
     "handle": "sp101794",
     "stockNumber": "SP101794",
-    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101794",
-    "brand": "Ascend",
-    "category": "Container Tilt",
-    "condition": "New",
     "year": "2027",
     "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101794",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "listedAt": "2026-12-01T00:00:00Z",
+    "condition": "New",
     "status": "On Order",
     "location": "Eloy, AZ",
     "price": 25995,
     "compareAtPrice": 29995,
     "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt</p>",
     "inventoryCollection": "container-tilt-deckover-trailers-inventory",
     "leadFormRef": "10827125129505",
-    "description": "<p>40'x102\" Ascend SCT Container Tilt</p>",
     "images": [
       {
         "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c2bac71f-d1c3-4c90-827c-666b8492a6c3.jpg?v=1796794584",
@@ -407,37 +488,32 @@
         "width": 1000,
         "height": 750
       }
+    ]
+  },
+  {
+    "handle": "bundle-b-1010",
+    "stockNumber": "B-1010",
+    "year": "2026",
+    "color": "Black",
+    "title": "Horizon 20' HRD GN Roll off Bundle (2) 10k Axles + 2 Bins w/ 4' Walls B-1010",
+    "upgrades": "20k Synthetic Rope Upgrade, Spare Tire",
+    "brand": "Horizon",
+    "category": "Roll Off Packages",
+    "tags": [
+      "Roll Off Base Trailer",
+      "Roll Off Packages"
     ],
-    "specs": [
-      {
-        "label": "Trailer Type",
-        "value": "Container Tilt"
-      },
-      {
-        "label": "Pull type",
-        "value": "Gooseneck"
-      },
-      {
-        "label": "GVWR",
-        "value": "25,999"
-      },
-      {
-        "label": "Length",
-        "value": "40'"
-      },
-      {
-        "label": "Width",
-        "value": "102\""
-      },
-      {
-        "label": "Axles",
-        "value": "2"
-      },
-      {
-        "label": "Axle Capacity",
-        "value": "12,000"
-      }
-    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-11-01T00:00:00Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-09-26",
+    "location": "Alabama",
+    "price": 29995,
+    "compareAtPrice": 34995,
+    "lengthFt": 20,
     "glances": [
       {
         "label": "Pull type",
@@ -445,15 +521,15 @@
       },
       {
         "label": "GVWR",
-        "value": "25,999"
+        "value": "25,000"
       },
       {
         "label": "Trailer Type",
-        "value": "Container Tilt"
+        "value": "Roll Off Packages"
       },
       {
         "label": "Length",
-        "value": "40'"
+        "value": "20'"
       },
       {
         "label": "Axles",
@@ -461,29 +537,46 @@
       },
       {
         "label": "Axle Capacity",
-        "value": "12,000"
+        "value": "10,000"
       }
-    ]
-  },
-  {
-    "handle": "bundle-b-1010",
-    "stockNumber": "B-1010",
-    "title": "Horizon 20' HRD GN Roll off Bundle (2) 10k Axles + 2 Bins w/ 4' Walls B-1010",
-    "upgrades": "20k Synthetic Rope Upgrade, Spare Tire",
-    "brand": "Horizon",
-    "category": "Roll Off Packages",
-    "condition": "New",
-    "year": "2026",
-    "color": "Black",
-    "status": "In Stock",
-    "location": "Alabama",
-    "arrivalDate": "2026-09-26",
-    "price": 29995,
-    "compareAtPrice": 34995,
-    "lengthFt": 20,
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Packages"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,000"
+      },
+      {
+        "label": "Length",
+        "value": "20'"
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "Telescopic 24k"
+      }
+    ],
+    "description": "<div>Package B-1010 includes:</div><ul><li>20' Horizon HRD Gooseneck Roll Off Base Trailer Telescopic 24k Lift - (2) 10K Axles (stock #020328)</li><li>20' Horizon HDZ Roll Off Bin 4' Wall + Tarp (stock #9723)</li><li>20' Horizon HDZ Roll Off Bin 4' Wall + Tarp (stock #9746)</li></ul>",
     "inventoryCollection": "roll-off-packages",
     "leadFormRef": "10822773047585",
-    "description": "<div>Package B-1010 includes:</div><ul><li>20' Horizon HRD Gooseneck Roll Off Base Trailer Telescopic 24k Lift - (2) 10K Axles (stock #020328)</li><li>20' Horizon HDZ Roll Off Bin 4' Wall + Tarp (stock #9723)</li><li>20' Horizon HDZ Roll Off Bin 4' Wall + Tarp (stock #9746)</li></ul>",
     "images": [
       {
         "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-pkg-c00b60eb-b-1010-real-v3-package.jpg?v=1796962891",
@@ -535,23 +628,80 @@
         "width": 1000,
         "height": 750
       }
+    ]
+  },
+  {
+    "handle": "strykerb-315",
+    "vin6": "017737",
+    "vin": "3H7BU1427TR017737",
+    "stockNumber": "017737",
+    "year": "2026",
+    "color": "Red",
+    "title": "14' Horizon UTZ Bumper Pull Utility Trailer - (2) 3.5K Axles 017737",
+    "brand": "Horizon",
+    "model": "UTZ",
+    "category": "Utility & SXS",
+    "tags": [
+      "Utility & SXS"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "3,500",
+    "listedAt": "2026-07-28T02:41:27Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-06-02",
+    "location": "Ocala, FL",
+    "price": 4495.0,
+    "compareAtPrice": 8395.0,
+    "closeout": true,
+    "lengthFt": 14,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,600"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
     ],
     "specs": [
       {
         "label": "Trailer Type",
-        "value": "Roll Off Packages"
+        "value": "Utility & SXS"
       },
       {
         "label": "Pull type",
-        "value": "Gooseneck"
+        "value": "Bumper Pull"
       },
       {
         "label": "GVWR",
-        "value": "25,000"
+        "value": "7,600"
       },
       {
         "label": "Length",
-        "value": "20'"
+        "value": "14'"
+      },
+      {
+        "label": "Height",
+        "value": "22\""
       },
       {
         "label": "Width",
@@ -563,13 +713,700 @@
       },
       {
         "label": "Axle Capacity",
-        "value": "10,000"
+        "value": "3,500"
+      }
+    ],
+    "description": "<p>14'x83\" Horizon UTZ Utility &amp; SXS<br><br></p>",
+    "leadFormRef": "10458256703777",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/4c042a0f-28b7-4899-8dd5-47c973933038.jpg?v=1797448553",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/315-3458.lg.jpg?v=1788459505",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/315-3756.lg.jpg?v=1788459505",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-382",
+    "vin6": "016044",
+    "vin": "3H7BH2024TR016044",
+    "stockNumber": "016044",
+    "year": "2026",
+    "color": "Ash Gray",
+    "title": "20' Horizon CHZ Equipment Trailer Drive Over Fenders - (2) 5.2K Axles 016044",
+    "brand": "Horizon",
+    "model": "CHZ",
+    "category": "Low Profile Equipment Trailers",
+    "tags": [
+      "Low Profile Equipment Trailers"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "5,200",
+    "listedAt": "2026-07-28T02:40:03Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-06-05",
+    "location": "Ocala, FL",
+    "price": 9495.0,
+    "compareAtPrice": 14695.0,
+    "closeout": true,
+    "lengthFt": 18,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Low Profile Equipment Trailers"
+      },
+      {
+        "label": "Length",
+        "value": "18'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "5,200"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Low Profile Equipment Trailers"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "Length",
+        "value": "18'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "5,200"
+      }
+    ],
+    "description": "<p>18'x102\" Horizon CHZ Low Profile Equipment Trailers<br><br></p>",
+    "leadFormRef": "10458254180641",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c9b7df48-fe27-41bb-b320-3e1512513781.jpg?v=1797448592",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/382-3499.lg.jpg?v=1790080741",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/382-3792.lg.jpg?v=1788459546",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-249",
+    "vin6": "004439",
+    "vin": "7X8GD1420TS004439",
+    "stockNumber": "004439",
+    "year": "2026",
+    "color": "Charcoal Grey",
+    "title": "14' Hillcrest Gooseneck Dump Trailer Telescopic 40\" Side Walls - (2) 7K Axles 004439",
+    "brand": "Hillcrest",
+    "model": "HCDT GN",
+    "category": "Gooseneck Dump",
+    "tags": [
+      "Gooseneck Dump"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "rampType": "Slide In Ramps",
+    "listedAt": "2026-12-07T17:42:47Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-06-19",
+    "location": "Ocala, FL",
+    "price": 11495.0,
+    "compareAtPrice": 16795.0,
+    "closeout": true,
+    "lengthFt": 14,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,900"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Gooseneck Dump"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Gooseneck Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,900"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Height",
+        "value": "40\""
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Slide In Ramps"
       },
       {
         "label": "Lift Type",
-        "value": "Telescopic 24k"
+        "value": "Telescopic"
       }
     ],
+    "description": "<p>14'x83\" Hillcrest HCDT GN Gooseneck Dump<br><br></p>",
+    "leadFormRef": "10827216617761",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/321174bc-ad7f-4b93-aaa7-f0449bdd1c2a.jpg?v=1797463267",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/14-hillcrest-gooseneck-dump-trailer-telescopic-40-side-walls-2-7k-axles-004439-2009384.jpg?v=1797463267",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/249-3723.lg.jpg?v=1797463265",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-501",
+    "vin6": "003901",
+    "vin": "3F7BGP326TA003901",
+    "stockNumber": "003901",
+    "year": "2026",
+    "color": "Black",
+    "title": "32' Stryker Gooseneck (2) 7K Axles Straight Deck 003901",
+    "upgrades": "14 ply tires",
+    "brand": "Ascend",
+    "model": "SGN-SW",
+    "category": "Super Single Deckover",
+    "tags": [
+      "DO 7K SD",
+      "Super Single Deckover"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "rampType": "Slide In Ramps",
+    "listedAt": "2026-07-28T03:39:43Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-01-23",
+    "location": "Distribution Center",
+    "price": 11995.0,
+    "compareAtPrice": 16595.0,
+    "closeout": true,
+    "lengthFt": 32,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,600"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Super Single Deckover"
+      },
+      {
+        "label": "Length",
+        "value": "32'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Super Single Deckover"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,600"
+      },
+      {
+        "label": "Length",
+        "value": "32'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Slide In Ramps"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>32'x102\" Ascend SGN-SW Super Single Deckover<br><br></p>",
+    "leadFormRef": "10458311360801",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/f62318ff-338a-4a8f-995a-354aebf22e61.jpg?v=1796798184",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/501-3588.lg.jpg?v=1788459566",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/501-3852.lg.jpg?v=1788459566",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-495",
+    "vin6": "003802",
+    "vin": "3F7BTP246TA003802",
+    "stockNumber": "003802",
+    "year": "2026",
+    "color": "Black",
+    "title": "24' Tilt Trailer Drive Over Fenders, 8K Axles 003802",
+    "upgrades": "16' + 8'",
+    "brand": "Ascend",
+    "model": "STLT",
+    "category": "Equipment Tilt",
+    "tags": [
+      "Equipment Tilt"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "8,000",
+    "listedAt": "2026-07-28T03:39:35Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-02-06",
+    "location": "Distribution Center",
+    "price": 10995.0,
+    "compareAtPrice": 13595.0,
+    "closeout": true,
+    "lengthFt": 24,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "16,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "16,000"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      }
+    ],
+    "description": "<p>24'x83\" Ascend STLT Equipment Tilt<br><br></p>",
+    "leadFormRef": "10458311164193",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/72d3626c-7f32-4369-8186-3fa242e8ef59.jpg?v=1797035546",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/495-3847.lg.jpg?v=1788460433",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/495-4100.lg.jpg?v=1788460433",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-509",
+    "vin6": "003902",
+    "vin": "3F7BGP253TA003902",
+    "stockNumber": "003902",
+    "year": "2026",
+    "color": "Black",
+    "title": "25' Stryker Gooseneck Deckover Trailer Straight Deck - (2) 7K Axles 003902",
+    "upgrades": "14 Ply Tires - 15",
+    "brand": "Ascend",
+    "model": "SGN-SW",
+    "category": "Super Single Deckover",
+    "tags": [
+      "DO 7K SD",
+      "Super Single Deckover"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "rampType": "Slide In Ramps",
+    "listedAt": "2026-07-28T03:39:52Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-01-23",
+    "location": "Distribution Center",
+    "price": 11995.0,
+    "compareAtPrice": 15695.0,
+    "lengthFt": 25,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Super Single Deckover"
+      },
+      {
+        "label": "Length",
+        "value": "25'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Super Single Deckover"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Length",
+        "value": "25'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Slide In Ramps"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>25'x102\" Ascend SGN-SW Super Single Deckover<br><br></p>",
+    "leadFormRef": "10458311655713",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/7c7fbf50-e021-4e0b-a6e6-45167ed5031e.jpg?v=1796798185",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/509-3595.lg.jpg?v=1788459562",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/509-3859.lg.jpg?v=1788459562",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-508",
+    "vin6": "004069",
+    "vin": "3F7BTP167TA004069",
+    "stockNumber": "004069",
+    "year": "2026",
+    "color": "Black",
+    "title": "16' Utility Trailer (2) 3.5K Axles, 77\" Wide, Side Ramps and 4' Gate 004069",
+    "brand": "Ascend",
+    "model": "SUT",
+    "category": "Utility & SXS",
+    "tags": [
+      "Utility & SXS"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "3,500",
+    "rampType": "4' Gate",
+    "listedAt": "2026-07-28T03:39:51Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-02-24",
+    "location": "Distribution Center",
+    "price": 3495.0,
+    "compareAtPrice": 4595.0,
+    "closeout": true,
+    "lengthFt": 16,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,000"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Width",
+        "value": "77\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "4' Gate"
+      }
+    ],
+    "description": "<p>16'x77\" Ascend SUT Utility &amp; SXS<br><br></p>",
+    "leadFormRef": "10458311622945",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/4d372537-ea30-46eb-9188-8839330fe057.jpg?v=1796798182",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/508-3594.lg.jpg?v=1788459564",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/508-3858.lg.jpg?v=1788459564",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-58",
+    "vin6": "004015",
+    "vin": "3H7GF3621RR004015",
+    "stockNumber": "004015",
+    "year": "2026",
+    "color": "Black",
+    "title": "36' Horizon FHZ Gooseneck Dual Wheel Deckover Trailer Mega Ramps - (2) 10K Axles 004015",
+    "brand": "Horizon",
+    "model": "FHZ",
+    "category": "Dual Wheel Deckover",
+    "tags": [
+      "DO 10K MR DW",
+      "Dual Wheel Deckover"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "rampType": "Mega Ramps",
+    "listedAt": "2026-07-27T21:42:16Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-06-25",
+    "location": "Distribution Center",
+    "price": 13995.0,
+    "compareAtPrice": 20295.0,
+    "lengthFt": 36,
     "glances": [
       {
         "label": "Pull type",
@@ -581,11 +1418,11 @@
       },
       {
         "label": "Trailer Type",
-        "value": "Roll Off Packages"
+        "value": "Dual Wheel Deckover"
       },
       {
         "label": "Length",
-        "value": "20'"
+        "value": "36'"
       },
       {
         "label": "Axles",
@@ -594,6 +1431,4032 @@
       {
         "label": "Axle Capacity",
         "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Dual Wheel Deckover"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,000"
+      },
+      {
+        "label": "Length",
+        "value": "36'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Mega Ramps"
+      }
+    ],
+    "description": "<p>36'x102\" Horizon FHZ Dual Wheel Deckover<br><br></p>",
+    "leadFormRef": "10457991282977",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c26ce8fc-0981-41b5-8139-b184ff2c8dde.jpg?v=1796798188",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/41944957-b50d-4f3b-b867-2ad4bd227e59.jpg?v=1796328392",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b3677a43-018b-4a53-931d-54efd836cdd7.jpg?v=1796328392",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-569",
+    "vin6": "011355",
+    "vin": "3F8GF3223T1011355",
+    "stockNumber": "011355",
+    "year": "2026",
+    "color": "Charcoal",
+    "title": "Dura-Haul DKO 011355",
+    "upgrades": "12k Axles, Mega Ramps, Electric Brakes",
+    "brand": "Dura-Haul",
+    "model": "DKO",
+    "category": "Dual Wheel Deckover",
+    "tags": [
+      "DO 12K MR",
+      "Dual Wheel Deckover"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "rampType": "Mega Ramps",
+    "listedAt": "2026-08-07T16:39:59Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2025-10-29",
+    "location": "Alabama",
+    "price": 16395.0,
+    "compareAtPrice": 23595.0,
+    "lengthFt": 32,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Dual Wheel Deckover"
+      },
+      {
+        "label": "Length",
+        "value": "32'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Dual Wheel Deckover"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "Length",
+        "value": "32'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Mega Ramps"
+      }
+    ],
+    "description": "<p>32'x102\" Dura-Haul DKO Dual Wheel Deckover<br><br></p>",
+    "leadFormRef": "10484033454369",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/956e4633-824a-4788-83f6-887266b01332.jpg?v=1796798189",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c1e2b543-1a52-4363-ad1b-ab6423c9469b.jpg?v=1796798190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/d121b5f7-839c-4fe2-85bb-38028699fbdb.jpg?v=1796798189",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-5",
+    "vin6": "011358",
+    "vin": "3F8GF3229T1011358",
+    "stockNumber": "011358",
+    "year": "2026",
+    "color": "Charcoal",
+    "title": "32' DKO Gooseneck Deckover 27' + 5' Mega Ramps (2) 12K Axles 011358",
+    "upgrades": "12k Axles, Mega Ramps, Electric Brakes",
+    "brand": "Dura-Haul",
+    "model": "DKO",
+    "category": "Super Single Deckover",
+    "tags": [
+      "DO 12K MR",
+      "Super Single Deckover"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "rampType": "Mega Ramps",
+    "listedAt": "2026-07-27T21:43:04Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2025-10-30",
+    "location": "Distribution Center",
+    "price": 17495.0,
+    "compareAtPrice": 19795.0,
+    "closeout": true,
+    "lengthFt": 32,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Super Single Deckover"
+      },
+      {
+        "label": "Length",
+        "value": "32'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Super Single Deckover"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "Length",
+        "value": "32'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Mega Ramps"
+      }
+    ],
+    "description": "<p>32'x102\" Dura-Haul DKO Super Single Deckover<br><br></p>",
+    "leadFormRef": "10457992626465",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/8579118d-f62f-48de-9149-caa56e9087c2.jpg?v=1796798183",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/5-3243.lg_7b9a928e-5904-46a3-88ad-b5eadb8b05ee.jpg?v=1797436267",
+        "width": 666,
+        "height": 500
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/5-3612.lg.jpg?v=1788454136",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-454",
+    "vin6": "015107",
+    "vin": "3H7GT2827TR015107",
+    "stockNumber": "015107",
+    "year": "2026",
+    "color": "Ash Gray",
+    "title": "28' Horizon FTS Gooseneck Hydraulic Deckover Tilt Trailer - 10K Axles 015107",
+    "brand": "Horizon",
+    "model": "FTS",
+    "category": "Deckover Tilt",
+    "tags": [
+      "Deckover Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-07-28T03:40:42Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-03-30",
+    "location": "Distribution Center",
+    "price": 13495.0,
+    "compareAtPrice": 20895.0,
+    "lengthFt": 28,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "22,400"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Deckover Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "28'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Deckover Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "22,400"
+      },
+      {
+        "label": "Length",
+        "value": "28'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "description": "<p>28'x102\" Horizon FTS Deckover Tilt<br><br></p>",
+    "leadFormRef": "10458313621793",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/83ed52bb-d1f8-47df-83c1-bb4c2f35ed19.jpg?v=1796798187",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/454-3823.lg.jpg?v=1788454093",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/454-4079.lg.jpg?v=1788454093",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-453",
+    "vin6": "016049",
+    "vin": "3H7BH2227TR016049",
+    "stockNumber": "016049",
+    "year": "2026",
+    "color": "Black",
+    "title": "22' Horizon CHZ Equipment Trailer - (2) 5.2K Axles 016049",
+    "brand": "Horizon",
+    "model": "CHZ",
+    "category": "Low Profile Equipment Trailers",
+    "tags": [
+      "Low Profile Equipment Trailers"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "5,200",
+    "listedAt": "2026-07-28T03:40:41Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-03-30",
+    "location": "Distribution Center",
+    "price": 5995.0,
+    "compareAtPrice": 9195.0,
+    "lengthFt": 22,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Low Profile Equipment Trailers"
+      },
+      {
+        "label": "Length",
+        "value": "22'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "5,200"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Low Profile Equipment Trailers"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "Length",
+        "value": "22'"
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "5,200"
+      }
+    ],
+    "description": "<p>22'x83\" Horizon CHZ Low Profile Equipment Trailers<br><br></p>",
+    "leadFormRef": "10458313589025",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/0849bb01-b808-4422-8d39-fceb2e3840e2.jpg?v=1796798186",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/453-3822.lg.jpg?v=1788454095",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/453-4078.lg.jpg?v=1788454095",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-369",
+    "vin6": "016586",
+    "vin": "3H7GF3229TR016586",
+    "stockNumber": "016586",
+    "year": "2026",
+    "color": "Ash Gray",
+    "title": "32' Horizon FYZ Gooseneck Hydraulic Dovetail Deckover Trailer - (2) 12K Axles 016586",
+    "upgrades": "12k Axles, Hydraulic Disc Brake Dual Oil Bath Axles W/ Hydrastar CAM, 12k Hydraulic Jacks, Locker Style Toolbox, Spare Tire",
+    "brand": "Horizon",
+    "model": "FYZ",
+    "category": "Hydraulic Dovetail",
+    "tags": [
+      "Hydraulic Dovetail"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-07-28T02:40:57Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-05-15",
+    "location": "Eloy, AZ",
+    "price": 31195.0,
+    "compareAtPrice": 34195.0,
+    "closeout": true,
+    "lengthFt": 32,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Hydraulic Dovetail"
+      },
+      {
+        "label": "Length",
+        "value": "32'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Hydraulic Dovetail"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Length",
+        "value": "32'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "description": "<p>32'x102\" Horizon FYZ Hydraulic Dovetail<br><br></p>",
+    "leadFormRef": "10458255753505",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1234855a-049a-4266-93a7-748a92ded0e5.jpg?v=1796798169",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/369-3785.lg.jpg?v=1788454173",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/369-4041.lg.jpg?v=1788454174",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-476",
+    "vin6": "016937",
+    "vin": "3H7GT2829TR016937",
+    "stockNumber": "016937",
+    "year": "2026",
+    "color": "Red",
+    "title": "28' Horizon FFT Gooseneck Full Deckover Tilt Trailer - (2) 10K Axles 016937",
+    "brand": "Horizon",
+    "model": "FFT GN",
+    "category": "Deckover Tilt",
+    "tags": [
+      "Deckover Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-07-28T03:40:02Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-04-30",
+    "location": "Distribution Center",
+    "price": 15495.0,
+    "compareAtPrice": 21795.0,
+    "lengthFt": 28,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "22,400"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Deckover Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "28'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Deckover Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "22,400"
+      },
+      {
+        "label": "Length",
+        "value": "28'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "description": "<p>28'x102\" Horizon FFT GN Deckover Tilt<br><br></p>",
+    "leadFormRef": "10458311917857",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bacaef8a-4040-481b-9266-684430cf7266.jpg?v=1796798188",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/476-3840.lg.jpg?v=1788454085",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/476-4093.lg.jpg?v=1788454085",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-836",
+    "vin6": "019987",
+    "vin": "3H7BT2422VR019987",
+    "stockNumber": "019987",
+    "year": "2027",
+    "color": "Black",
+    "title": "24' Horizon HET Bumper Pull Equipment Tilt Trailer Drive Over Fenders - (2) 10K Axles 019987",
+    "upgrades": "10k Axles, Driver Over Fenders, Tool Box, Spare Tire",
+    "brand": "Horizon",
+    "model": "HET",
+    "category": "Equipment Tilt",
+    "tags": [
+      "Equipment Tilt"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-09-12T00:49:12Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-09-26",
+    "location": "Ocala, FL",
+    "price": 14995.0,
+    "compareAtPrice": 19995.0,
+    "closeout": true,
+    "lengthFt": 24,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Height",
+        "value": "25\""
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "18"
+      }
+    ],
+    "description": "<p>24'x102\" Horizon HET Equipment Tilt<br><br></p>",
+    "leadFormRef": "10538686185761",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/7aa5059e-c649-4ca7-bb83-86f5882b1107.jpg?v=1796798171",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/99180fd0-540c-41e7-a4cc-a6ced096f6f0.jpg?v=1796798172",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/900ee8c0-0e2b-4b5a-ad7c-d2c64ef9ef6c.jpg?v=1796798172",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-837",
+    "vin6": "019989",
+    "vin": "3H7BT2426VR019989",
+    "stockNumber": "019989",
+    "year": "2027",
+    "color": "Black",
+    "title": "24' Horizon HET Bumper Pull Equipment Tilt Trailer Drive Over Fenders - (2) 10K Axles 019989",
+    "upgrades": "10k Axles, Driver Over Fenders, Tool Box, Spare Tire",
+    "brand": "Horizon",
+    "model": "HET",
+    "category": "Equipment Tilt",
+    "tags": [
+      "Equipment Tilt"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-09-12T00:49:10Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-09-26",
+    "location": "Ocala, FL",
+    "price": 14495.0,
+    "compareAtPrice": 19995.0,
+    "closeout": true,
+    "lengthFt": 24,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Height",
+        "value": "25\""
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "18"
+      }
+    ],
+    "description": "<p>24'x102\" Horizon HET Equipment Tilt<br><br></p>",
+    "leadFormRef": "10538686152993",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/17da89a3-4ba1-492d-901c-8c83d80e37e4.jpg?v=1796798174",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/5ad2e015-023e-48b4-80f6-29d5d02bb3af.jpg?v=1791744658",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/8221f8bf-60d3-48fa-8b36-c6c3839bd529.jpg?v=1791744658",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-839",
+    "vin6": "019988",
+    "vin": "3H7BT2424VR019988",
+    "stockNumber": "019988",
+    "year": "2027",
+    "color": "Black",
+    "title": "24' Horizon HET Bumper Pull Equipment Tilt Trailer Drive Over Fenders - (2) 10K Axles 019988",
+    "upgrades": "10k Axles, Driver Over Fenders, Tool Box, Spare Tire",
+    "brand": "Horizon",
+    "model": "HET",
+    "category": "Equipment Tilt",
+    "tags": [
+      "Equipment Tilt"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-09-12T00:49:08Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-09-26",
+    "location": "Ocala, FL",
+    "price": 14995.0,
+    "compareAtPrice": 19995.0,
+    "closeout": true,
+    "lengthFt": 24,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Height",
+        "value": "25\""
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "18"
+      }
+    ],
+    "description": "<p>24'x102\" Horizon HET Equipment Tilt<br><br></p>",
+    "leadFormRef": "10538686087457",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/250e6dc3-1273-447f-a781-9f13b577f305.jpg?v=1796798173",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/80a19382-0ada-4327-abed-3f8f8513b85f.jpg?v=1791744656",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/d0fe4076-8fc6-41e2-b250-f12f62fa21eb.jpg?v=1791744656",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-122",
+    "vin6": "003788",
+    "vin": "3F7BGP259TA003788",
+    "stockNumber": "003788",
+    "year": "2025",
+    "color": "Charcoal",
+    "title": "25' Stryker Gooseneck Deckover Trailer Mega Ramps - (2) 7K Axles 003788",
+    "upgrades": "14 Ply Tires - 15",
+    "brand": "Ascend",
+    "model": "SGN-SW",
+    "category": "Super Single Deckover",
+    "tags": [
+      "DO 7K MR",
+      "Super Single Deckover"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "rampType": "Mega Ramps",
+    "listedAt": "2026-07-27T21:40:57Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2025-12-19",
+    "location": "Ocala, FL",
+    "price": 10995.0,
+    "compareAtPrice": 15395.0,
+    "closeout": true,
+    "lengthFt": 25,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,600"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Super Single Deckover"
+      },
+      {
+        "label": "Length",
+        "value": "25'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Super Single Deckover"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,600"
+      },
+      {
+        "label": "Length",
+        "value": "25'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Mega Ramps"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>25'x102\" Ascend SGN-SW Super Single Deckover<br><br></p>",
+    "leadFormRef": "10457988661537",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/66669790-c047-4d7a-a794-122b717189d3.jpg?v=1797448612",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/122-3658.lg.jpg?v=1788456888",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/122-3915.lg.jpg?v=1788456888",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-475",
+    "vin6": "016521",
+    "vin": "3H7BD1024TR016521",
+    "stockNumber": "016521",
+    "year": "2026",
+    "color": "Cloud Gray",
+    "title": "10' Horizon HZ5 Bumper Pull Dump Trailer 36\" Side Walls - (2) 3.5K Axles 016521",
+    "brand": "Horizon",
+    "model": "HZ5",
+    "category": "Bumper Pull Dump",
+    "tags": [
+      "Bumper Pull Dump"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "3,500",
+    "rampType": "Slide In Ramps",
+    "listedAt": "2026-07-28T03:40:01Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-04-30",
+    "location": "Distribution Center",
+    "price": 6995.0,
+    "compareAtPrice": 11095.0,
+    "closeout": true,
+    "lengthFt": 10,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,600"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Length",
+        "value": "10'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,600"
+      },
+      {
+        "label": "Length",
+        "value": "10'"
+      },
+      {
+        "label": "Height",
+        "value": "36\""
+      },
+      {
+        "label": "Width",
+        "value": "60\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Slide In Ramps"
+      },
+      {
+        "label": "Lift Type",
+        "value": "3x24 Scissor 7k"
+      }
+    ],
+    "description": "<p>10'x60\" Horizon HZ5 Bumper Pull Dump<br><br></p>",
+    "leadFormRef": "10458311885089",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/308820ec-5a59-40b2-a7b2-69dde47c208e.jpg?v=1797448479",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/10-horizon-hz5-bumper-pull-dump-trailer-36-side-walls-2-35k-axles-016521-1334269.jpg?v=1788800357",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/10-horizon-hz5-bumper-pull-dump-trailer-36-side-walls-2-35k-axles-016521-5380108.jpg?v=1788800357",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-510",
+    "vin6": "004075",
+    "vin": "3F7ATP121TA004075",
+    "stockNumber": "004075",
+    "year": "2026",
+    "color": "Black",
+    "title": "12' Utility Trailer (1) 3.5K Axle, 77\" Wide 4' Gate 004075",
+    "brand": "Ascend",
+    "model": "SUT",
+    "category": "Utility & SXS",
+    "tags": [
+      "Utility & SXS"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 1,
+    "axleCapacity": "3,500",
+    "rampType": "4' Gate",
+    "listedAt": "2026-07-28T03:39:54Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-02-24",
+    "location": "Distribution Center",
+    "price": 2599.0,
+    "compareAtPrice": 3495.0,
+    "closeout": true,
+    "lengthFt": 12,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "3,500"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Length",
+        "value": "12'"
+      },
+      {
+        "label": "Axles",
+        "value": "1"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "3,500"
+      },
+      {
+        "label": "Length",
+        "value": "12'"
+      },
+      {
+        "label": "Width",
+        "value": "77\""
+      },
+      {
+        "label": "Axles",
+        "value": "1"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "4' Gate"
+      }
+    ],
+    "description": "<p>12'x77\" Ascend SUT Utility &amp; SXS<br><br></p>",
+    "leadFormRef": "10458311688481",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/0cd82707-c3db-4166-8567-ece5e57508fb.jpg?v=1797448542",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/63de557b-d1da-4814-ae4f-2d38c906ae4f.jpg?v=1796798181",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/28804948-967c-4e60-8b89-19b97b56c412.jpg?v=1796798181",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-374",
+    "vin6": "016519",
+    "vin": "3H7BD1026TR016519",
+    "stockNumber": "016519",
+    "year": "2026",
+    "color": "Black",
+    "title": "10' Horizon HZ5 Bumper Pull Dump Trailer 36\" Side Walls - (2) 3.5K Axles 016519",
+    "brand": "Horizon",
+    "model": "HZ5",
+    "category": "Bumper Pull Dump",
+    "tags": [
+      "Bumper Pull Dump"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "3,500",
+    "rampType": "Slide In Ramps",
+    "listedAt": "2026-07-28T02:40:48Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-05-19",
+    "location": "Ocala, FL",
+    "price": 6995.0,
+    "compareAtPrice": 11595.0,
+    "closeout": true,
+    "lengthFt": 10,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,600"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Length",
+        "value": "10'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,600"
+      },
+      {
+        "label": "Length",
+        "value": "10'"
+      },
+      {
+        "label": "Height",
+        "value": "36\""
+      },
+      {
+        "label": "Width",
+        "value": "60\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Slide In Ramps"
+      },
+      {
+        "label": "Lift Type",
+        "value": "3x24 Scissor 7k"
+      }
+    ],
+    "description": "<p>10'x60\" Horizon HZ5 Bumper Pull Dump<br><br></p>",
+    "leadFormRef": "10458255491361",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/d76d62ae-27bc-4491-8e7c-1ca3a6a7467e.jpg?v=1797448469",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/374-5568.lg.jpg?v=1788454139",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/374-4988.lg.jpg?v=1788454138",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-396",
+    "vin6": "017736",
+    "vin": "3H7BU1425TR017736",
+    "stockNumber": "017736",
+    "year": "2026",
+    "color": "Red",
+    "title": "14' Horizon UTZ Bumper Pull Utility Trailer - (2) 3.5K Axles 017736",
+    "brand": "Horizon",
+    "model": "UTZ",
+    "category": "Utility & SXS",
+    "tags": [
+      "Utility & SXS"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "3,500",
+    "listedAt": "2026-07-28T02:40:10Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-06-02",
+    "location": "Ocala, FL",
+    "price": 4495.0,
+    "compareAtPrice": 8395.0,
+    "closeout": true,
+    "lengthFt": 14,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,600"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "7,600"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Height",
+        "value": "22\""
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
+    ],
+    "description": "<p>14'x83\" Horizon UTZ Utility &amp; SXS<br><br></p>",
+    "leadFormRef": "10458254410017",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1394b630-c312-4891-be56-14cf48bc8a53.jpg?v=1797448562",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/396-3509.lg.jpg?v=1788459504",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/396-3802.lg.jpg?v=1788459504",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-114",
+    "vin6": "004074",
+    "vin": "3F7ATP12XTA004074",
+    "stockNumber": "004074",
+    "year": "2026",
+    "color": "Black",
+    "title": "12' Utility Trailer (1) 3.5K Axle, 77\" Wide 4' Gate 004074",
+    "brand": "Ascend",
+    "model": "SUT",
+    "category": "Utility & SXS",
+    "tags": [
+      "Utility & SXS"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 1,
+    "axleCapacity": "3,500",
+    "rampType": "4' Gate",
+    "listedAt": "2026-07-27T21:41:06Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-02-24",
+    "location": "Distribution Center",
+    "price": 2599.0,
+    "compareAtPrice": 3495.0,
+    "closeout": true,
+    "lengthFt": 12,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "3,500"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Length",
+        "value": "12'"
+      },
+      {
+        "label": "Axles",
+        "value": "1"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "3,500"
+      },
+      {
+        "label": "Length",
+        "value": "12'"
+      },
+      {
+        "label": "Width",
+        "value": "77\""
+      },
+      {
+        "label": "Axles",
+        "value": "1"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "4' Gate"
+      }
+    ],
+    "description": "<p>12'x77\" Ascend SUT Utility &amp; SXS<br><br></p>",
+    "leadFormRef": "10457988923681",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/f67efd62-9e62-46e9-86c9-a99d4a92e8ac.jpg?v=1797448533",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/20b2f712-4fe6-4d57-8bbc-ad859a3e2527.jpg?v=1796798180",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/98314e07-3b1b-4520-92a5-22762a6c0b6f.jpg?v=1796798180",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-157",
+    "vin6": "003765",
+    "vin": "3F7ATP148TA003765",
+    "stockNumber": "003765",
+    "year": "2026",
+    "color": "Black",
+    "title": "14' Utility Trailer (1) 3.5K Axle, 77\" Wide 4' Gate 003765",
+    "brand": "Ascend",
+    "model": "SUT",
+    "category": "Utility & SXS",
+    "tags": [
+      "Utility & SXS"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 1,
+    "axleCapacity": "3,500",
+    "rampType": "4' Gate",
+    "listedAt": "2026-07-27T21:39:57Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2025-12-05",
+    "location": "Ocala, FL",
+    "price": 2995.0,
+    "compareAtPrice": 3995.0,
+    "closeout": true,
+    "lengthFt": 14,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "3,500"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Axles",
+        "value": "1"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Utility & SXS"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "3,500"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Width",
+        "value": "77\""
+      },
+      {
+        "label": "Axles",
+        "value": "1"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "3,500"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "4' Gate"
+      }
+    ],
+    "description": "<p>14'x77\" Ascend SUT Utility &amp; SXS<br><br></p>",
+    "leadFormRef": "10457986957601",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/e961dad9-bc2a-4f9d-851d-b4e56c0203f7.jpg?v=1797448572",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/456841eb-b8cb-4eef-a00d-0d755ae5588a.jpg?v=1796798178",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/e8a857b1-8329-4af1-bf8a-b0b3e6ab7d29.jpg?v=1796798178",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "105020",
+    "vin6": "016046",
+    "vin": "3H7BH2028TR016046",
+    "stockNumber": "016046",
+    "year": "2026",
+    "color": "Ash Gray",
+    "title": "20' Horizon CHZ Equipment Trailer Drive Over Fenders - (2) 5.2K Axles 016046",
+    "brand": "Horizon",
+    "model": "CHZ",
+    "category": "Low Profile Equipment Trailers",
+    "tags": [
+      "Low Profile Equipment Trailers",
+      "Single Car Trailers"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "5,200",
+    "listedAt": "2026-05-11T13:20:40Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-05-23",
+    "location": "Michigan",
+    "price": 9495.0,
+    "compareAtPrice": 15395.0,
+    "closeout": true,
+    "lengthFt": 18,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Low Profile Equipment Trailers"
+      },
+      {
+        "label": "Length",
+        "value": "18'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "5,200"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Low Profile Equipment Trailers"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "Length",
+        "value": "18'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "5,200"
+      }
+    ],
+    "description": "<p>18'x102\" Horizon CHZ Single Car Trailers<br><br></p>",
+    "leadFormRef": "10343925645601",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/9a0b57a7-4c7e-4db3-839e-c391412db899.jpg?v=1797448581",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/105020-51594.lg.jpg?v=1788461349",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/105020-51595.lg.jpg?v=1788461349",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-109",
+    "vin6": "004056",
+    "vin": "3F7BTC121TA004056",
+    "stockNumber": "004056",
+    "year": "2025",
+    "color": "Red",
+    "title": "Ascend EDT 004056",
+    "upgrades": "10 ga Floor - 521 Scissor Lift - 3 Way Gate",
+    "brand": "Ascend",
+    "model": "EDT",
+    "category": "Bumper Pull Dump",
+    "tags": [
+      "Bumper Pull Dump"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-07-27T21:41:03Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-02-20",
+    "location": "Distribution Center",
+    "price": 7995.0,
+    "compareAtPrice": 11095.0,
+    "closeout": true,
+    "lengthFt": 12,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Length",
+        "value": "12'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Length",
+        "value": "12'"
+      },
+      {
+        "label": "Height",
+        "value": "20\""
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "5x21 Scissor 15k"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "10"
+      }
+    ],
+    "description": "<p>12'x83\" Ascend EDT Bumper Pull Dump<br><br></p>",
+    "leadFormRef": "10457988825377",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/f208ace6-5b7f-4414-97f1-0975884c27ea.jpg?v=1797448603",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/9fcd2597-3cad-4899-9901-6b02d758754d.jpg?v=1797448603",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/19f036b7-83be-474e-94ef-23806e1bfa49.jpg?v=1797448603",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-951",
+    "vin6": "004795",
+    "vin": "3F7BTP363VA004795",
+    "stockNumber": "SP101698",
+    "year": "2027",
+    "color": "Black",
+    "title": "36' Stryker Bumper Pull Mesh Deck Multi Car Hauler - (2) 8k Axles SP101698",
+    "brand": "Ascend",
+    "model": "MESH BP",
+    "category": "Two Car Hauler",
+    "tags": [
+      "Two Car Hauler"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "8,000",
+    "rampType": "10' Aluminum Ramps",
+    "listedAt": "2026-10-29T20:41:41Z",
+    "condition": "New",
+    "status": "In Stock",
+    "location": "Eloy, AZ",
+    "price": 15995.0,
+    "compareAtPrice": 19995.0,
+    "lengthFt": 36,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "16,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Two Car Hauler"
+      },
+      {
+        "label": "Length",
+        "value": "36'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Two Car Hauler"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "16,000"
+      },
+      {
+        "label": "Length",
+        "value": "36'"
+      },
+      {
+        "label": "Width",
+        "value": "97\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "10' Aluminum Ramps"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>36'x97\" Ascend MESH BP Two Car Hauler<br><br></p>",
+    "leadFormRef": "10652474638625",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/d2bdad51-0aa5-4a30-bf12-2bcfba2379f4.jpg?v=1797357968",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b6b76746-2cad-409b-b243-0b097c9d54d9.jpg?v=1797357968",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/d4758a3b-2d82-477e-a794-94e830e15b92.jpg?v=1797357968",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-159",
+    "vin6": "004053",
+    "vin": "3F7BTC144TA004053",
+    "stockNumber": "004053",
+    "year": "2025",
+    "color": "Desert Tan",
+    "title": "14' Stryker EDT Bumper Pull Dump Trailer 20\" Side Walls - (2) 7k Axles 004053",
+    "upgrades": "10 ga Floor - 521 Scissor Lift - 3 Way Gate",
+    "brand": "Ascend",
+    "model": "EDT",
+    "category": "Bumper Pull Dump",
+    "tags": [
+      "Bumper Pull Dump"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-07-27T21:39:51Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-02-20",
+    "location": "Distribution Center",
+    "price": 8495.0,
+    "compareAtPrice": 11395.0,
+    "closeout": true,
+    "lengthFt": 14,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Height",
+        "value": "20\""
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "5x21 Scissor 15k"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "10"
+      }
+    ],
+    "description": "<p>14'x83\" Ascend EDT Bumper Pull Dump<br><br></p>",
+    "leadFormRef": "10457986793761",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/5d22974b-1722-43f4-99a9-21d7075d6400.jpg?v=1796795491",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/159-3351.lg_130e6485-b49f-4d05-883a-7ca2de1603ae.jpg?v=1797436272",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/159-3676.lg.jpg?v=1788459524",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-188",
+    "vin6": "004046",
+    "vin": "3F7BTC147TA004046",
+    "stockNumber": "004046",
+    "year": "2025",
+    "color": "Black",
+    "title": "14' Stryker EDT Bumper Pull Dump Trailer 20\" Side Walls - (2) 7k Axles 004046",
+    "upgrades": "10 ga Floor - 521 Scissor Lift - 3 Way Gate",
+    "brand": "Ascend",
+    "model": "EDT",
+    "category": "Bumper Pull Dump",
+    "tags": [
+      "Bumper Pull Dump"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-07-27T21:39:16Z",
+    "condition": "New",
+    "status": "In Stock",
+    "location": "Ocala, FL",
+    "price": 8995.0,
+    "compareAtPrice": 11795.0,
+    "closeout": true,
+    "lengthFt": 14,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Length",
+        "value": "14'"
+      },
+      {
+        "label": "Height",
+        "value": "20\""
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "5x21 Scissor 15k"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "10"
+      }
+    ],
+    "description": "<p>14'x83\" Ascend EDT Bumper Pull Dump<br><br></p>",
+    "leadFormRef": "10457985614113",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/8d701055-a5e0-4ef2-b939-6848357225f8.jpg?v=1791303653",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/188-3694.lg.jpg?v=1788459500",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/188-3951.lg.jpg?v=1788459500",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-162",
+    "vin6": "004041",
+    "vin": "3F7BTC166TA004041",
+    "stockNumber": "004041",
+    "year": "2025",
+    "color": "Black",
+    "title": "16' Stryker EDT Bumper Pull Dump Trailer 20\" Side Walls - (2) 7k Axles 004041",
+    "upgrades": "10 ga Floor - 521 Scissor Lift - 3 Way Gate",
+    "brand": "Ascend",
+    "model": "EDT",
+    "category": "Bumper Pull Dump",
+    "tags": [
+      "Bumper Pull Dump"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-07-27T21:39:24Z",
+    "condition": "New",
+    "status": "In Stock",
+    "location": "Ocala, FL",
+    "price": 9495.0,
+    "compareAtPrice": 12295.0,
+    "closeout": true,
+    "lengthFt": 16,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Height",
+        "value": "20\""
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "5x21 Scissor 15k"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "10"
+      }
+    ],
+    "description": "<p>16'x83\" Ascend EDT Bumper Pull Dump<br><br></p>",
+    "leadFormRef": "10457985876257",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/eb9b828d-7b04-49a5-b66a-9625d1898cfc.jpg?v=1791303654",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/162-3679.lg.jpg?v=1788460451",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/162-3936.lg.jpg?v=1788460451",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-972",
+    "stockNumber": "SP101783",
+    "year": "2027",
+    "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101783",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "listedAt": "2026-12-02T19:56:22Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 25995.0,
+    "compareAtPrice": 29995.0,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt<br><br></p>",
+    "leadFormRef": "10819815014689",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/d2e41235-5030-40c2-a8a5-e96d034562fe.jpg?v=1796794567",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/876af59f-00d1-4701-b3c1-85c8351aaffa.jpg?v=1796794567",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/8a5f97d9-799c-41b1-84b2-15ee6c7db00a.jpg?v=1796794567",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-974",
+    "stockNumber": "SP101778",
+    "year": "2027",
+    "color": "Charcoal",
+    "title": "1500 Gallon Water Tank Trailer with Pump and Hose SP101778",
+    "brand": "Ascend",
+    "model": "SWTR",
+    "category": "Water Tank Trailer",
+    "tags": [
+      "Water Tank Trailer"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-12-02T19:56:20Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Eloy, AZ",
+    "price": 14995.0,
+    "compareAtPrice": 17995.0,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Water Tank Trailer"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Water Tank Trailer"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>x Ascend SWTR Water Tank Trailer<br><br></p>",
+    "leadFormRef": "10819814916385",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1500-gallon-water-tank-trailer-with-pump-and-hose-974-1931599.jpg?v=1796248572",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1500-gallon-water-tank-trailer-with-pump-and-hose-974-9421899.jpg?v=1796248573",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1500-gallon-water-tank-trailer-with-pump-and-hose-974-8293300.jpg?v=1796248573",
+        "width": 1200,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-1007",
+    "stockNumber": "SP101747",
+    "year": "2027",
+    "color": "Black",
+    "title": "16' Stryker Bumper Pull Roll Off Base Trailer - (2) 7K Axles SP101747",
+    "brand": "Ascend",
+    "model": "SR1 BP",
+    "category": "Roll Off Base Trailer",
+    "tags": [
+      "RO 16' Bumper Pull",
+      "Roll Off Base Trailer"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-12-02T19:56:02Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 12495.0,
+    "compareAtPrice": 14995.0,
+    "lengthFt": 16,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Base Trailer"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Base Trailer"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "6x21 Scissor 20k"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>16'x83\" Ascend SR1 BP Roll Off Base Trailer<br><br></p>",
+    "leadFormRef": "10819813835041",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/ff9dbe44-b05d-4967-bea1-536647f014b5-package.jpg?v=1796434565",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/a185b561-1773-41ce-8628-3dbc85604dca.jpg?v=1796431864",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/92f87b61-a9f0-49f4-94f5-ee4ff51f0b46.jpg?v=1796431865",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-930",
+    "vin6": "005548",
+    "vin": "3F7BGP163VA005548",
+    "stockNumber": "SP101723",
+    "year": "2027",
+    "color": "Black",
+    "title": "16' Stryker Goosneck Roll Off Base Trailer - (2) 7K Axles SP101723",
+    "brand": "Ascend",
+    "model": "SR1 GN",
+    "category": "Roll Off Base Trailer",
+    "tags": [
+      "RO 16' Gooseneck",
+      "Roll Off Base Trailer"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-10-29T20:41:59Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 12995.0,
+    "compareAtPrice": 15495.0,
+    "lengthFt": 16,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,920"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Base Trailer"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Base Trailer"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,920"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "6x21 Scissor 20k"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>16'x83\" Ascend SR1 GN Roll Off Base Trailer<br><br></p>",
+    "leadFormRef": "10652480799009",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/9fb4a34f-bc58-48a5-b557-0ab8541480fe-package.jpg?v=1796434575",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/9f9f4542-6122-43bb-acb4-fb996d71cd76.jpg?v=1796431878",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/425a24cc-9387-4044-918f-e0a4c6caaf2a.jpg?v=1796431878",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "sp101793",
+    "stockNumber": "SP101793",
+    "year": "2027",
+    "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 10K Super Single Axles Derated Non-CDL SP101793",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "10,000",
+    "listedAt": "2026-12-07T15:39:13Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Eloy, AZ",
+    "price": 24395.0,
+    "compareAtPrice": 27995.0,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "12,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "12,000"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt<br><br></p>",
+    "leadFormRef": "10827125195041",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/3b3ef12d-01c5-409c-aef9-fbd84bed0441.jpg?v=1796794592",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/739786c6-87d4-49e0-ae46-762f132053b7.jpg?v=1796658671",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/6675b873-5878-4a45-9add-548c78f3b655.jpg?v=1796658671",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "sp101241",
+    "vin6": "004672",
+    "vin": "3F7BGS407VA004672",
+    "stockNumber": "SP101241",
+    "year": "2026",
+    "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101241",
+    "upgrades": "25,999 GVWR, 12k Dexter Axles, Winch Included, Spare Tire",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "listedAt": "2026-12-03T22:16:51Z",
+    "condition": "New",
+    "status": "In Stock",
+    "arrivalDate": "2026-10-09",
+    "location": "Ocala, FL",
+    "price": 25995.0,
+    "compareAtPrice": 28995.0,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt<br><br></p>",
+    "leadFormRef": "10821292917025",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/04faaec9-a196-4407-a278-0c99692ed00c.jpg?v=1796795497",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c847731a-1281-4077-99c6-cc840136e2b5.jpg?v=1796795497",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/ae70f2ce-7f77-4f28-bfda-00308fc260dc.jpg?v=1796795497",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-967",
+    "stockNumber": "SP101787",
+    "year": "2027",
+    "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101787",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "listedAt": "2026-12-03T22:16:13Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 25995.0,
+    "compareAtPrice": 29995.0,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt<br><br></p>",
+    "leadFormRef": "10821292359969",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fccd300b-3143-4db1-a61a-4ded7d2b8c6e.jpg?v=1796794573",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/7fcd3852-1260-47c0-a6d4-ce070be82b65.jpg?v=1796794573",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/f240aa7d-b220-4005-933a-1244a1fced3a.jpg?v=1796794573",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-963",
+    "stockNumber": "SP101792",
+    "year": "2027",
+    "color": "Black",
+    "title": "36' Stryker Bumper Pull Mesh Deck Multi Car Hauler - (2) 8k Axles SP101792",
+    "brand": "Ascend",
+    "model": "MESH BP",
+    "category": "Two Car Hauler",
+    "tags": [
+      "Two Car Hauler"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "8,000",
+    "rampType": "10' Aluminum Ramps",
+    "listedAt": "2026-12-02T19:56:29Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Eloy, AZ",
+    "price": 15995.0,
+    "compareAtPrice": 18995.0,
+    "lengthFt": 36,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "16,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Two Car Hauler"
+      },
+      {
+        "label": "Length",
+        "value": "36'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Two Car Hauler"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "16,000"
+      },
+      {
+        "label": "Length",
+        "value": "36'"
+      },
+      {
+        "label": "Width",
+        "value": "97\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "10' Aluminum Ramps"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>36'x97\" Ascend MESH BP Two Car Hauler<br><br></p>",
+    "leadFormRef": "10819815440673",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/d9bc8d03-4464-4cab-b125-21db273d9fcb.jpg?v=1796795476",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b6786ef0-0d5e-476c-b94c-558b2442d3cb.jpg?v=1796795476",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/df2b53a3-dfbd-4307-99ef-e67bab1e52f2.jpg?v=1796795476",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-964",
+    "stockNumber": "SP101791",
+    "year": "2027",
+    "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101791",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "listedAt": "2026-12-02T19:56:28Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Eloy, AZ",
+    "price": 25995.0,
+    "compareAtPrice": 29995.0,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt<br><br></p>",
+    "leadFormRef": "10819815375137",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/5af2d66a-b712-40fa-a53d-1fb6d2b0d61b.jpg?v=1796794580",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/36a0299a-c7f3-423a-84a1-d9a037fc9422.jpg?v=1796794579",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/df1a2c24-84a1-423e-a912-8ded58edd65d.jpg?v=1796794579",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-969",
+    "stockNumber": "SP101786",
+    "year": "2027",
+    "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101786",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "listedAt": "2026-12-02T19:56:24Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 25995.0,
+    "compareAtPrice": 29995.0,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt<br><br></p>",
+    "leadFormRef": "10819815145761",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/e7406ffc-c842-49da-8d57-5a5736f69b4a.jpg?v=1796794576",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/a2ba8d1c-de9c-492a-aed1-ff58c6d81bd7.jpg?v=1796794575",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/0a117006-025e-43b9-b62d-d55fef0b5587.jpg?v=1796794575",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-973",
+    "stockNumber": "SP101782",
+    "year": "2027",
+    "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101782",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "listedAt": "2026-12-02T19:56:21Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 25995.0,
+    "compareAtPrice": 29995.0,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt<br><br></p>",
+    "leadFormRef": "10819814949153",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/04864463-67e0-4825-ab49-3a24774cd930.jpg?v=1796794569",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/e9ef10f1-38c5-4142-88b6-2624c2bb4cdd.jpg?v=1796794569",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/6d3f9154-23a2-465f-b52f-ba66b51675ab.jpg?v=1796794569",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-977",
+    "stockNumber": "SP101777",
+    "year": "2027",
+    "color": "Charcoal",
+    "title": "1000 Gallon Water Tank Trailer with Pump and Hose SP101777",
+    "brand": "Ascend",
+    "model": "SWTR",
+    "category": "Water Tank Trailer",
+    "tags": [
+      "Water Tank Trailer"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-12-02T19:56:17Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Eloy, AZ",
+    "price": 12995.0,
+    "compareAtPrice": 15995.0,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Water Tank Trailer"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Water Tank Trailer"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "14,000"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>x Ascend SWTR Water Tank Trailer<br><br></p>",
+    "leadFormRef": "10819814752545",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1000-gallon-water-tank-trailer-with-pump-and-hose-977-2272531.jpg?v=1796248579",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1000-gallon-water-tank-trailer-with-pump-and-hose-977-6122210.jpg?v=1796248579",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1000-gallon-water-tank-trailer-with-pump-and-hose-977-9458794.jpg?v=1796248579",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-995",
+    "stockNumber": "SP101761",
+    "year": "2027",
+    "color": "Black",
+    "title": "16' Stryker Goosneck Roll Off Base Trailer - (2) 7K Axles SP101761",
+    "brand": "Ascend",
+    "model": "SR1 GN",
+    "category": "Roll Off Base Trailer",
+    "tags": [
+      "RO 16' Gooseneck",
+      "Roll Off Base Trailer"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-12-02T19:40:36Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Eloy, AZ",
+    "price": 12995.0,
+    "compareAtPrice": 15995.0,
+    "lengthFt": 16,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,920"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Base Trailer"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Base Trailer"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "15,920"
+      },
+      {
+        "label": "Length",
+        "value": "16'"
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "6x21 Scissor 20k"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>16'x83\" Ascend SR1 GN Roll Off Base Trailer<br><br></p>",
+    "leadFormRef": "10819790995745",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/88a1f382-f957-4781-a1ea-b92b239e472c-package.jpg?v=1796434572",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/f01889c1-f52b-478c-8579-93a653ef4a33.jpg?v=1796431875",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/69c04660-61f0-49d9-a084-1cc0a24c04c1.jpg?v=1796431875",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-915",
+    "vin6": "005541",
+    "vin": "3F7BTP36XVA005541",
+    "stockNumber": "SP101702",
+    "year": "2027",
+    "color": "Black",
+    "title": "36' Stryker Bumper Pull Mesh Deck Multi Car Hauler - (2) 8k Axles SP101702",
+    "brand": "Ascend",
+    "model": "MESH BP",
+    "category": "Two Car Hauler",
+    "tags": [
+      "Two Car Hauler"
+    ],
+    "pullType": "Bumper Pull",
+    "axles": 2,
+    "axleCapacity": "8,000",
+    "rampType": "10' Aluminum Ramps",
+    "listedAt": "2026-10-29T20:42:14Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 15995.0,
+    "compareAtPrice": 18995.0,
+    "lengthFt": 36,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "16,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Two Car Hauler"
+      },
+      {
+        "label": "Length",
+        "value": "36'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Two Car Hauler"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "16,000"
+      },
+      {
+        "label": "Length",
+        "value": "36'"
+      },
+      {
+        "label": "Width",
+        "value": "97\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "10' Aluminum Ramps"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>36'x97\" Ascend MESH BP Two Car Hauler<br><br></p>",
+    "leadFormRef": "10652485976353",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/28170c7f-8175-4f9c-9f18-d757de6fe1c5.jpg?v=1796795486",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/9ae742e5-efb4-4476-81ea-b1af34c51723.jpg?v=1796795486",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/446c2d02-9881-408d-a481-fa4c315e3193.jpg?v=1796795486",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-916",
+    "vin6": "005540",
+    "vin": "3F7BGS406VA005540",
+    "stockNumber": "SP101700",
+    "year": "2027",
+    "color": "Black",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101700",
+    "brand": "Ascend",
+    "model": "SCT",
+    "category": "Container Tilt",
+    "tags": [
+      "Container Tilt"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 2,
+    "axleCapacity": "12,000",
+    "listedAt": "2026-10-29T20:42:14Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 25995.0,
+    "compareAtPrice": 29995.0,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "description": "<p>40'x102\" Ascend SCT Container Tilt<br><br></p>",
+    "leadFormRef": "10652485878049",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/1753cd4e-d997-45ef-a356-50faa1999744.jpg?v=1796794563",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/63e227fd-7695-4e12-b18c-ca1c973ce9e8.jpg?v=1796794563",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/23c6b43f-7e33-43d2-9e2b-232f8c33c013.jpg?v=1796794563",
+        "width": 1000,
+        "height": 750
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-931",
+    "stockNumber": "SP101718",
+    "year": "2027",
+    "color": "Black",
+    "title": "44' Stryker Gooseneck Full Width Mesh Deck Multi Car Hauler (3) 7k Axles - 12k GVWR Derated SP101718",
+    "brand": "Ascend",
+    "model": "MESH HD",
+    "category": "Truck & Van Trailers",
+    "tags": [
+      "Truck & Van Trailers"
+    ],
+    "pullType": "Gooseneck",
+    "axles": 3,
+    "axleCapacity": "7,000",
+    "listedAt": "2026-10-29T20:41:59Z",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Alabama",
+    "price": 21995.0,
+    "compareAtPrice": 25995.0,
+    "lengthFt": 44,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "12,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Truck & Van Trailers"
+      },
+      {
+        "label": "Length",
+        "value": "44'"
+      },
+      {
+        "label": "Axles",
+        "value": "3"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Truck & Van Trailers"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "12,000"
+      },
+      {
+        "label": "Length",
+        "value": "44'"
+      },
+      {
+        "label": "Width",
+        "value": "97\""
+      },
+      {
+        "label": "Axles",
+        "value": "3"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "7,000"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "14"
+      }
+    ],
+    "description": "<p>44'x97\" Ascend MESH HD Truck &amp; Van Trailers<br><br></p>",
+    "leadFormRef": "10652480569633",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/84c2f850-21de-4951-a0c2-e124e71c7c00.jpg?v=1796795472",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/db9d135a-b208-49dd-be60-f5d273d78bf6.jpg?v=1796795472",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c07581e2-989b-4313-9f8d-f5cd25fa5a3f.jpg?v=1796795472",
+        "width": 1600,
+        "height": 1200
       }
     ]
   }

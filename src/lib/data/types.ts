@@ -28,7 +28,20 @@ export interface Unit {
   /** PRO "Upgrades", shown as the card subtitle. */
   upgrades?: string;
   brand?: string;
+  /** Manufacturer model code, e.g. "HET". */
+  model?: string;
+  /** Trailer type, e.g. "Equipment Tilt" (Shopify `custom.collection`). */
   category?: string;
+  /**
+   * Trailer-type tags that inventory collections match on, e.g. ["DO 7K SD", "Super Single Deckover"].
+   * Public: the same tags the live store's collections use. Never PRO or Trailer Ops IDs.
+   */
+  tags?: string[];
+  pullType?: string;
+  axles?: number;
+  /** As shown, e.g. "10,000". */
+  axleCapacity?: string;
+  rampType?: string;
   condition?: "New" | "Used" | "Pre-Owned";
   status: UnitStatus;
   /** PRO arriving-soon flag: an On Order / In Transit unit due within 4 weeks. Hides the ETA date. */
@@ -46,6 +59,8 @@ export interface Unit {
   /** Monthly payment line from PRO, e.g. "$289/mo". Shown as given. */
   monthlyPayment?: string;
   lengthFt?: number;
+  /** ISO date the unit was listed. Drives the "Date" sorts. */
+  listedAt?: string;
   /**
    * Card specs ("glances"), in display order, at most 6. The exporter resolves the
    * category's glance group (Shopify metaobject `templates_glance_groups`) into these.
@@ -67,7 +82,8 @@ export interface Unit {
 
 /** Field whitelist for exporters: copy only these keys from PRO/Shopify records. */
 export const PUBLIC_UNIT_FIELDS = [
-  "handle", "vin6", "vin", "stockNumber", "year", "color", "title", "upgrades", "brand", "category",
+  "handle", "vin6", "vin", "stockNumber", "year", "color", "title", "upgrades", "brand", "model", "category",
+  "tags", "pullType", "axles", "axleCapacity", "rampType", "listedAt",
   "condition", "status", "arrivingSoon", "arrivalDate", "location", "price", "compareAtPrice", "closeout",
   "badge", "monthlyPayment", "lengthFt", "glances", "specs", "description", "inventoryCollection",
   "leadFormRef", "images",

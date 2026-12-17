@@ -43,6 +43,49 @@ export interface ProductPageConfig {
   reviews: { heading: string; subheading: string; items: Review[] };
 }
 
+/**
+ * One rule of an inventory collection: the unit's field must equal one of `in`
+ * (case-insensitive; for `tag`, any of the unit's tags), or none of them when `not` is set.
+ */
+export interface CollectionCondition {
+  field: "tag" | "category" | "location" | "model" | "clearance";
+  in: string[];
+  not?: boolean;
+}
+
+/** Sort keys, named as Shopify names them in `?sort_by=` so current links keep working. */
+export type SortKey =
+  | "manual" | "title-ascending" | "title-descending" | "price-ascending" | "price-descending"
+  | "created-ascending" | "created-descending";
+
+/**
+ * An inventory listing page (/collections/{handle}). Only unsold units are listed.
+ * Rules are copied from the live Shopify smart collection; `match` is how its conditions combine.
+ */
+export interface InventoryCollection {
+  handle: string;
+  title: string;
+  match: "all" | "any";
+  conditions: CollectionCondition[];
+  defaultSort: SortKey;
+  /** Short HTML under the grid (live: collection-desp section). */
+  description?: string;
+  seo?: { title?: string; description?: string };
+  /**
+   * Where a sold unit of this type redirects. The first collection in the list marked
+   * `soldRedirect` that matches the unit wins; otherwise the unit's lot, then "shop-trailers".
+   */
+  soldRedirect?: boolean;
+}
+
+/** One filter in the sidebar. `param` is the live store's query parameter. */
+export interface FacetConfig {
+  id: string;
+  label: string;
+  param: string;
+  field: "category" | "pullType" | "location" | "brand" | "model" | "axleCapacity" | "lengthFt" | "color" | "year" | "rampType" | "axles";
+}
+
 /** Everything that differs between dealers running this codebase. */
 export interface DealerConfig {
   id: string;
@@ -72,6 +115,12 @@ export interface DealerConfig {
     card: string;
     announcement: string;
   };
+  /** Inventory listing pages, in menu order. */
+  collections: InventoryCollection[];
+  /** Sidebar filters, in display order. A price filter is always added last. */
+  facets: FacetConfig[];
+  /** Units per listing page (live: 12). */
+  unitsPerPage: number;
   /** Omit to hide monthly payments until the dealer gives real terms. */
   financing?: Financing;
   /**

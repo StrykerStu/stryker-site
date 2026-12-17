@@ -60,9 +60,26 @@ testimonials and related units. Product JSON-LD for search.
 Add `dealers/<id>/dealer.ts` + `theme.settings.json`, register it in `src/lib/dealers/registry.ts`, and add its
 sample data. Nothing in `src/` is dealer-specific.
 
+## Inventory listing pages
+
+`/collections/[handle]`, after the live `collection.shop-trailers` template: breadcrumb, title, a sidebar with sort,
+filters and active-filter pills, "1 - 12 of N results", 12 cards a page and page links. On phones the sidebar opens
+from "Filter and sort".
+
+- Collections live in `dealers/<id>/collections.ts`: handle, title, rules and default sort, copied from the live
+  smart collections (trailer types, wider groups, clearance and the four lot pages). Only unsold units are listed.
+  An unknown handle gives 404; model and brand collections come with the model listing pages.
+- Filters and their counts (`src/lib/listing.ts`): each filter's counts apply the other active filters, as Shopify
+  does. Groups with one value are hidden. The query parameters are the live store's (`filter.p.m.custom.*`,
+  `filter.v.price.gte/lte`, `sort_by`, `page`), so current links keep working. Filtered pages are `noindex, follow`.
+- Sold units redirect to the first trailer-type collection they match (`soldRedirect`), else their lot, else
+  `shop-trailers`. The product page breadcrumb uses the same rule.
+
 ## Not done yet
 
 - Glance icons (Shopify metaobject `templates_glance_groups` images) and the "Get a Quote" card button.
 - Form host lookup by PRO unit ID instead of Shopify product ID; per-lot testimonials (live uses one list).
 - The product page's video and feature blocks (`product-description-no-tab`), not yet in PRO's data.
-- The remaining page types in HANDOFF.md (listings, models, custom and policy pages), redirects, and the PRO export.
+- Listing grid/list switch and the collection banner images (`custom.desktop_banner` / `mobile_banner`).
+- `/collections/<handle>/<tag>` URLs (e.g. the Roll Off Packages menu link).
+- The remaining page types in HANDOFF.md (models, model listings, custom and policy pages), redirects, and the PRO export.

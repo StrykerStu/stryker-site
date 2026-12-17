@@ -1,6 +1,7 @@
 import type { DealerConfig } from "@/lib/dealers/types";
 import type { DawnSettings } from "@/lib/theme/dawn";
 import theme from "./theme.settings.json";
+import { collections, facets } from "./collections";
 
 /**
  * Stryker Dealership Group: strykertrailers.com.
@@ -27,7 +28,7 @@ const stryker: DealerConfig = {
   lots: [
     {
       id: "piedmont-al", aliases: ["Alabama", "Piedmont, AL"], name: "Piedmont, Alabama", city: "Piedmont", state: "AL",
-      address: "4971 AL-21, Piedmont, AL 36272", phone: "(602) 641-8777",
+      address: "4971 AL-21, Piedmont, AL 36272", phone: "(602) 641-8777", collection: "alabama",
       hours: { weekdays: "7 am to 4 pm Central", weekend: "Appointment Only" },
     },
     {
@@ -37,12 +38,12 @@ const stryker: DealerConfig = {
     },
     {
       id: "ocala-fl", aliases: ["Ocala, FL", "Florida"], name: "Ocala, Florida", city: "Ocala", state: "FL",
-      address: "5455 N US Hwy 441 Unit A, Ocala, FL 34475", phone: "(352) 559-8997",
+      address: "5455 N US Hwy 441 Unit A, Ocala, FL 34475", phone: "(352) 559-8997", collection: "florida",
       hours: { weekdays: "8 am to 5 pm Eastern", weekend: "Appointment Only" },
     },
     {
       id: "eloy-az", aliases: ["Eloy, AZ", "Arizona"], name: "Eloy, Arizona", city: "Eloy", state: "AZ",
-      address: "226 S Sunshine Blvd, Eloy, AZ 85131", phone: "(602) 641-8777",
+      address: "226 S Sunshine Blvd, Eloy, AZ 85131", phone: "(602) 641-8777", collection: "arizona",
       hours: { weekdays: "Weekdays: 8:30 AM - 5:00 PM", weekend: "Sat: 9 AM - 1 PM | Sun: Closed" },
     },
   ],
@@ -151,6 +152,9 @@ const stryker: DealerConfig = {
     card: "scheme-aa6e023f-c8d6-4ef0-a68a-aa9607ce3007",
     announcement: "scheme-4",
   },
+  collections,
+  facets,
+  unitsPerPage: 12,
   financing: undefined, // monthly payment comes per unit from PRO (desc_finance), not computed here
   // Same form host and variant as live (snippets/new-glance-inventory.liquid); `source` marks leads from this site.
   leadForm: {
