@@ -1,0 +1,186 @@
+[
+  {
+    "handle": "strykerb-840",
+    "title": "24' Horizon HET Bumper Pull Equipment Tilt Trailer Drive Over Fenders - (2) 10K Axles 019990",
+    "upgrades": "10k Axles, Driver Over Fenders, Tool Box, Spare Tire",
+    "brand": "Horizon",
+    "category": "Equipment Tilt",
+    "condition": "New",
+    "status": "In Stock",
+    "location": "Ocala, FL",
+    "price": 14995,
+    "compareAtPrice": 19995,
+    "closeout": true,
+    "lengthFt": 24,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/6e8ebb5b-3218-49a3-bdef-942b15f00788.jpg?v=1796798170",
+        "width": 1500,
+        "height": 1125
+      }
+    ]
+  },
+  {
+    "handle": "strykerb-490",
+    "title": "14' LPT BP Low Profile Dump Trailer - 8k Axles - Telescopic 302134",
+    "upgrades": "Telescopic lift",
+    "brand": "Diamond C",
+    "category": "Bumper Pull Dump",
+    "condition": "New",
+    "status": "In Stock",
+    "location": "Distribution Center",
+    "price": 16995,
+    "compareAtPrice": 21995,
+    "lengthFt": 22,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "18,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Length",
+        "value": "22'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c0273028-ba17-4889-98cf-0c3d2ba641f7.jpg?v=1797463266",
+        "width": 1500,
+        "height": 1125
+      }
+    ]
+  },
+  {
+    "handle": "sp101794",
+    "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101794",
+    "brand": "Ascend",
+    "category": "Container Tilt",
+    "condition": "New",
+    "status": "On Order",
+    "location": "Eloy, AZ",
+    "price": 25995,
+    "compareAtPrice": 29995,
+    "lengthFt": 40,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c2bac71f-d1c3-4c90-827c-666b8492a6c3.jpg?v=1796794584",
+        "width": 1500,
+        "height": 1125
+      }
+    ]
+  },
+  {
+    "handle": "bundle-b-1010",
+    "title": "Horizon 20' HRD GN Roll off Bundle (2) 10k Axles + 2 Bins w/ 4' Walls B-1010",
+    "upgrades": "20k Synthetic Rope Upgrade, Spare Tire",
+    "brand": "Horizon",
+    "category": "Roll Off Packages",
+    "condition": "New",
+    "status": "In Stock",
+    "location": "Alabama",
+    "price": 29995,
+    "compareAtPrice": 34995,
+    "lengthFt": 20,
+    "glances": [
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,000"
+      },
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Packages"
+      },
+      {
+        "label": "Length",
+        "value": "20'"
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-pkg-c00b60eb-b-1010-real-v3-package.jpg?v=1796962891",
+        "width": 1500,
+        "height": 1125
+      }
+    ]
+  }
+]
