@@ -100,6 +100,12 @@ in the model's inventory collection), testimonials. Product JSON-LD with an Aggr
 - Supplier names (Dexter, Apex) are removed from all copy: the exporter strips them, and `scrubCopy` in the data
   layer does it again for units, models and price files.
 
+## Out of scope for now (owner, 17 December 2026)
+
+- Parts (e.g. Dexter and Apex axle parts): no parts pages or parts data.
+- Truck accessories (truck caps, tonneau covers): no pages or data. The "Truck Accessories" menu links stay as on the
+  live site but have no pages here yet.
+
 ## Not done yet
 
 - Glance icons (Shopify metaobject `templates_glance_groups` images) and the "Get a Quote" card button.
