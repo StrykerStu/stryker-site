@@ -24,7 +24,10 @@ lowercased. No cost fields exist in these files; dealer-cost catalogs are never 
 `stryker/pages.json`: published Shopify pages copied read-only on 2026-12-17 for the page types built so far:
 13 location pages (with their `locations_details` metaobject: address, phone, email, hours, map links, Google map
 embed, reviews, and the lot's inventory collection when it is one of ours), the locations list, 18 brand pages
-(title and the brand name to match on models) and the return policy. Placeholder social links
+(title and the brand name to match on models), the return policy and deckover trailer options, about us, careers
+and the 14 job posts (Jobly job IDs), customer service and parts request (BoldDesk form URLs), pre-approval,
+calculator and business financing (form URLs, steps, benefits, lender logos, reviews, calculator rules), and three
+redirects. Section text for these comes from the live templates' settings. Placeholder social links
 (`https://facebook.com`) were left out. `active` marks the four lots in the live Locations list.
 
 `stryker/policies.json`: the five store policies (privacy, terms, refund, shipping, contact) from `shop.shopPolicies`.

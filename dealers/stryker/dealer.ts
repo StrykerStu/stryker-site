@@ -112,7 +112,7 @@ const stryker: DealerConfig = {
           { title: "Personal Finance", url: "/pages/pre-approval" },
           { title: "De-Rate Request", url: "/pages/customer-service" },
           { title: "Return Policy", url: "/pages/return-policy" },
-          { title: "Careers", url: "https://strykertrailers.com/a/careers/" },
+          { title: "Careers", url: "/pages/job-board" },
           { title: "News", url: "/blogs/news" },
           { title: "Merch", url: "https://shop.strykertrailers.com/" },
           { title: "Parts Request", url: "/pages/parts-request" },
@@ -181,11 +181,11 @@ const stryker: DealerConfig = {
       {
         title: "Get Financed Today!", image: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/financing-options.jpg?v=1713467099", width: 800, height: 600 },
         text: "Checkout our financing options available to increase your buying power today!",
-        button: { label: "GET PRE-APPROVED", href: "/pages/financing" },
+        button: { label: "GET PRE-APPROVED", href: "/pages/pre-approval" },
       },
       {
         title: "Customer Service", image: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Customer-service-guy.jpg?v=1713467100", width: 800, height: 600 },
-        phone: "(602) 641-8777", button: { label: "CONTACT US", href: "/pages/contact" },
+        phone: "(602) 641-8777", button: { label: "CONTACT US", href: "/pages/customer-service" },
       },
     ],
     locationsHeading: "Locations",

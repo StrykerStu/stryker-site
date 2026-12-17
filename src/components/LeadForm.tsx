@@ -13,7 +13,7 @@ const LOAD_TIMEOUT_MS = 8000;
  * it also fires for a browser error page. No resize within 8s drops the frame and
  * shows a "Get Quick Quote" button that retries.
  */
-export function LeadForm({ src, origin, title }: { src: string; origin: string; title: string }) {
+export function LeadForm({ src, origin, title, retryLabel = "Get Quick Quote" }: { src: string; origin: string; title: string; retryLabel?: string }) {
   const frame = useRef<HTMLIFrameElement>(null);
   const [state, setState] = useState<"loading" | "ready" | "failed">("loading");
   const [attempt, setAttempt] = useState(0);
@@ -51,7 +51,7 @@ export function LeadForm({ src, origin, title }: { src: string; origin: string; 
       {state === "failed" ? (
         <button type="button" className="button button--primary lead-form__retry"
           onClick={() => { setState("loading"); setAttempt((a) => a + 1); }}>
-          Get Quick Quote
+          {retryLabel}
         </button>
       ) : (
         <iframe

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { BrandPage, type BrandSection } from "@/components/pages/BrandPage";
+import { AboutPage, CareersPage, FinancePage, JobPage, ServicePage } from "@/components/pages/InfoPages";
 import { LocationPage } from "@/components/pages/LocationPage";
 import { LocationsPage } from "@/components/pages/LocationsPage";
 import { getCollectionModels, getModelCollection, getPage, getUnits, type Model, type SitePage } from "@/lib/data";
@@ -46,10 +47,11 @@ async function load(props: Props) {
   if (!page) notFound();
   // Location pages for lots not in the live Locations list redirect there (owner, 17 December 2026).
   if (page.kind === "location" && !page.location.active) permanentRedirect("/pages/locations");
+  if (page.kind === "redirect") permanentRedirect(page.to);
   return { dealer, page };
 }
 
-function describe(page: SitePage, dealer: DealerConfig): string {
+function describe(page: Exclude<SitePage, { kind: "redirect" }>, dealer: DealerConfig): string {
   switch (page.kind) {
     case "location": {
       const l = page.location;
@@ -57,7 +59,12 @@ function describe(page: SitePage, dealer: DealerConfig): string {
     }
     case "locations": return page.subtitle;
     case "brand": return `Shop ${page.title} trailers at ${dealer.name}: build and price models, compare specs and get a quote.`;
-    case "content": return sanitizeRichHtml(page.bodyHtml).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 160);
+    case "content":
+    case "about": return sanitizeRichHtml(page.bodyHtml).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 160);
+    case "finance": return `${page.form.title} with ${dealer.name}: a soft credit inquiry with zero credit impact. Finance, lease or rent to own your trailer.`;
+    case "service": return page.banner.subtitle;
+    case "careers": return `Careers at ${dealer.name}: open positions in trailer sales, service and customer care.`;
+    case "job": return `${page.title}: a job opening at ${dealer.name}.`;
   }
 }
 
@@ -104,6 +111,16 @@ export default async function Page(props: Props) {
       return <LocationsPage dealer={dealer} page={page} />;
     case "brand":
       return <BrandPage dealer={dealer} title={page.title} sections={await brandSections(dealer, page.brand)} />;
+    case "finance":
+      return <FinancePage dealer={dealer} page={page} />;
+    case "service":
+      return <ServicePage dealer={dealer} page={page} />;
+    case "about":
+      return <AboutPage dealer={dealer} title={page.title} bodyHtml={page.bodyHtml} page={page} />;
+    case "careers":
+      return <CareersPage page={page} />;
+    case "job":
+      return <JobPage title={page.title} embed={page.embed} />;
     case "content":
       return (
         <div className="content-page page-width page-width--narrow">

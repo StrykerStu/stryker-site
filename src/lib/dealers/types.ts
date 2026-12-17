@@ -67,7 +67,8 @@ export interface Financing {
 }
 
 export interface Review {
-  name: string;
+  /** Some live review blocks have no name. */
+  name?: string;
   text: string;
   business?: string;
 }

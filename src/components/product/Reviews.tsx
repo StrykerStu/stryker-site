@@ -9,11 +9,11 @@ export function Reviews({ reviews }: { reviews: ProductPageConfig["reviews"] }) 
         <h2 className="reviews__heading">{reviews.heading}</h2>
         <p className="reviews__sub">{reviews.subheading}</p>
         <ul className="reviews__track">
-          {reviews.items.map((r) => (
-            <li key={r.name} className="review">
+          {reviews.items.map((r, i) => (
+            <li key={i} className="review">
               <blockquote>{r.text}</blockquote>
               <p className="review__author">
-                <span className="review__avatar" aria-hidden="true">{r.name.charAt(0).toUpperCase()}</span>
+                {r.name && <span className="review__avatar" aria-hidden="true">{r.name.charAt(0).toUpperCase()}</span>}
                 <span>{r.name}<span className="review__stars" aria-label="5 stars">★★★★★</span></span>
               </p>
             </li>

@@ -740,3 +740,70 @@ a.pagination__item:hover { background: rgba(var(--color-foreground), 0.06); }
 .brand-page__title { text-align: center; margin: 1.6rem 0 2.4rem; }
 .brand-page__empty { text-align: center; padding: 4rem 0; }
 .brand-page__empty a { text-decoration: underline; }
+
+/* Finance, service, about and careers pages */
+.embed iframe { width: 100%; border: 0; display: block; }
+.embed__frame--tall { height: 100vh; min-height: 60rem; }
+.embed__fallback { font-size: 1.3rem; color: var(--color-text-muted); margin-top: 0.8rem; }
+.embed__fallback a { text-decoration: underline; }
+
+.finance-form { text-align: center; padding: 4.8rem 1.5rem 3.2rem; max-width: 82rem; }
+.finance-form__title { margin: 0; }
+.finance-form__text { margin: 0.8rem 0 2.4rem; }
+.finance-form .lead-form { text-align: left; }
+
+.steps { background: #eef1f5; padding: 6.4rem 0; }
+.steps__list { list-style: none; margin: 3.2rem 0 0; padding: 0; display: grid; gap: 2.4rem; }
+@media (min-width: 990px) { .steps__list { grid-template-columns: repeat(3, 1fr); } }
+.step { display: flex; flex-direction: column; gap: 1.6rem; }
+.step__head { display: flex; gap: 1.2rem; align-items: flex-start; margin: 0; min-height: 7.2rem; }
+.step__number { flex: none; width: 4.4rem; height: 4.4rem; border-radius: 50%; display: grid; place-items: center; background: rgb(var(--color-base-accent-1)); color: #fff; font-weight: 700; font-size: 2rem; }
+.step__card { flex: 1; background: #fff; border-radius: 0.8rem; padding: 2.4rem; text-align: center; display: flex; flex-direction: column; box-shadow: 0 0.2rem 1.2rem rgba(0, 4, 12, 0.06); }
+.step__title { margin: 0; font-size: 2.6rem; }
+.step__subtitle { margin: 0.4rem 0 1.6rem; font-weight: 600; }
+.step__features { list-style: none; padding: 0; margin: 0 0 2.4rem; text-align: left; flex: 1; }
+.step__features li { padding: 0.8rem 0 0.8rem 2.8rem; border-top: 1px solid rgba(var(--color-foreground), 0.08); position: relative; }
+.step__features li::before, .tick-list li::before { content: "✓"; position: absolute; left: 0.4rem; color: rgb(var(--color-base-accent-1)); font-weight: 700; }
+
+.benefits { list-style: none; margin: 2.4rem 0 0; padding: 0; display: grid; gap: 2rem; }
+.benefits li { display: flex; gap: 1.6rem; align-items: flex-start; }
+.benefits img { width: 4.8rem; height: 4.8rem; flex: none; }
+.benefits h3 { margin: 0 0 0.4rem; }
+.benefits .rte p { margin: 0; }
+.tick-list { list-style: none; padding: 0; margin: 1.6rem 0; display: grid; gap: 0.6rem; }
+@media (min-width: 750px) { .tick-list { grid-template-columns: 1fr 1fr; } }
+.tick-list li { position: relative; padding-left: 2.8rem; font-weight: 600; }
+
+.calc { max-width: 68rem; margin: 6.4rem auto; border: 1px solid rgba(var(--color-foreground), 0.12); border-radius: 1.2rem; padding: 2.8rem; }
+.calc h2 { text-align: center; margin-top: 0; }
+.calc__grid { display: grid; gap: 1.6rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.calc__grid label { display: flex; flex-direction: column; gap: 0.6rem; font-weight: 600; }
+.calc__wide { grid-column: 1 / -1; }
+.calc input, .calc select { font: inherit; padding: 1rem 1.2rem; border: 1px solid rgba(var(--color-foreground), 0.25); border-radius: 0.6rem; background: #fff; }
+.calc input:disabled { background: #f3f4f6; }
+.calc__hint { font-weight: 400; color: var(--color-text-muted); }
+.calc__result { margin-top: 2.4rem; padding: 2rem; background: #eef1f5; border-radius: 0.8rem; }
+.calc__result p { margin: 0 0 0.4rem; }
+.calc__options { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.calc__options li { background: #fff; border-radius: 0.8rem; padding: 1.6rem; text-align: center; display: flex; flex-direction: column; gap: 0.4rem; }
+.calc__options strong { font-size: 2.4rem; color: rgb(var(--color-base-accent-1)); }
+.calc__options strong small { font-size: 1.4rem; }
+.calc__disclaimer { text-align: center; font-size: 1.3rem; color: var(--color-text-muted); margin-bottom: 0; }
+
+.service-page__layout { display: grid; gap: 4rem; padding: 4.8rem 1.5rem 6.4rem; }
+@media (min-width: 990px) { .service-page__layout { grid-template-columns: 1fr 2fr; align-items: start; } }
+.service-page__details h2, .service-page__form h2 { margin-top: 0; }
+.service-page__phone a { font-weight: 700; text-decoration: underline; }
+.icon-list--single { grid-template-columns: 1fr !important; }
+
+.about-page__intro { padding: 4rem 1.5rem 0; text-align: center; font-size: 1.7rem; }
+.about-page .split--tinted { margin-top: 0; }
+.delivery { padding: 6.4rem 1.5rem 0; text-align: center; }
+.delivery__sub a { font-weight: 700; text-decoration: underline; }
+.delivery__lots { list-style: none; padding: 0; margin: 3.2rem 0 0; display: grid; gap: 2rem; text-align: left; }
+@media (min-width: 750px) { .delivery__lots { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1200px) { .delivery__lots { grid-template-columns: repeat(4, 1fr); } }
+.delivery__lots h3 { margin: 0 0 0.8rem; }
+.about-page__partners { padding-bottom: 6.4rem; }
+.careers-page__caption { text-transform: uppercase; letter-spacing: 0.1rem; color: rgb(var(--color-base-accent-1)); font-weight: 700; margin: 0; }
+.careers-page h1 { margin-top: 0.4rem; }

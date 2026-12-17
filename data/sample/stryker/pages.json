@@ -1,5 +1,68 @@
 [
  {
+  "handle": "about-us",
+  "title": "About Us",
+  "updatedAt": "2024-07-26T18:01:46Z",
+  "kind": "about",
+  "bodyHtml": "<p data-mce-fragment=\"1\">Welcome to Stryker Dealership! We specialize in helping people get their hands on the best trailer for their needs so they can do anything from towing their belongings to starting their own hotshot towing business.</p>\n<p data-mce-fragment=\"1\">We know that trailer ownership is important, yet sometimes difficult to achieve. That's why our experienced team is here to help by providing many trailer types and brands, different financing options for your budget, and customer service for when you need us.</p>\n<p data-mce-fragment=\"1\"><strong data-mce-fragment=\"1\">We look forward to helping you find the perfect trailer for your needs!</strong></p>",
+  "sections": [
+   {
+    "title": "OUR TRAILERS",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/100.webp?v=1704435110",
+     "width": 1177,
+     "height": 662
+    },
+    "imageSide": "left",
+    "html": "<p>At Stryker Dealership Group, we understand that purchasing a trailer is an important investment.</p><p>That's why we take great care in selecting only the highest quality trailers for our customers. Our team of experts thoroughly inspects each trailer, checking for any defects or issues, to ensure that only the best trailers make it onto our lots.</p><p>We offer a wide range of trailers, from flatbeds to dump trailers. We're committed to providing you with a reliable, safe, and top-quality trailer!</p>"
+   },
+   {
+    "title": "OUR MISSION",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/dji-0481.webp?v=1704435238",
+     "width": 740,
+     "height": 492
+    },
+    "imageSide": "right",
+    "html": "<p>At Stryker Dealership Group, we understand that purchasing a trailer can be a daunting task, especially for those who are just starting out. That's why we have made it our mission to make the process as easy and stress-free as possible.</p><p>We have a wide selection of trailers, ranging from small utility trailers to large cargo trailers, all of which are available at affordable prices.</p>"
+   },
+   {
+    "title": "OUR TEAM",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/moy-gallery-04.webp?v=1704435351",
+     "width": 740,
+     "height": 444
+    },
+    "imageSide": "left",
+    "html": "<p>Our team of experts is dedicated to helping you find the perfect trailer for your needs. We will work with you every step of the way, from the initial consultation to the final purchase, to ensure that you are completely satisfied with your purchase.</p><p>We believe that our customers are our top priority, and we are committed to providing exceptional customer service every time.</p>"
+   }
+  ],
+  "delivery": {
+   "title": "We Deliver",
+   "subtitle": "Text or call for more info about delivery:"
+  },
+  "partnersHeading": "Our Partners",
+  "finance": {
+   "heading": "We are here to help with your financial questions",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/thinkstockphotos-465632779.webp?v=1704448318",
+    "width": 1062,
+    "height": 703
+   },
+   "html": "<p>Our finance department is happy for the opportunity to help you set up a finance plan that works for you! Our friendly and professional staff can get you on the road and working with your new trailer in minimal time!</p>",
+   "options": [
+    "Business Loan",
+    "No credit Check RTO",
+    "Personal Credit App",
+    "Deposit"
+   ],
+   "button": {
+    "label": "Learn More",
+    "href": "/pages/pre-approval"
+   }
+  }
+ },
+ {
   "handle": "florida",
   "title": "Florida",
   "updatedAt": "2025-12-30T12:08:24Z",
@@ -308,6 +371,216 @@
   }
  },
  {
+  "handle": "pre-approval",
+  "title": "Pre-Approval",
+  "updatedAt": "2025-07-21T20:06:01Z",
+  "kind": "finance",
+  "form": {
+   "title": "Get Pre-Approved",
+   "html": "<p>We'll run a <strong>soft </strong>credit inquiry that has <strong>zero credit impact.</strong></p>",
+   "src": "https://forms.strykertrailers.com/forms/prequalification?source=stryker_pre_qualification",
+   "frameTitle": "Pre-Qualification Form"
+  },
+  "steps": {
+   "title": "Trailer Ownership in 3 Easy Steps",
+   "button": "Apply Now!",
+   "items": [
+    {
+     "text": "Fill out the pre-approval form. This is a soft credit pull with 0 credit impact.",
+     "title": "Finance",
+     "subtitle": "Traditional Bank Financing",
+     "features": [
+      "Lowest Cost For Those With Good Credit",
+      "Any Trailer, Any Model",
+      "Larger Purchasing Amounts"
+     ]
+    },
+    {
+     "text": "A finance specialist will contact you to go over your best options.",
+     "title": "Lease",
+     "titleImage": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Mask_group_1_acaac057-f38e-4d37-9048-2371c12e2b46.png?v=1746773681",
+      "width": 246,
+      "height": 49
+     },
+     "subtitle": "Easy Affordability for Small Business Owners",
+     "features": [
+      "INSTANT Decision",
+      "No Hard Credit Pull",
+      "Choose Your Payment and Lease Terms"
+     ]
+    },
+    {
+     "text": "Pick your best option and complete your trailer purchase.",
+     "title": "RTO",
+     "subtitle": "The Ease of Rent-to-Own",
+     "features": [
+      "ALL Credit Approved",
+      "Rent, then Buy When You're Ready",
+      "Early Purchase Option (EPO)"
+     ]
+    }
+   ]
+  },
+  "benefits": {
+   "heading": "Benefits of Pre-Approval with Stryker Dealership Group",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Macbook_Air_2022_1.png?v=1746780355",
+    "width": 624,
+    "height": 379
+   },
+   "items": [
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_4725832.svg?v=1746781506",
+      "width": 48,
+      "height": 49
+     },
+     "title": "Instant Pre-Qualification",
+     "html": "<p>People want things, and they want them now. Let's be honest, the world we live in today is  full of an instant gratification mindset, and getting approvals for a loan is no exception!</p>"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_3759821.svg?v=1746781573",
+      "width": 48,
+      "height": 49
+     },
+     "title": "No Harm to Credit",
+     "html": "<p>Consumers want to know whether or not they are qualified before they ding their credit with a hard pull, and rightfully so! iSoftpull's enables you to inform clients of their approval probability, instantly!</p>"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_4359274.svg?v=1746781614",
+      "width": 48,
+      "height": 49
+     },
+     "title": "No SSN or DOB Required",
+     "html": "<p>Your customers no longer have to give up their sensitive information in order to know if they qualify. All iSoftpull needs to pull credit is a name and address only, and we can retrieve a full credit file and FICO® Score.</p>"
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Know the trailer you want but not what you qualify for?",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/image_30.png?v=1746779575",
+    "width": 662,
+    "height": 523
+   },
+   "text": "We offer competitive financing options tailored to your budget. Our finance experts work with you to find the best solutions, making it easier for you to drive away with confidence.",
+   "button": "Get Pre-Approved"
+  },
+  "lenders": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/505bf69e96d49d242a525a3412512d52f4750a34.png?v=1745837006",
+    "width": 250,
+    "height": 250,
+    "name": null
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b667cd56d6b1a000e990de3030568b8e6b3296da.png?v=1745837021",
+    "width": 715,
+    "height": 140,
+    "name": "ClickLease"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/33aab5d16eb306a26fd4fe51c0770c04163b6f7a.png?v=1745837042",
+    "width": 2500,
+    "height": 1317,
+    "name": "Octane"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/synchrony-logo-rgb-pos.png?v=1705061198",
+    "width": 9423,
+    "height": 2008,
+    "name": "Synchrony"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b0c691fc324c9350f6596d1038bc4801ca1021b8.png?v=1745837083",
+    "width": 640,
+    "height": 288,
+    "name": "Sheffield Financial"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/824640c5a42a31e2e90e71a2cd676eda69711ba4.png?v=1745837096",
+    "width": 411,
+    "height": 225,
+    "name": "Campus USA Credit Union"
+   }
+  ],
+  "reviews": [
+   "Congratulations to my Hot Shot driver and owner of DC COASTAL LOGISTICS LLC. I am so proud of you Craig Pearce. ❤️ I highly recommend Glen from Stryker Trailers for your trailer needs. He’s very professional and answers all your questions with honesty. Which is hard to find these days. We couldn’t be more pleased.",
+   "Glenn is awsome and the product is top quality. I went in and didn’t see exactly what I was looking for on the lot so He sat down with me and put it together right away. Three weeks later I had the best trailer I’ve found on the market. Built to my specks and couldn’t be happier. 18x7 and super sturdy.Great color selection as well.",
+   "It was a great experience, my fortune was finding people who can help you in your process of growing up in this country. Mr. JOSÉ MILLET was an indispensable person for my purchase. I recommend him for his great advice and support. He has extensive knowledge and will help you buy the trailer you need. Thank you very much.",
+   "Man Glen and his team is the best hands down. Him and his financial partner work so hard to get you the best options for YOU. Glenside a very down to earth person with the knowledge needed for this business.  I will recommend them to anyone and I will most certainly be coming back to purchase my next trailer from Glen.",
+   "This was definitely a great experience.  Glen and Elizabeth were both patient,  and professional. The knowledge that they had about the trailer made it easy for me to make a great decision about my purchase. They walked me through the whole process. The gentleman that did the installation did a wonderful job."
+  ],
+  "calculator": {
+   "price": 10000,
+   "fees": 150,
+   "taxRates": [
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0
+   ],
+   "taxDefault": 6.5,
+   "disclaimer": "* Estimates only. Actual terms may vary based on approval.",
+   "tiers": [
+    {
+     "id": "prime",
+     "label": ">800 Prime Credit",
+     "apr": 8.99
+    },
+    {
+     "id": "excellent",
+     "label": "720-799 Excellent Credit",
+     "apr": 13.99,
+     "minDownPct": 10
+    },
+    {
+     "id": "verygood",
+     "label": "620-719 Very Good",
+     "apr": 18.99,
+     "minDownPct": 10
+    },
+    {
+     "id": "clicklease",
+     "label": ">550 Clicklease",
+     "apr": 36,
+     "fixedDown": 499,
+     "note": "Clicklease"
+    },
+    {
+     "id": "rto",
+     "label": "Rent to Own",
+     "fixedDownPct": 16.5,
+     "note": "Rent to Own",
+     "divisors": {
+      "25": 14.1,
+      "36": 19.8,
+      "48": 21.6
+     }
+    }
+   ],
+   "terms": [
+    24,
+    36,
+    48
+   ]
+  }
+ },
+ {
   "handle": "horizon-trailers",
   "title": "Horizon Trailers",
   "updatedAt": "2025-09-18T19:47:15Z",
@@ -411,6 +684,37 @@
   "updatedAt": "2025-09-12T18:17:51Z",
   "kind": "brand",
   "brand": "trailmaxx"
+ },
+ {
+  "handle": "sales-representative-entry-level",
+  "title": "Sales Representative - Entry Level",
+  "updatedAt": "2024-09-06T09:50:31Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=1990"
+ },
+ {
+  "handle": "senior-sales-representative",
+  "title": "Senior Sales Representative",
+  "updatedAt": "2024-07-11T19:50:15Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=1991"
+ },
+ {
+  "handle": "job-board",
+  "title": "Careers",
+  "updatedAt": "2025-09-19T16:14:37Z",
+  "kind": "careers",
+  "hero": {
+   "heading": "Careers at Stryker",
+   "caption": "Come Work with us",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/2024_Horizon_80.5x14_14K_Dump__LIME_GREEN_vXhgBM6kiw7s.jpg?v=1741728705",
+    "width": 800,
+    "height": 600
+   },
+   "html": "<p>At <strong>Stryker Trailer Dealership Group</strong>, we are the trusted experts and go-to solution for hotshot, dump, and roll-off packages.<br/><br/>We’re building the best by hiring the best. If you're driven, skilled, and ready to be part of a team that values expertise, hard work, and innovation, we want to hear from you. <br/><br/><em><strong>Join us and help shape the future of the trailer industry!</strong></em></p>"
+  },
+  "embed": "https://jobly.inspon-cloud.com/overview-settings?shop=strykertrailers.myshopify.com"
  },
  {
   "handle": "locations",
@@ -581,6 +885,60 @@
   ]
  },
  {
+  "handle": "customer-service",
+  "title": "Customer Service",
+  "updatedAt": "2024-07-31T07:13:15Z",
+  "kind": "service",
+  "banner": {
+   "title": "Customer Service",
+   "subtitle": "Need assistance or have a question? We're here to help! Reach out to us through the form or contact information below. We're looking forward to hearing from you!"
+  },
+  "details": {
+   "title": "Stryker Service",
+   "text": "For the best service and fastest response, please fill out the forms and our agents will be notified immediately and respond to you shortly.",
+   "listTitle": "Common Inquiries We Handle",
+   "items": [
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Button_container.svg?v=1722407010",
+      "width": 48,
+      "height": 48
+     },
+     "title": "Custom Order Status"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Button.svg?v=1722407186",
+      "width": 48,
+      "height": 48
+     },
+     "title": "Technical Support"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Button_container_1.svg?v=1722407212",
+      "width": 48,
+      "height": 48
+     },
+     "title": "Warranty Claims"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Button_container_2.svg?v=1722407233",
+      "width": 48,
+      "height": 48
+     },
+     "title": "General Product Information"
+    }
+   ]
+  },
+  "form": {
+   "title": "Service Form",
+   "src": "https://strykertrailers.bolddesk.com/webform/79a0b755-d649-4cdc-bf1e-c25191830209/feedbackform",
+   "height": 950
+  }
+ },
+ {
   "handle": "return-policy",
   "title": "Return Policy",
   "updatedAt": "2025-02-07T16:28:41Z",
@@ -595,6 +953,13 @@
   "brand": "buckeye"
  },
  {
+  "handle": "finance-specialist-az",
+  "title": "Finance Specialist- AZ",
+  "updatedAt": "2025-03-11T16:11:20Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=3736"
+ },
+ {
   "handle": "rock-solid-cargo",
   "title": "Rock Solid Cargo",
   "updatedAt": "2025-09-18T19:53:58Z",
@@ -607,6 +972,13 @@
   "updatedAt": "2025-09-18T19:47:15Z",
   "kind": "brand",
   "brand": "sundowner"
+ },
+ {
+  "handle": "shop-manager-princeton-tx",
+  "title": "Shop Manager- Princeton, TX",
+  "updatedAt": "2025-04-10T14:44:44Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=3868"
  },
  {
   "handle": "distribution-center",
@@ -633,6 +1005,228 @@
    "active": true,
    "reviews": []
   }
+ },
+ {
+  "handle": "business-financing",
+  "title": "Business Financing",
+  "updatedAt": "2025-05-12T13:58:59Z",
+  "kind": "finance",
+  "form": {
+   "title": "Business Approval",
+   "html": "<p>We'll run a <strong>soft </strong>credit inquiry that has <strong>zero credit impact.</strong></p>",
+   "src": "https://forms.strykertrailers.com/forms/business-financing?variant=stryker-business-financing",
+   "frameTitle": "Business Financing Application"
+  },
+  "steps": {
+   "title": "Trailer Ownership in 3 Easy Steps",
+   "button": "Apply Now!",
+   "items": [
+    {
+     "text": "Fill out the pre-approval form. This is a soft credit pull with 0 credit impact.",
+     "title": "Finance",
+     "subtitle": "Traditional Bank Financing",
+     "features": [
+      "Lowest Cost For Those With Good Credit",
+      "Any Trailer, Any Model",
+      "Larger Purchasing Amounts"
+     ]
+    },
+    {
+     "text": "A finance specialist will contact you to go over your best options.",
+     "title": "Lease",
+     "titleImage": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Mask_group_1_acaac057-f38e-4d37-9048-2371c12e2b46.png?v=1746773681",
+      "width": 246,
+      "height": 49
+     },
+     "subtitle": "Easy Affordability for Small Business Owners",
+     "features": [
+      "INSTANT Approvals",
+      "No Hard Credit Pull",
+      "Choose Your Payment and Lease Terms"
+     ]
+    },
+    {
+     "text": "Pick your best option and complete your trailer purchase.",
+     "title": "RTO",
+     "subtitle": "The Ease of Rent-to-Own",
+     "features": [
+      "ALL Credit Approved",
+      "Rent, then Buy When You're Ready",
+      "Early Purchase Option (EPO)"
+     ]
+    }
+   ]
+  },
+  "benefits": {
+   "heading": "Benefits of Pre-Approval with Stryker Dealership Group",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Macbook_Air_2022_1.png?v=1746780355",
+    "width": 624,
+    "height": 379
+   },
+   "items": [
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_4725832.svg?v=1746781506",
+      "width": 48,
+      "height": 49
+     },
+     "title": "Instant Pre-Qualification",
+     "html": "<p>People want things, and they want them now. Let's be honest, the world we live in today is  full of an instant gratification mindset, and getting approvals for a loan is no exception!</p>"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_3759821.svg?v=1746781573",
+      "width": 48,
+      "height": 49
+     },
+     "title": "No Harm to Credit",
+     "html": "<p>Consumers want to know whether or not they are qualified before they ding their credit with a hard pull, and rightfully so! iSoftpull's enables you to inform clients of their approval probability, instantly!</p>"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_4359274.svg?v=1746781614",
+      "width": 48,
+      "height": 49
+     },
+     "title": "No SSN or DOB Required",
+     "html": "<p>Your customers no longer have to give up their sensitive information in order to know if they qualify. All iSoftpull needs to pull credit is a name and address only, and we can retrieve a full credit file and FICO® Score.</p>"
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Know the trailer you want but not what you qualify for?",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/image_30.png?v=1746779575",
+    "width": 662,
+    "height": 523
+   },
+   "text": "We offer competitive financing options tailored to your budget. Our finance experts work with you to find the best solutions, making it easier for you to drive away with confidence.",
+   "button": "Get Pre-Approved"
+  },
+  "lenders": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/tr0muj.png?v=1747064495",
+    "width": 1939,
+    "height": 685,
+    "name": null
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/dll-group-dynamic-link-library-business-logo-finance-png-favpng-GLJWzH4ctXwJdcY8MQwebG6Gt.png?v=1747064495",
+    "width": 743,
+    "height": 205,
+    "name": "DLL"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Falcon-Equipment-Finance-Full-Color.png?v=1747064495",
+    "width": 201,
+    "height": 110,
+    "name": "Falcon Equipment Finance"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Navitas_Credit_UCBI_4C_V_2023.png?v=1747064495",
+    "width": 1501,
+    "height": 901,
+    "name": "Navitas Credit"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Northern_Equipment_logo.png?v=1747064495",
+    "width": 1501,
+    "height": 475,
+    "name": "Northern Equipment"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/mazo_2_jpeg__1.png?v=1747064495",
+    "width": 762,
+    "height": 687,
+    "name": null
+   }
+  ],
+  "reviews": [
+   "Congratulations to my Hot Shot driver and owner of DC COASTAL LOGISTICS LLC. I am so proud of you Craig Pearce. ❤️ I highly recommend Glen from Stryker Trailers for your trailer needs. He’s very professional and answers all your questions with honesty. Which is hard to find these days. We couldn’t be more pleased.",
+   "Glenn is awsome and the product is top quality. I went in and didn’t see exactly what I was looking for on the lot so He sat down with me and put it together right away. Three weeks later I had the best trailer I’ve found on the market. Built to my specks and couldn’t be happier. 18x7 and super sturdy.Great color selection as well.",
+   "It was a great experience, my fortune was finding people who can help you in your process of growing up in this country. Mr. JOSÉ MILLET was an indispensable person for my purchase. I recommend him for his great advice and support. He has extensive knowledge and will help you buy the trailer you need. Thank you very much.",
+   "Man Glen and his team is the best hands down. Him and his financial partner work so hard to get you the best options for YOU. Glenside a very down to earth person with the knowledge needed for this business.  I will recommend them to anyone and I will most certainly be coming back to purchase my next trailer from Glen.",
+   "This was definitely a great experience.  Glen and Elizabeth were both patient,  and professional. The knowledge that they had about the trailer made it easy for me to make a great decision about my purchase. They walked me through the whole process. The gentleman that did the installation did a wonderful job."
+  ]
+ },
+ {
+  "handle": "sales-development-representative-sdr-3",
+  "title": "Sales Development Representative (SDR)",
+  "updatedAt": "2025-06-12T15:00:54Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4220"
+ },
+ {
+  "handle": "semi-trailer-sales-specialist-e-commerce-focus-scottsdale-az",
+  "title": "Semi-Trailer Sales Specialist (E-Commerce Focus) - Scottsdale, AZ",
+  "updatedAt": "2025-08-19T15:02:41Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4489"
+ },
+ {
+  "handle": "forklift-operator-trailer-dealership-converse-tx",
+  "title": "Forklift Operator Trailer Dealership – Converse, TX",
+  "updatedAt": "2025-08-15T16:28:34Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4679"
+ },
+ {
+  "handle": "finance-title-coordinator-princeton-tx",
+  "title": "Finance & Title Coordinator - Princeton, TX",
+  "updatedAt": "2025-08-19T14:58:30Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4680"
+ },
+ {
+  "handle": "trailer-sales-professional-converse-tx",
+  "title": "Trailer Sales Professional - Converse, TX",
+  "updatedAt": "2025-08-19T14:46:49Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4681"
+ },
+ {
+  "handle": "trailer-sales-professional-princeton-tx",
+  "title": "Trailer Sales Professional- Princeton, TX",
+  "updatedAt": "2025-08-19T14:47:36Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4682"
+ },
+ {
+  "handle": "trailer-sales-professional-canton-tx",
+  "title": "Trailer Sales Professional - Canton, TX",
+  "updatedAt": "2025-08-19T14:45:39Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4691"
+ },
+ {
+  "handle": "deckover-trailer-options",
+  "title": "Deckover Trailer Options",
+  "updatedAt": "2025-09-11T23:47:45Z",
+  "kind": "content",
+  "bodyHtml": "<div class=\"text-center mb-12\">\n<p class=\"text-xl lg:text-2xl text-muted-foreground max-w-2xl mx-auto font-medium\">Professional-grade trailers built for your specific hauling needs.</p>\n</div>"
+ },
+ {
+  "handle": "finance-title-coordinator",
+  "title": "Finance & Title Coordinator",
+  "updatedAt": "2025-09-19T21:11:11Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4802"
+ },
+ {
+  "handle": "finance-title-coordinator-princeton-tx-copy",
+  "title": "Finance & Title Coordinator - Ocala, Florida",
+  "updatedAt": "2025-09-22T14:52:14Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4810"
+ },
+ {
+  "handle": "forklift-operator-trailer-dealership-converse-tx-copy",
+  "title": "Lot Manager  – Eloy, Az",
+  "updatedAt": "2025-09-22T16:04:22Z",
+  "kind": "job",
+  "embed": "https://jobly.inspon-cloud.com/list-settings?shop=strykertrailers.myshopify.com&jobId=4811"
  },
  {
   "handle": "arizona-trailers",
@@ -697,6 +1291,231 @@
    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d504415.51587329124!2d-94.70276358579507!3d39.343213154203774!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87c1b7aaa64cda1f%3A0xdae1863b89dbf245!2sTrailer%20Town%20Sales!5e0!3m2!1sen!2sus!4v1766430322693!5m2!1sen!2sus",
    "active": false,
    "reviews": []
+  }
+ },
+ {
+  "handle": "calculator",
+  "title": "Calculator",
+  "updatedAt": "2025-12-25T01:19:24Z",
+  "kind": "finance",
+  "form": {
+   "title": "Get Pre-Approved",
+   "html": "<p>We'll run a <strong>soft </strong>credit inquiry that has <strong>zero credit impact.</strong></p>",
+   "src": "https://forms.strykertrailers.com/forms/prequalification?source=stryker_pre_qualification",
+   "frameTitle": "Pre-Qualification Form"
+  },
+  "steps": {
+   "title": "Trailer Ownership in 3 Easy Steps",
+   "button": "Apply Now!",
+   "items": [
+    {
+     "text": "Fill out the pre-approval form. This is a soft credit pull with 0 credit impact.",
+     "title": "Finance",
+     "subtitle": "Traditional Bank Financing",
+     "features": [
+      "Lowest Cost For Those With Good Credit",
+      "Any Trailer, Any Model",
+      "Larger Purchasing Amounts"
+     ]
+    },
+    {
+     "text": "A finance specialist will contact you to go over your best options.",
+     "title": "Lease",
+     "titleImage": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Mask_group_1_acaac057-f38e-4d37-9048-2371c12e2b46.png?v=1746773681",
+      "width": 246,
+      "height": 49
+     },
+     "subtitle": "Easy Affordability for Small Business Owners",
+     "features": [
+      "INSTANT Decision",
+      "No Hard Credit Pull",
+      "Choose Your Payment and Lease Terms"
+     ]
+    },
+    {
+     "text": "Pick your best option and complete your trailer purchase.",
+     "title": "RTO",
+     "subtitle": "The Ease of Rent-to-Own",
+     "features": [
+      "ALL Credit Approved",
+      "Rent, then Buy When You're Ready",
+      "Early Purchase Option (EPO)"
+     ]
+    }
+   ]
+  },
+  "benefits": {
+   "heading": "Benefits of Pre-Approval with Stryker Dealership Group",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Macbook_Air_2022_1.png?v=1746780355",
+    "width": 624,
+    "height": 379
+   },
+   "items": [
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_4725832.svg?v=1746781506",
+      "width": 48,
+      "height": 49
+     },
+     "title": "Instant Pre-Qualification",
+     "html": "<p>People want things, and they want them now. Let's be honest, the world we live in today is  full of an instant gratification mindset, and getting approvals for a loan is no exception!</p>"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_3759821.svg?v=1746781573",
+      "width": 48,
+      "height": 49
+     },
+     "title": "No Harm to Credit",
+     "html": "<p>Consumers want to know whether or not they are qualified before they ding their credit with a hard pull, and rightfully so! iSoftpull's enables you to inform clients of their approval probability, instantly!</p>"
+    },
+    {
+     "icon": {
+      "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/fi_4359274.svg?v=1746781614",
+      "width": 48,
+      "height": 49
+     },
+     "title": "No SSN or DOB Required",
+     "html": "<p>Your customers no longer have to give up their sensitive information in order to know if they qualify. All iSoftpull needs to pull credit is a name and address only, and we can retrieve a full credit file and FICO® Score.</p>"
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Know the trailer you want but not what you qualify for?",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/image_30.png?v=1746779575",
+    "width": 662,
+    "height": 523
+   },
+   "text": "We offer competitive financing options tailored to your budget. Our finance experts work with you to find the best solutions, making it easier for you to drive away with confidence.",
+   "button": "Get Pre-Approved"
+  },
+  "lenders": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/505bf69e96d49d242a525a3412512d52f4750a34.png?v=1745837006",
+    "width": 250,
+    "height": 250,
+    "name": null
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b667cd56d6b1a000e990de3030568b8e6b3296da.png?v=1745837021",
+    "width": 715,
+    "height": 140,
+    "name": "ClickLease"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/33aab5d16eb306a26fd4fe51c0770c04163b6f7a.png?v=1745837042",
+    "width": 2500,
+    "height": 1317,
+    "name": "Octane"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/synchrony-logo-rgb-pos.png?v=1705061198",
+    "width": 9423,
+    "height": 2008,
+    "name": "Synchrony"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b0c691fc324c9350f6596d1038bc4801ca1021b8.png?v=1745837083",
+    "width": 640,
+    "height": 288,
+    "name": "Sheffield Financial"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/824640c5a42a31e2e90e71a2cd676eda69711ba4.png?v=1745837096",
+    "width": 411,
+    "height": 225,
+    "name": "Campus USA Credit Union"
+   }
+  ],
+  "reviews": [
+   "Congratulations to my Hot Shot driver and owner of DC COASTAL LOGISTICS LLC. I am so proud of you Craig Pearce. ❤️ I highly recommend Glen from Stryker Trailers for your trailer needs. He’s very professional and answers all your questions with honesty. Which is hard to find these days. We couldn’t be more pleased.",
+   "Glenn is awsome and the product is top quality. I went in and didn’t see exactly what I was looking for on the lot so He sat down with me and put it together right away. Three weeks later I had the best trailer I’ve found on the market. Built to my specks and couldn’t be happier. 18x7 and super sturdy.Great color selection as well.",
+   "It was a great experience, my fortune was finding people who can help you in your process of growing up in this country. Mr. JOSÉ MILLET was an indispensable person for my purchase. I recommend him for his great advice and support. He has extensive knowledge and will help you buy the trailer you need. Thank you very much.",
+   "Man Glen and his team is the best hands down. Him and his financial partner work so hard to get you the best options for YOU. Glenside a very down to earth person with the knowledge needed for this business.  I will recommend them to anyone and I will most certainly be coming back to purchase my next trailer from Glen.",
+   "This was definitely a great experience.  Glen and Elizabeth were both patient,  and professional. The knowledge that they had about the trailer made it easy for me to make a great decision about my purchase. They walked me through the whole process. The gentleman that did the installation did a wonderful job."
+  ],
+  "calculator": {
+   "price": 10000,
+   "fees": 150,
+   "taxRates": [
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0
+   ],
+   "taxDefault": 6.5,
+   "disclaimer": "* Estimates only. Actual terms may vary based on approval.",
+   "tiers": [
+    {
+     "id": "prime",
+     "label": ">800 Prime Credit",
+     "apr": 8.99
+    },
+    {
+     "id": "excellent",
+     "label": "720-799 Excellent Credit",
+     "apr": 13.99,
+     "minDownPct": 10
+    },
+    {
+     "id": "verygood",
+     "label": "620-719 Very Good",
+     "apr": 18.99,
+     "minDownPct": 10
+    },
+    {
+     "id": "clicklease",
+     "label": ">550 Clicklease",
+     "apr": 36,
+     "fixedDown": 499,
+     "note": "Clicklease"
+    },
+    {
+     "id": "rto",
+     "label": "Rent to Own",
+     "fixedDownPct": 16.5,
+     "note": "Rent to Own",
+     "divisors": {
+      "25": 14.1,
+      "36": 19.8,
+      "48": 21.6
+     }
+    }
+   ],
+   "terms": [
+    24,
+    36,
+    48
+   ]
+  }
+ },
+ {
+  "handle": "parts-request",
+  "title": "Parts Request",
+  "updatedAt": "2026-02-07T17:41:01Z",
+  "kind": "service",
+  "banner": {
+   "title": "Parts Request",
+   "subtitle": "Let us know what you need and we'll get on it."
+  },
+  "form": {
+   "title": "Parts Request Form",
+   "src": "https://strykertrailers.bolddesk.com/webform/9f279ec7-4e87-451b-b625-39ccad56b274/feedbackform",
+   "height": 950
   }
  },
  {
@@ -771,5 +1590,26 @@
    "active": false,
    "reviews": []
   }
+ },
+ {
+  "handle": "contact",
+  "title": "Contact Us",
+  "updatedAt": "2025-11-07T23:14:04Z",
+  "kind": "redirect",
+  "to": "/pages/customer-service"
+ },
+ {
+  "handle": "financing",
+  "title": "Financing",
+  "updatedAt": "2024-07-25T18:31:48Z",
+  "kind": "redirect",
+  "to": "/pages/pre-approval"
+ },
+ {
+  "handle": "finance-alternate",
+  "title": "Finance Alternate",
+  "updatedAt": "2024-01-12T11:35:38Z",
+  "kind": "redirect",
+  "to": "/pages/calculator"
  }
 ]

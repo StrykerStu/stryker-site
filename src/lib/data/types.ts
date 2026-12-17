@@ -211,7 +211,76 @@ export type SitePage = {
   | { kind: "locations"; subtitle: string; locations: LocationInfo[]; offices: { title: string; address?: string; phone?: string; maps?: { google?: string; apple?: string } }[] }
   | { kind: "brand"; brand: string }
   | { kind: "content"; bodyHtml: string }
+  | ({ kind: "finance" } & FinancePage)
+  | ({ kind: "service" } & ServicePage)
+  | ({ kind: "about"; bodyHtml: string } & AboutPage)
+  | ({ kind: "careers" } & CareersPage)
+  /** A job post: the posting is served by the Jobly app in an iframe, as on live. */
+  | { kind: "job"; embed: string }
+  /** Unpublished or duplicate page that menus still link to (308 to `to`). */
+  | { kind: "redirect"; to: string }
 );
+
+export interface PageImage {
+  url: string;
+  width: number;
+  height: number;
+}
+
+/** The payment calculator's rules (live custom liquid on `page.zoho-approval`). */
+export interface CalculatorConfig {
+  price: number;
+  fees: number;
+  taxRates: number[];
+  taxDefault: number;
+  disclaimer: string;
+  terms: number[];
+  tiers: {
+    id: string;
+    label: string;
+    apr?: number;
+    /** Down payment must be at least this % of the total deal. */
+    minDownPct?: number;
+    /** Fixed down payment in dollars, or as a % of the total deal. */
+    fixedDown?: number;
+    fixedDownPct?: number;
+    note?: string;
+    /** Rent to own: payment = financed / divisor, by term in months (these replace `terms`). */
+    divisors?: Record<string, number>;
+  }[];
+}
+
+/** Pre-approval, business financing and calculator pages (live `page.zoho-approval`, `page.business-approval`). */
+export interface FinancePage {
+  form: { title: string; html: string; src: string; frameTitle: string };
+  steps: { title: string; button: string; items: { text: string; title: string; titleImage?: PageImage; subtitle: string; features: string[] }[] };
+  benefits: { heading: string; image: PageImage; items: { icon: PageImage; title: string; html: string }[] };
+  cta: { heading: string; image: PageImage; text: string; button: string };
+  lenders: (PageImage & { name: string | null })[];
+  reviews: string[];
+  calculator?: CalculatorConfig;
+}
+
+/** Customer service and parts request (live `page.customer-service`, `page.parts-request`): banner, details, help desk form. */
+export interface ServicePage {
+  banner: { title: string; subtitle: string };
+  details?: { title: string; text: string; listTitle: string; items: { icon: PageImage; title: string }[] };
+  form: { title: string; src: string; height: number };
+}
+
+/** About us (live `page.about-us`). */
+export interface AboutPage {
+  sections: { title: string; image: PageImage; imageSide: "left" | "right"; html: string }[];
+  delivery: { title: string; subtitle: string };
+  partnersHeading: string;
+  finance: { heading: string; image: PageImage; html: string; options: string[]; button: { label: string; href: string } };
+}
+
+/** Careers (live `page.careers`): intro, then the Jobly job board. */
+export interface CareersPage {
+  hero: { heading: string; caption: string; image: PageImage; html: string };
+  embed: string;
+}
 
 /** A store policy at /policies/{handle}. */
 export interface Policy {

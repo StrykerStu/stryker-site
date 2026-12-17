@@ -134,7 +134,21 @@ Shopify does). Done so far:
   the Accounting / Title office, beside the locations map.
 - **Brand pages** (live `page.brand-landing-page`): for each model grid in the "Trailer Info" menu, the brand's models
   (a hub counts its child grids). Brands with no models show the live "No trailers are currently available" message.
-- **Return policy** (`/pages/return-policy`) as a plain content page.
+- **Pre-approval, calculator and business financing** (live `page.zoho-approval`, `page.business-approval`): the
+  application form from the dealer's form host (same resize messages as the quote form), the three ownership steps,
+  benefits, a call to action back to the form, lender logos, reviews and, on pre-approval and calculator, the payment
+  calculator. `PaymentCalculator` ports the live script's math unchanged (checked against it for every credit tier).
+- **Customer service and parts request**: banner, the inquiries the team handles, and the BoldDesk help desk form.
+- **About us**: intro, three image and text rows, "We Deliver" with the dealer's lots, partner logos and the finance
+  block.
+- **Careers** (`/pages/job-board`) and the 14 job posts: intro, then the Jobly job board in an iframe, as on live.
+- **Return policy** and **deckover trailer options** as plain content pages.
+- **Redirects** for pages the menus link to but Shopify does not serve: `/pages/contact` → customer service,
+  `/pages/financing` → pre-approval (both unpublished on Shopify), `/pages/finance-alternate` → calculator (an older
+  duplicate calculator with different rates).
+
+Third-party iframes are limited to an allowlist (`EMBED_HOSTS` in `InfoPages.tsx`: BoldDesk and Jobly); the finance
+forms must come from the dealer's own form host.
 - **Policies** (`src/app/policies/[handle]/page.tsx`): privacy, terms of service, refund, shipping and contact
   information, at Shopify's `/policies/{handle}` URLs.
 
@@ -159,7 +173,6 @@ live store were made site-relative in the export.
   yet); hub banner images (`custom.desktop_banner` / `mobile_banner`).
 - Package builders (`build-package*` templates: roll off bins, extensions), the model page's featured video, and the
   options table under Product Details.
-- Custom pages still to build: about us, careers and the job posts (Jobly embeds), customer service, contact,
-  financing / pre-approval / business financing / calculator, parts request, deckover trailer options, request for
-  quote and quote history.
+- `/pages/request-for-quote` and `/pages/quotes-history` (a Shopify quote app; the footer links "Quote History"),
+  `/pages/truck` (truck accessories, out of scope) and the `/blogs/news` footer link.
 - Redirects and the PRO export.
