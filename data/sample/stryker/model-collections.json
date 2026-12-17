@@ -590,6 +590,24 @@
   ]
  },
  {
+  "handle": "heavy-duty-car-hauler",
+  "title": "Heavy Duty Car Hauler",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Car_Hauler_TruckandVan.png?v=1770909796",
+   "width": 800,
+   "height": 600
+  },
+  "defaultSort": "manual",
+  "models": [
+   "ultra-max-53-sd-4-car-hauler",
+   "ultra-max-53-4-car-hauler",
+   "max-light-40-gooseneck",
+   "max-light-48-low-profile-12k-car-hauler",
+   "max-light-50-low-profile-car-hauler-trailer"
+  ]
+ },
+ {
   "handle": "utility-trailers",
   "title": "Utility Trailers",
   "kind": "grid",

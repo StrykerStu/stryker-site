@@ -158,6 +158,18 @@ Page and policy HTML from Shopify goes through `sanitizeRichHtml` (`src/lib/html
 attributes, plus links (`href` only); scripts, iframes, inline styles and meta tags are dropped. Absolute links to the
 live store were made site-relative in the export.
 
+## Home page
+
+`src/app/page.tsx` follows the live home template, set in `dealer.home` (`dealers/stryker/dealer.ts`):
+
+- Video hero (the live Shopify video at 480p, 720p and 1080p, picked by screen width, with the poster image) and the
+  live heading and text. Two buttons were added here (Get Pre-Approved and Shop Inventory); the live hero has none.
+- Trailer category tiles from `dealer.home.categories`, linking to the model listings, with model counts. A tile is
+  skipped until its listing is built (Roll Off Packages is skipped for now).
+- Brands We Carry, then Featured Inventory: the 12 newest in-stock units. The live section picks 8 units by hand, but
+  those units are sold and no longer in Shopify, so the newest units stand in.
+- The live testimonials (names, avatars, Google review link), then the three service boxes.
+
 ## Out of scope for now (owner, 17 December 2026)
 
 - Parts (e.g. Dexter and Apex axle parts): no parts pages or parts data.

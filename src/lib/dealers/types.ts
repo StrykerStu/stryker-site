@@ -40,6 +40,30 @@ export interface ImageRef {
   height: number;
 }
 
+/** The home page (live `templates/index.json`). */
+export interface HomeConfig {
+  hero: {
+    heading: string;
+    text: string;
+    /** 0–100, darkens the video so the text reads. */
+    overlay: number;
+    poster: ImageRef;
+    /** Smallest first; the browser picks the first it can play. */
+    video?: { src: string; width: number }[];
+    buttons: { label: string; href: string; secondary?: boolean }[];
+  };
+  /** Model listings shown as category tiles, with their model counts. */
+  categories: { title: string; handles: string[] };
+  featuredHeading: string;
+  testimonials: {
+    heading: string;
+    subheading: string;
+    reviewUrl?: string;
+    reviewLabel?: string;
+    items: { name: string; text: string; avatar?: ImageRef }[];
+  };
+}
+
 /** The blocks every location page shares (live template `page.location-new`). */
 export interface LocationPageConfig {
   inventoryHeading: string;
@@ -71,6 +95,8 @@ export interface Review {
   name?: string;
   text: string;
   business?: string;
+  /** Reviewer photo (live home testimonials). */
+  avatar?: { src: string; width: number; height: number };
 }
 
 /** Labels and blocks on the inventory product page (live: product_form_block / glance_block settings). */
@@ -175,6 +201,7 @@ export interface DealerConfig {
     locationsHeading: string;
     locationsMap?: { src: string; width: number; height: number; alt: string };
   };
+  home: HomeConfig;
   /** Shared blocks on /pages/{location} pages. */
   locationPage: LocationPageConfig;
   /** Filters on model listings (live: Pull Type, Brand, Model, Axle Capacity, Length). */

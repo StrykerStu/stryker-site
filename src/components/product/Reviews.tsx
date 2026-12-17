@@ -1,7 +1,8 @@
+import Image from "next/image";
 import type { ProductPageConfig } from "@/lib/dealers/types";
 
 /** Testimonials band shown on every product page. */
-export function Reviews({ reviews }: { reviews: ProductPageConfig["reviews"] }) {
+export function Reviews({ reviews, link }: { reviews: ProductPageConfig["reviews"]; link?: { href: string; label: string } }) {
   if (reviews.items.length === 0) return null;
   return (
     <section className="reviews">
@@ -13,12 +14,15 @@ export function Reviews({ reviews }: { reviews: ProductPageConfig["reviews"] }) 
             <li key={i} className="review">
               <blockquote>{r.text}</blockquote>
               <p className="review__author">
-                {r.name && <span className="review__avatar" aria-hidden="true">{r.name.charAt(0).toUpperCase()}</span>}
+                {r.avatar
+                  ? <Image className="review__avatar" src={r.avatar.src} alt="" width={r.avatar.width} height={r.avatar.height} />
+                  : r.name && <span className="review__avatar" aria-hidden="true">{r.name.charAt(0).toUpperCase()}</span>}
                 <span>{r.name}<span className="review__stars" aria-label="5 stars">★★★★★</span></span>
               </p>
             </li>
           ))}
         </ul>
+        {link && <p className="reviews__link"><a href={link.href} target="_blank" rel="noopener" className="button button--secondary">{link.label}</a></p>}
       </div>
     </section>
   );

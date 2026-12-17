@@ -190,6 +190,43 @@ const stryker: DealerConfig = {
     locationsHeading: "Locations",
     locationsMap: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/stryker-locations-map-2026-10.png?v=1794483532", width: 1140, height: 914, alt: "Map of Stryker Dealership Group locations" },
   },
+  // Live `templates/index.json` (theme v1.95), read 2026-12-17.
+  home: {
+    hero: {
+      heading: "GET FINANCED TODAY",
+      text: "We carry the most popular brands and trailer types at the absolute best prices.",
+      overlay: 40,
+      poster: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/preview_images/7e42b48707f14092a1b2efeb3d2d2feb.thumbnail.0000000000.jpg?v=1729159243", width: 1920, height: 1080 },
+      video: [
+        { src: "https://cdn.shopify.com/videos/c/vp/7e42b48707f14092a1b2efeb3d2d2feb/7e42b48707f14092a1b2efeb3d2d2feb.SD-480p-1.0Mbps-36434757.mp4", width: 852 },
+        { src: "https://cdn.shopify.com/videos/c/vp/7e42b48707f14092a1b2efeb3d2d2feb/7e42b48707f14092a1b2efeb3d2d2feb.HD-720p-2.1Mbps-36434757.mp4", width: 1280 },
+        { src: "https://cdn.shopify.com/videos/c/vp/7e42b48707f14092a1b2efeb3d2d2feb/7e42b48707f14092a1b2efeb3d2d2feb.HD-1080p-3.3Mbps-36434757.mp4", width: 1920 },
+      ],
+      // Live has no buttons on the hero; these give its "Get financed" message somewhere to go.
+      buttons: [
+        { label: "Get Pre-Approved", href: "/pages/pre-approval" },
+        { label: "Shop Inventory", href: "/collections/shop-trailers", secondary: true },
+      ],
+    },
+    categories: {
+      title: "TRAILER CATEGORIES",
+      handles: ["roll-off-builds", "deckover-trailers", "hotshot-deckover-trailers", "tilt-deck-trailers", "multi-car-haulers", "heavy-duty-car-hauler"],
+    },
+    featuredHeading: "Featured Inventory",
+    testimonials: {
+      heading: "Testimonial",
+      subheading: "See what our customers are saying!",
+      reviewUrl: "https://www.google.com/search?q=Stryker+Trailers+Florida#lrd=0x88e62b5c2852f4bf:0x10718c70af7c0afa,1",
+      reviewLabel: "Write A review",
+      items: [
+        { name: "Diane Sullivan", avatar: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/unnamed_3.png?v=1716440812", width: 75, height: 75 }, text: "Congratulations to my Hot Shot driver and owner of DC COASTAL LOGISTICS LLC. I am so proud of you Craig Pearce. ❤️ I highly recommend Glen from Stryker Trailers for your trailer needs. He’s very professional and answers all your questions with honesty. Which is hard to find these days. We couldn’t be more pleased." },
+        { name: "Todd Chandler", avatar: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/unnamed_4.png?v=1716440815", width: 75, height: 75 }, text: "Glenn is awsome and the product is top quality. I went in and didn’t see exactly what I was looking for on the lot so He sat down with me and put it together right away. Three weeks later I had the best trailer I’ve found on the market. Built to my specks and couldn’t be happier. 18x7 and super sturdy.Great color selection as well." },
+        { name: "Carlos Arturo Munoz Sandoval", avatar: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/unnamed_1.png?v=1716440479", width: 75, height: 75 }, text: "It was a great experience, my fortune was finding people who can help you in your process of growing up in this country. Mr. JOSÉ MILLET was an indispensable person for my purchase. I recommend him for his great advice and support. He has extensive knowledge and will help you buy the trailer you need. Thank you very much." },
+        { name: "Jonathan Robinson", avatar: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/unnamed_7.png?v=1716446051", width: 75, height: 75 }, text: "Man Glen and his team is the best hands down. Him and his financial partner work so hard to get you the best options for YOU. Glenside a very down to earth person with the knowledge needed for this business.  I will recommend them to anyone and I will most certainly be coming back to purchase my next trailer from Glen." },
+        { name: "corey elvine", avatar: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/unnamed_5.png?v=1716440917", width: 75, height: 75 }, text: "This was definitely a great experience.  Glen and Elizabeth were both patient,  and professional. The knowledge that they had about the trailer made it easy for me to make a great decision about my purchase. They walked me through the whole process. The gentleman that did the installation did a wonderful job." },
+      ],
+    },
+  },
   // Live template `page.location-new` (theme v1.95), read 2026-12-17.
   locationPage: {
     inventoryHeading: "Browse Inventory",

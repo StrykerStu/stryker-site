@@ -14,8 +14,9 @@ The PRO export replaces this file.
 inventory collection (only when it names one of our inventory collections), and Product Details parsed from the
 description's `h3` / `dt` / `dd` spec layout. Only 5 have a price file here, so the rest show specs and the quote form.
 
-`stryker/model-collections.json`: 22 model listings (grids and hubs) with their models in the collection's own order
+`stryker/model-collections.json`: 23 model listings (grids and hubs) with their models in the collection's own order
 (active models only), cross links, tile images and, for hubs, the child grids from the live "Bold Grid" menu.
+`heavy-duty-car-hauler` (a home page category) was added by hand from Shopify on 2026-12-17, not by the exporter.
 
 `stryker/build-price/<key>.json`: the live theme's retail price files (`assets/build-price-<key>.json`) for those
 models, copied through `BUILD_PRICE_FIELDS`, with Dexter/Apex removed. The key is the first three SKU parts,
