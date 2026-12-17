@@ -102,7 +102,6 @@ const stryker: DealerConfig = {
       {
         heading: "More Info",
         links: [
-          { title: "Quote History", url: "/pages/quotes-history" },
           { title: "Hotshot Trailers", url: "/collections/hotshot-deckover-trailers" },
           { title: "Customer Service", url: "/pages/customer-service" },
           { title: "Locations", url: "/pages/locations" },

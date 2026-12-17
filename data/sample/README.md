@@ -26,7 +26,7 @@ lowercased. No cost fields exist in these files; dealer-cost catalogs are never 
 embed, reviews, and the lot's inventory collection when it is one of ours), the locations list, 18 brand pages
 (title and the brand name to match on models), the return policy and deckover trailer options, about us, careers
 and the 14 job posts (Jobly job IDs), customer service and parts request (BoldDesk form URLs), pre-approval,
-calculator and business financing (form URLs, steps, benefits, lender logos, reviews, calculator rules), and three
+calculator and business financing (form URLs, steps, benefits, lender logos, reviews, calculator rules), and five
 redirects. Section text for these comes from the live templates' settings. Placeholder social links
 (`https://facebook.com`) were left out. `active` marks the four lots in the live Locations list.
 

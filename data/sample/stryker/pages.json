@@ -1611,5 +1611,19 @@
   "updatedAt": "2024-01-12T11:35:38Z",
   "kind": "redirect",
   "to": "/pages/calculator"
+ },
+ {
+  "handle": "request-for-quote",
+  "title": "Request for quote",
+  "updatedAt": "2023-12-01T16:22:18Z",
+  "kind": "redirect",
+  "to": "/pages/pre-approval"
+ },
+ {
+  "handle": "quotes-history",
+  "title": "Quote history",
+  "updatedAt": "2023-12-01T16:22:19Z",
+  "kind": "redirect",
+  "to": "/pages/pre-approval"
  }
 ]

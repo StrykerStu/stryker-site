@@ -145,7 +145,9 @@ Shopify does). Done so far:
 - **Return policy** and **deckover trailer options** as plain content pages.
 - **Redirects** for pages the menus link to but Shopify does not serve: `/pages/contact` → customer service,
   `/pages/financing` → pre-approval (both unpublished on Shopify), `/pages/finance-alternate` → calculator (an older
-  duplicate calculator with different rates).
+  duplicate calculator with different rates), and `/pages/request-for-quote` and `/pages/quotes-history` (a Shopify
+  quote app) → pre-approval, so old links still land somewhere. The footer's "Quote History" link was removed (owner,
+  17 December 2026).
 
 Third-party iframes are limited to an allowlist (`EMBED_HOSTS` in `InfoPages.tsx`: BoldDesk and Jobly); the finance
 forms must come from the dealer's own form host.
@@ -173,6 +175,5 @@ live store were made site-relative in the export.
   yet); hub banner images (`custom.desktop_banner` / `mobile_banner`).
 - Package builders (`build-package*` templates: roll off bins, extensions), the model page's featured video, and the
   options table under Product Details.
-- `/pages/request-for-quote` and `/pages/quotes-history` (a Shopify quote app; the footer links "Quote History"),
-  `/pages/truck` (truck accessories, out of scope) and the `/blogs/news` footer link.
+- `/pages/truck` (truck accessories, out of scope) and the `/blogs/news` footer link.
 - Redirects and the PRO export.
