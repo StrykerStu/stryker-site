@@ -29,6 +29,20 @@ export interface Financing {
   disclaimer: string;
 }
 
+export interface Review {
+  name: string;
+  text: string;
+  business?: string;
+}
+
+/** Labels and blocks on the inventory product page (live: product_form_block / glance_block settings). */
+export interface ProductPageConfig {
+  labels: { msrp: string; savings: string; yourPrice: string; closeoutPrice: string; taxNote: string; upgrades: string };
+  /** "Price. Qualify. Reserve. All online." block; omit to hide. */
+  priceQualifyReserve?: { heading: string; steps: string[]; portalTitle: string; options: string[] };
+  reviews: { heading: string; subheading: string; items: Review[] };
+}
+
 /** Everything that differs between dealers running this codebase. */
 export interface DealerConfig {
   id: string;
@@ -60,8 +74,12 @@ export interface DealerConfig {
   };
   /** Omit to hide monthly payments until the dealer gives real terms. */
   financing?: Financing;
-  /** Where lead forms post. PRO creates the customer portal from it. */
-  leadRouting: { endpoint: string; source: string };
+  /**
+   * The quote form, embedded as an iframe as on the live site. Submitting it creates the
+   * customer portal in PRO. The host posts `stryker:resize` and `stryker:lead_submitted`.
+   */
+  leadForm: { src: string; origin: string; title: string; refParam: string };
+  productPage: ProductPageConfig;
   /** Set while values are placeholders, so the site can say so in dev. */
   placeholder?: string;
 }

@@ -41,6 +41,20 @@ Taken read-only from the live theme **v1.95 · Package photo on all cards** (rol
 To refresh after a theme change, re-read `settings_data.json` from the MAIN theme and replace
 `theme.settings.json` (design keys only). Never write to a Shopify theme.
 
+## Inventory product page
+
+`/products/[handle]`, after the live template `product.new-glance-inventory`: breadcrumb, brand and title, gallery
+(main photo, four thumbnails, "Photos (N)" full-screen viewer), status with lot and ETA (only while On Order / In
+Transit, hidden for Arriving Soon), stock number and VIN, spec tiles, upgrades, "Price. Qualify. Reserve.", price
+card (MSRP, Savings, Closeout or Your Price, tax note), the quote form, the lot's address and phone, description,
+testimonials and related units. Product JSON-LD for search.
+
+- Unknown handle → 404. Sold unit → 308 to its `inventoryCollection` (falls back to `shop-trailers`).
+- The quote form is the live one, embedded from `forms.strykertrailers.com` (`leadForm` in the dealer config);
+  submitting it creates the PRO customer portal as today. It is ready on its first `stryker:resize` message; with no
+  answer in 8 s it shows a "Get Quick Quote" retry button. It still looks units up by Shopify product ID
+  (`leadFormRef`); the form host must accept a PRO unit ID before cut-over.
+
 ## Adding a dealer
 
 Add `dealers/<id>/dealer.ts` + `theme.settings.json`, register it in `src/lib/dealers/registry.ts`, and add its
@@ -49,5 +63,6 @@ sample data. Nothing in `src/` is dealer-specific.
 ## Not done yet
 
 - Glance icons (Shopify metaobject `templates_glance_groups` images) and the "Get a Quote" card button.
-- PRO lead endpoint (`leadRouting.endpoint`).
-- The page types in HANDOFF.md (product, listings, models, custom and policy pages), redirects, and the PRO export.
+- Form host lookup by PRO unit ID instead of Shopify product ID; per-lot testimonials (live uses one list).
+- The product page's video and feature blocks (`product-description-no-tab`), not yet in PRO's data.
+- The remaining page types in HANDOFF.md (listings, models, custom and policy pages), redirects, and the PRO export.

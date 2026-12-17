@@ -1,17 +1,136 @@
 [
   {
     "handle": "strykerb-840",
+    "vin6": "019990",
+    "vin": "3H7BT2422VR019990",
+    "stockNumber": "019990",
     "title": "24' Horizon HET Bumper Pull Equipment Tilt Trailer Drive Over Fenders - (2) 10K Axles 019990",
     "upgrades": "10k Axles, Driver Over Fenders, Tool Box, Spare Tire",
     "brand": "Horizon",
     "category": "Equipment Tilt",
     "condition": "New",
+    "year": "2027",
+    "color": "Black",
     "status": "In Stock",
     "location": "Ocala, FL",
+    "arrivalDate": "2026-09-26",
     "price": 14995,
     "compareAtPrice": 19995,
     "closeout": true,
     "lengthFt": 24,
+    "inventoryCollection": "equipment-trailers-inventory",
+    "leadFormRef": "10538686054689",
+    "description": "<p>24'x102\" Horizon HET Equipment Tilt</p>",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/6e8ebb5b-3218-49a3-bdef-942b15f00788.jpg?v=1796798170",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/7e1d4ed2-0eff-466e-a6f9-399b4393ba82.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/02c417ad-7be3-4c95-9d92-de7448b0261b.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/9102fc3f-19b9-4a84-8566-b6ca39aee4cc.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/820a87e3-ec05-4255-a070-d75816f06b44.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/3e4bc533-a04a-4934-beee-9918669045fe.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/208ad035-be42-4283-8bf9-d13bdd5f9b9e.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c341f90f-1945-408e-a126-be4e21da81c3.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/6822fa0d-238c-48d0-9b07-65d61e770d1d.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/d9c4b50e-4c79-4e8e-88eb-75808ac091e7.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/45ffe2c6-4bd5-4e13-87f1-abdd882fa52b.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/62f8e940-3166-42d0-a29c-2c01ff75f609.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/28411b82-464c-4576-b82d-217f6ed66067.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/a974c589-75c9-4d36-a092-d0dff8098cd8.jpg?v=1791744661",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Equipment Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "20,000"
+      },
+      {
+        "label": "Length",
+        "value": "24'"
+      },
+      {
+        "label": "Height",
+        "value": "25\""
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "18"
+      }
+    ],
     "glances": [
       {
         "label": "Pull type",
@@ -37,27 +156,162 @@
         "label": "Axle Capacity",
         "value": "10,000"
       }
-    ],
-    "images": [
-      {
-        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/6e8ebb5b-3218-49a3-bdef-942b15f00788.jpg?v=1796798170",
-        "width": 1500,
-        "height": 1125
-      }
     ]
   },
   {
     "handle": "strykerb-490",
+    "vin6": "302134",
+    "vin": "46UDD1421S1302134",
+    "stockNumber": "302134",
     "title": "14' LPT BP Low Profile Dump Trailer - 8k Axles - Telescopic 302134",
     "upgrades": "Telescopic lift",
     "brand": "Diamond C",
     "category": "Bumper Pull Dump",
     "condition": "New",
+    "year": "2025",
+    "color": "Blue",
     "status": "In Stock",
     "location": "Distribution Center",
+    "arrivalDate": "2025-06-10",
     "price": 16995,
     "compareAtPrice": 21995,
     "lengthFt": 22,
+    "inventoryCollection": "bumper-pull-dump-inventory",
+    "leadFormRef": "10827216847137",
+    "description": "<p>22'x81\" Diamond C LPT BP Bumper Pull Dump</p>",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c0273028-ba17-4889-98cf-0c3d2ba641f7.jpg?v=1797463266",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/9d08f3f3-37b5-48fa-95dd-b57122a2a65b.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/f1b2d522-ab12-4f79-a8e3-8bd3b33e13fd.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/8cddb3e6-2519-4e34-a05a-e74624a57055.jpg?v=1797463265",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b107bf49-1631-498c-98d5-54eb929c4280.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/319ed427-bf46-4aad-bbbc-5c35651f6273.jpg?v=1797463264",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/ae0c7e05-70bc-49f9-819f-ea8fbf3ffc92.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/4bc9a48d-2546-4287-8ccd-844db1749502.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/70381207-202b-499c-8f60-ae09c0979ed6.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/5c42198e-0664-4eda-863b-efd5ce859957.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/b941e5f6-8079-456b-8185-06367174ea22.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/83b6c84a-78ed-4e08-8e5d-3e30eb99cdd3.jpg?v=1797463265",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/84b170f1-b9d0-4493-b81c-f955c909fb76.jpg?v=1797463264",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/f35a4a00-c9db-4cda-b4d8-948cea60c9d4.jpg?v=1797463264",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/4f06ee94-1a7f-46ad-99c5-2d2f69eec8aa.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c29740a0-4238-4377-9b31-acdc110e5bed.jpg?v=1797463264",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/5b6ecdbb-1751-4767-a735-b64956683058.jpg?v=1797463266",
+        "width": 1000,
+        "height": 750
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Bumper Pull Dump"
+      },
+      {
+        "label": "Pull type",
+        "value": "Bumper Pull"
+      },
+      {
+        "label": "GVWR",
+        "value": "18,000"
+      },
+      {
+        "label": "Length",
+        "value": "22'"
+      },
+      {
+        "label": "Height",
+        "value": "32\""
+      },
+      {
+        "label": "Width",
+        "value": "81\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "8,000"
+      },
+      {
+        "label": "Ramp Type",
+        "value": "Slide In Ramps"
+      },
+      {
+        "label": "Lift Type",
+        "value": "Telescopic"
+      },
+      {
+        "label": "Tire Ply",
+        "value": "18"
+      }
+    ],
     "glances": [
       {
         "label": "Pull type",
@@ -83,26 +337,107 @@
         "label": "Axle Capacity",
         "value": "8,000"
       }
-    ],
-    "images": [
-      {
-        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c0273028-ba17-4889-98cf-0c3d2ba641f7.jpg?v=1797463266",
-        "width": 1500,
-        "height": 1125
-      }
     ]
   },
   {
     "handle": "sp101794",
+    "stockNumber": "SP101794",
     "title": "40' Stryker SCT Gooseneck Container Tilt Trailers - (2) 12K Axles SP101794",
     "brand": "Ascend",
     "category": "Container Tilt",
     "condition": "New",
+    "year": "2027",
+    "color": "Black",
     "status": "On Order",
     "location": "Eloy, AZ",
     "price": 25995,
     "compareAtPrice": 29995,
     "lengthFt": 40,
+    "inventoryCollection": "container-tilt-deckover-trailers-inventory",
+    "leadFormRef": "10827125129505",
+    "description": "<p>40'x102\" Ascend SCT Container Tilt</p>",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c2bac71f-d1c3-4c90-827c-666b8492a6c3.jpg?v=1796794584",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/29c68602-c95c-485a-a5da-767493715598.jpg?v=1796658670",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/7a3a0674-cf82-46e4-a98a-1b7b34bd91a2.jpg?v=1796658670",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c3447290-1f9e-4d9a-a4c3-33ccfd7f0b19.jpg?v=1796658669",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/88e6a050-9ed5-4661-b944-12ecae6e412a.jpg?v=1796658670",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/41c5e8e7-e9b0-4bab-ba26-5c86b2c15b2a.jpg?v=1796658671",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/50d1d7b4-bb23-45e8-85a4-6fd2ff3aba45.jpg?v=1796658670",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/a8842103-dceb-4d4a-84df-2a54d2cec285.jpg?v=1796658669",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/0eb09f9e-d81f-4be5-a368-42b17f0e7234.jpg?v=1796658670",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/71746989-606a-4b7c-881a-5a914b220029.jpg?v=1796658670",
+        "width": 1000,
+        "height": 750
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Container Tilt"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,999"
+      },
+      {
+        "label": "Length",
+        "value": "40'"
+      },
+      {
+        "label": "Width",
+        "value": "102\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "12,000"
+      }
+    ],
     "glances": [
       {
         "label": "Pull type",
@@ -128,27 +463,113 @@
         "label": "Axle Capacity",
         "value": "12,000"
       }
-    ],
-    "images": [
-      {
-        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/c2bac71f-d1c3-4c90-827c-666b8492a6c3.jpg?v=1796794584",
-        "width": 1500,
-        "height": 1125
-      }
     ]
   },
   {
     "handle": "bundle-b-1010",
+    "stockNumber": "B-1010",
     "title": "Horizon 20' HRD GN Roll off Bundle (2) 10k Axles + 2 Bins w/ 4' Walls B-1010",
     "upgrades": "20k Synthetic Rope Upgrade, Spare Tire",
     "brand": "Horizon",
     "category": "Roll Off Packages",
     "condition": "New",
+    "year": "2026",
+    "color": "Black",
     "status": "In Stock",
     "location": "Alabama",
+    "arrivalDate": "2026-09-26",
     "price": 29995,
     "compareAtPrice": 34995,
     "lengthFt": 20,
+    "inventoryCollection": "roll-off-packages",
+    "leadFormRef": "10822773047585",
+    "description": "<div>Package B-1010 includes:</div><ul><li>20' Horizon HRD Gooseneck Roll Off Base Trailer Telescopic 24k Lift - (2) 10K Axles (stock #020328)</li><li>20' Horizon HDZ Roll Off Bin 4' Wall + Tarp (stock #9723)</li><li>20' Horizon HDZ Roll Off Bin 4' Wall + Tarp (stock #9746)</li></ul>",
+    "images": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-pkg-c00b60eb-b-1010-real-v3-package.jpg?v=1796962891",
+        "width": 1500,
+        "height": 1125
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-0bce199d-04b3-4654-a9eb-90c3fc1d4ec9.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-a4cd6967-881e-4a8f-8dbe-094d7458a929.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-1b307e18-58f9-4575-8c21-b538f4da6f8c.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-0b25a5b1-7870-47f7-841d-094a3bcb7ebd.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-67fe62cd-d985-404a-b056-15495a423fda.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-d6dd4536-76d1-4561-98f0-99cc7f20e5e4.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-2d12ecbb-7304-49a1-9418-04c320e1e568.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-42676ee3-33ef-4dcf-b0aa-95f425851f38.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-05353334-4dc0-4d2c-adff-b41ae3559720.jpg?v=1796492190",
+        "width": 1000,
+        "height": 750
+      }
+    ],
+    "specs": [
+      {
+        "label": "Trailer Type",
+        "value": "Roll Off Packages"
+      },
+      {
+        "label": "Pull type",
+        "value": "Gooseneck"
+      },
+      {
+        "label": "GVWR",
+        "value": "25,000"
+      },
+      {
+        "label": "Length",
+        "value": "20'"
+      },
+      {
+        "label": "Width",
+        "value": "83\""
+      },
+      {
+        "label": "Axles",
+        "value": "2"
+      },
+      {
+        "label": "Axle Capacity",
+        "value": "10,000"
+      },
+      {
+        "label": "Lift Type",
+        "value": "Telescopic 24k"
+      }
+    ],
     "glances": [
       {
         "label": "Pull type",
@@ -173,13 +594,6 @@
       {
         "label": "Axle Capacity",
         "value": "10,000"
-      }
-    ],
-    "images": [
-      {
-        "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/bundle-b-1010-pkg-c00b60eb-b-1010-real-v3-package.jpg?v=1796962891",
-        "width": 1500,
-        "height": 1125
       }
     ]
   }

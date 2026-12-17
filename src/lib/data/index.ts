@@ -10,12 +10,14 @@ const SAMPLE_UNITS: Record<string, Unit[]> = {
   stryker: strykerUnits as Unit[],
 };
 
-export async function getUnits(dealer: DealerConfig): Promise<Unit[]> {
-  return SAMPLE_UNITS[dealer.id] ?? [];
+/** Units for listings: sold units are left out unless asked for. */
+export async function getUnits(dealer: DealerConfig, opts: { includeSold?: boolean } = {}): Promise<Unit[]> {
+  const all = SAMPLE_UNITS[dealer.id] ?? [];
+  return opts.includeSold ? all : all.filter((u) => u.status !== "Sold");
 }
 
 export async function getUnit(dealer: DealerConfig, handle: string): Promise<Unit | undefined> {
-  return (await getUnits(dealer)).find((u) => u.handle === handle);
+  return (await getUnits(dealer, { includeSold: true })).find((u) => u.handle === handle);
 }
 
 /** Match a unit's `location` (e.g. "Alabama", "Eloy, AZ") to one of the dealer's lots. */

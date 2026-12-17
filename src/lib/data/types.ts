@@ -16,8 +16,14 @@ export interface UnitImage {
 export interface Unit {
   /** URL handle: /products/{handle}. Kept from Shopify so links don't break. */
   handle: string;
-  /** Last 6 of the VIN: the unit's identity. Missing for units without a VIN yet (bins, on order). */
+  /** Last 6 of the VIN: the unit's identity. Missing for units without a VIN yet (bins, packages, on order). */
   vin6?: string;
+  /** Full VIN, shown on the product page as the live site does. */
+  vin?: string;
+  /** Shown to shoppers as on the live site. Never used as an ID. */
+  stockNumber?: string;
+  year?: string;
+  color?: string;
   title: string;
   /** PRO "Upgrades", shown as the card subtitle. */
   upgrades?: string;
@@ -25,8 +31,10 @@ export interface Unit {
   category?: string;
   condition?: "New" | "Used" | "Pre-Owned";
   status: UnitStatus;
-  /** PRO arriving-soon flag: an On Order / In Transit unit due within 4 weeks. */
+  /** PRO arriving-soon flag: an On Order / In Transit unit due within 4 weeks. Hides the ETA date. */
   arrivingSoon?: boolean;
+  /** ISO date. Shown as "ETA" only while On Order / In Transit. */
+  arrivalDate?: string;
   /** Lot as PRO names it (`location_data`); resolve with `findLot`. */
   location: string;
   /** Public prices only, in dollars. */
@@ -43,14 +51,26 @@ export interface Unit {
    * category's glance group (Shopify metaobject `templates_glance_groups`) into these.
    */
   glances?: { label: string; value: string; icon?: string }[];
+  /** Product page spec tiles, in display order. */
+  specs?: { label: string; value: string }[];
+  /** Short HTML from PRO. Rendered through `sanitizeHtml` (a small tag allowlist). */
+  description?: string;
+  /** Inventory collection a sold unit redirects to, e.g. "equipment-trailers-inventory". */
+  inventoryCollection?: string;
+  /**
+   * What the quote form host (forms.strykertrailers.com) uses to look up the unit.
+   * Today that is the Shopify product ID; the host needs to accept a PRO unit ID before cut-over.
+   */
+  leadFormRef?: string;
   images: UnitImage[];
 }
 
 /** Field whitelist for exporters: copy only these keys from PRO/Shopify records. */
 export const PUBLIC_UNIT_FIELDS = [
-  "handle", "vin6", "title", "upgrades", "brand", "category", "condition", "status",
-  "arrivingSoon", "location", "price", "compareAtPrice", "closeout", "badge",
-  "monthlyPayment", "lengthFt", "glances", "images",
+  "handle", "vin6", "vin", "stockNumber", "year", "color", "title", "upgrades", "brand", "category",
+  "condition", "status", "arrivingSoon", "arrivalDate", "location", "price", "compareAtPrice", "closeout",
+  "badge", "monthlyPayment", "lengthFt", "glances", "specs", "description", "inventoryCollection",
+  "leadFormRef", "images",
 ] as const satisfies readonly (keyof Unit)[];
 
 export function pickPublicUnitFields(record: Record<string, unknown>): Partial<Unit> {

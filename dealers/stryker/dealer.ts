@@ -152,7 +152,43 @@ const stryker: DealerConfig = {
     announcement: "scheme-4",
   },
   financing: undefined, // monthly payment comes per unit from PRO (desc_finance), not computed here
-  leadRouting: { endpoint: "", source: "strykertrailers.com" }, // TODO: PRO lead endpoint
+  // Same form host and variant as live (snippets/new-glance-inventory.liquid); `source` marks leads from this site.
+  leadForm: {
+    src: "https://forms.strykertrailers.com/forms/product-page?variant=stryker-product-page&source=stryker_site_pdp",
+    origin: "https://forms.strykertrailers.com",
+    title: "Get Pricing — Quick Quote",
+    refParam: "shopify_product_id",
+  },
+  productPage: {
+    // templates/product.new-glance-inventory.json → product_form_block, glance_block
+    labels: {
+      msrp: "MSRP:",
+      savings: "Savings:",
+      yourPrice: "Your Price:",
+      closeoutPrice: "Closeout Price:",
+      taxNote: "*Plus tax, title, license, and doc fees where applicable",
+      upgrades: "Upgrades:",
+    },
+    // snippets/price-qualify-reserve.liquid
+    priceQualifyReserve: {
+      heading: "Price. Qualify. Reserve. All online.",
+      steps: ["Request your quote", "See your out-the-door price", "Get your rate instantly"],
+      portalTitle: "Get your customized payment options in the portal",
+      options: ["Personal financing", "Business financing", "Clicklease", "Rent to own", "Cash or wire"],
+    },
+    // carousel-review section on the same template
+    reviews: {
+      heading: "Testimonials",
+      subheading: "See what our customers are saying!",
+      items: [
+        { name: "Diane Sullivan", text: "Congratulations to my Hot Shot driver and owner of DC COASTAL LOGISTICS LLC. I am so proud of you Craig Pearce. ❤️ I highly recommend Glen from Stryker Trailers for your trailer needs. He’s very professional and answers all your questions with honesty. Which is hard to find these days. We couldn’t be more pleased." },
+        { name: "Todd Chandler", text: "Glenn is awsome and the product is top quality. I went in and didn’t see exactly what I was looking for on the lot so He sat down with me and put it together right away. Three weeks later I had the best trailer I’ve found on the market. Built to my specks and couldn’t be happier. 18x7 and super sturdy.Great color selection as well." },
+        { name: "Carlos Arturo Munoz Sandoval", text: "It was a great experience, my fortune was finding people who can help you in your process of growing up in this country. Mr. JOSÉ MILLET was an indispensable person for my purchase. I recommend him for his great advice and support. He has extensive knowledge and will help you buy the trailer you need. Thank you very much." },
+        { name: "Jonathan Robinson", text: "Man Glen and his team is the best hands down. Him and his financial partner work so hard to get you the best options for YOU. Glenside a very down to earth person with the knowledge needed for this business.  I will recommend them to anyone and I will most certainly be coming back to purchase my next trailer from Glen." },
+        { name: "corey elvine", text: "This was definitely a great experience.  Glen and Elizabeth were both patient,  and professional. The knowledge that they had about the trailer made it easy for me to make a great decision about my purchase. They walked me through the whole process. The gentleman that did the installation did a wonderful job." },
+      ],
+    },
+  },
 };
 
 export default stryker;
