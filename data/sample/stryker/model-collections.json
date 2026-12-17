@@ -1,0 +1,659 @@
+[
+ {
+  "handle": "build-a-trailer",
+  "title": "Trailer Info",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/super-wide-hero_2x_5002f22f-ea6c-4a4e-8d88-1fd13e2ed050.png?v=1730836802",
+   "width": 750,
+   "height": 563
+  },
+  "defaultSort": "created-descending",
+  "models": [
+   "horizon-hz6-dump-trailer",
+   "horizon-lz7-dump-trailer",
+   "horizon-hz5-dump-trailer",
+   "horizon-hz7-bumper-pull-dump-trailer",
+   "horizon-hzx-bumper-pull-dump-trailer",
+   "horizon-hzx-gooseneck-dump-trailer",
+   "horizon-hz7-gooseneck-dump-trailer",
+   "stryker-dump-14-trailer",
+   "hotshot107-non-cdl",
+   "horizon-ftz-gooseneck-flatbed",
+   "horizon-20-roll-off-package-18-5-cuyds-25k-gvwr-gooseneck",
+   "horizon-rdz-roll-off-package-15-2k-17-9k-gvwr-gooseneck",
+   "horizon-fhz-gooseneck-flatbed",
+   "horizon-hzh-dump-trailer",
+   "horizon-lz7-gooseneck-dump-trailer",
+   "max-light-48-low-profile-car-hauler",
+   "max-light-48-wedge-trailer",
+   "max-light-50-low-profile-car-hauler-trailer",
+   "max-light-48-low-profile-12k-car-hauler",
+   "max-light-40-gooseneck",
+   "aluminum-gooseneck-tilt-flatbed-trailer",
+   "aluminum-gooseneck-trailer",
+   "ultra-max-53-4-car-hauler",
+   "ultra-max-53-sd-4-car-hauler",
+   "step-deck-freight-53-trailer",
+   "stryker-gooseneck-roll-off-package",
+   "horizon-etz-equipment-tilt-trailer",
+   "horizon-etz-gooseneck-equipment-tilt-trailer",
+   "horizon-ehz-bumper-pull-equipment-trailer",
+   "horizon-ehz-gooseneck-equipment-trailer",
+   "horizon-heh-bumper-pull-equipment-trailer",
+   "horizon-heh-gooseneck-equipment-trailer",
+   "horizon-het-bumper-pull-tilt-trailer",
+   "horizon-het-gooseneck-tilt-trailer",
+   "dura-haul-gooseneck-roll-off-package",
+   "horizon-hrd-gooseneck-roll-off-trailer",
+   "dura-haul-bumper-pull-roll-off-package",
+   "stryker-edt-bumper-pull-dump-trailer",
+   "stryker-sdt-gooseneck-dump-trailer",
+   "stryker-single-wheel-deckover-trailer",
+   "horizon-fyz-dual-wheel-hydraulic-dovetail-trailer",
+   "stryker-container-tilt-trailer",
+   "horizon-fhsss-deckover-tilt-trailer",
+   "horizon-cft-container-tilt-trailer",
+   "horizon-fft-deckover-tilt-trailer",
+   "horizon-ftz-bumper-pull-deckover-trailer",
+   "horizon-mtz-bumper-pull-equipment-trailer",
+   "horizon-ez7-bumper-pull-dump-trailer",
+   "horizon-hzh-pintle-hitch-dump-trailer",
+   "stryker-fuel-trailer",
+   "stryker-bumper-pull-deckover-trailer",
+   "stryker-utility-trailer",
+   "stryker-bumper-pull-equipment-trailer",
+   "stryker-bumper-pull-equipment-tilt-trailer-1",
+   "cattleman-gooseneck-livestock-trailer",
+   "roundhouse-industries-gooseneck-livestock-trailer",
+   "stryker-sct-container-tilt-trailer-non-cdl",
+   "stryker-500-gallon-water-tanker",
+   "stryker-1000-gallon-water-tanker",
+   "stryker-1500-gallon-water-tanker",
+   "dp-platinum-star-gooseneck-hotshot-deckover-trailer",
+   "stryker-gooseneck-mesh-deck-multi-car-hauler",
+   "stryker-gooseneck-full-width-mesh-deck-multi-car-hauler",
+   "stryker-50-wedge-car-hauler",
+   "stryker-36-mesh-bumper-pull-two-car-trailer"
+  ]
+ },
+ {
+  "handle": "container-tilt-deckover-trailers",
+  "title": "Container Tilt Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Container_Tilt_Deckover_Trailers.png?v=1770908838",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/container-tilt-deckover-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/container-tilt-deckover-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "created-descending",
+  "models": [
+   "horizon-cft-container-tilt-trailer",
+   "stryker-sct-container-tilt-trailer-non-cdl",
+   "stryker-container-tilt-trailer"
+  ]
+ },
+ {
+  "handle": "deckover-trailers",
+  "title": "Deckover Models",
+  "kind": "hub",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Deckover.png?v=1770909131",
+   "width": 800,
+   "height": 600
+  },
+  "defaultSort": "created-descending",
+  "children": [
+   {
+    "title": "Hotshot Trailers",
+    "handle": "hotshot-deckover-trailers"
+   },
+   {
+    "title": "Single Wheel Deckover Trailers",
+    "handle": "single-wheel-deckover-trailers"
+   },
+   {
+    "title": "Dual Wheel Deckover Trailers",
+    "handle": "dual-wheel-deckover-trailers"
+   },
+   {
+    "title": "Heavy Duty Deckover Trailers",
+    "handle": "heavy-duty-deckover-trailers"
+   },
+   {
+    "title": "Deckover Tilt Trailers",
+    "handle": "deckover-tilt-trailers"
+   },
+   {
+    "title": "Hydraulic Dovetail Trailers",
+    "handle": "hydraulic-dovetail-deckover-trailer"
+   },
+   {
+    "title": "Container Tilt Deckover Trailers",
+    "handle": "container-tilt-deckover-trailers"
+   },
+   {
+    "title": "Bumper Pull Deckover Trailers",
+    "handle": "bumper-pull-deckover-trailers"
+   }
+  ]
+ },
+ {
+  "handle": "hotshot-deckover-trailers",
+  "title": "Hotshot Deckover Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Hotshot-Trailer_6ac93391-58bc-499e-a589-a91da4d62560.png?v=1770910279",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/hotshot-deckover-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/hotshot-deckover-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "hotshot107-non-cdl",
+   "dp-platinum-star-gooseneck-hotshot-deckover-trailer",
+   "stryker-single-wheel-deckover-trailer",
+   "stryker-container-tilt-trailer",
+   "stryker-sct-container-tilt-trailer-non-cdl"
+  ]
+ },
+ {
+  "handle": "single-wheel-deckover-trailers",
+  "title": "Single Wheel Deckover Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Single-Wheel-Deckover-Trailer.png?v=1770910576",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/single-wheel-deckover-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/single-wheel-deckover-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "stryker-single-wheel-deckover-trailer",
+   "hotshot107-non-cdl",
+   "horizon-ftz-gooseneck-flatbed",
+   "aluminum-gooseneck-trailer"
+  ]
+ },
+ {
+  "handle": "dual-wheel-deckover-trailers",
+  "title": "Dual Wheel Deckover Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Hotshot-CDL-mono_1_b3f87169-21d4-4b7e-93c2-a74d86b931e1.png?v=1770909161",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/dual-wheel-deckover-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/dual-wheel-deckover-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "horizon-fhz-gooseneck-flatbed"
+  ]
+ },
+ {
+  "handle": "heavy-duty-deckover-trailers",
+  "title": "Heavy Duty Deckover Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Heavy-Duty-Deckover-Trailer.png?v=1770909252",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/heavy-duty-deckover-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/heavy-duty-deckover-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "horizon-fhz-gooseneck-flatbed"
+  ]
+ },
+ {
+  "handle": "deckover-tilt-trailers",
+  "title": "Deckover Tilt Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Deckover-Tilt.png?v=1770909354",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/deckover-tilt-trailers-inventory",
+    "current": false
+   },
+   {
+    "text": "View Models",
+    "href": "/collections/deckover-tilt-trailers",
+    "current": true
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "aluminum-gooseneck-tilt-flatbed-trailer",
+   "horizon-fhsss-deckover-tilt-trailer",
+   "horizon-fft-deckover-tilt-trailer"
+  ]
+ },
+ {
+  "handle": "hydraulic-dovetail-deckover-trailer",
+  "title": "Hydraulic Dovetail Deckover Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Hydraulic-Dovetail-deckover.png?v=1770910650",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/hydraulic-dovetail-deckover-trailer",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/hydraulic-dovetail-deckover-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "created-descending",
+  "models": [
+   "horizon-fyz-dual-wheel-hydraulic-dovetail-trailer"
+  ]
+ },
+ {
+  "handle": "bumper-pull-deckover-trailers",
+  "title": "Bumper Pull Deckover Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Bumperpull-deckover.png?v=1770908960",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/bumper-pull-deckover-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/bumper-pull-deckover-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "horizon-ftz-bumper-pull-deckover-trailer",
+   "stryker-bumper-pull-deckover-trailer"
+  ]
+ },
+ {
+  "handle": "build-a-dump-trailer",
+  "title": "Dump Trailers Models",
+  "kind": "hub",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Dump_Trailers.png?v=1770908557",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/build-a-dump-trailer",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/dump-trailers",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "children": [
+   {
+    "title": "Bumper Pull Dump Trailers",
+    "handle": "bumper-pull-dump-models"
+   },
+   {
+    "title": "Gooseneck Dump Trailers",
+    "handle": "gooseneck-dump-models"
+   }
+  ]
+ },
+ {
+  "handle": "bumper-pull-dump-models",
+  "title": "Bumper Pull Dump Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/DT2_Contractor_1_37eb6f39-390a-4157-b5b1-f76616a295eb.png?v=1770908866",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/bumper-pull-dump-models",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/bumper-pull-dump-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "stryker-dump-14-trailer",
+   "stryker-edt-bumper-pull-dump-trailer",
+   "horizon-hz7-bumper-pull-dump-trailer",
+   "horizon-hzx-bumper-pull-dump-trailer",
+   "horizon-ez7-bumper-pull-dump-trailer",
+   "horizon-hz5-dump-trailer",
+   "horizon-hzh-pintle-hitch-dump-trailer",
+   "horizon-hz6-dump-trailer",
+   "horizon-lz7-dump-trailer"
+  ]
+ },
+ {
+  "handle": "gooseneck-dump-models",
+  "title": "Gooseneck Dump Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/DT3_Professional_1_2d9cd172-a476-4ecb-8214-4b556c91cbe6.png?v=1770908849",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/gooseneck-dump-models",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/gooseneck-dump-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "stryker-sdt-gooseneck-dump-trailer",
+   "horizon-lz7-gooseneck-dump-trailer",
+   "horizon-hzh-dump-trailer",
+   "horizon-hzx-gooseneck-dump-trailer",
+   "horizon-hz7-gooseneck-dump-trailer"
+  ]
+ },
+ {
+  "handle": "equipment-trailers-models",
+  "title": "Equipment Trailer Models",
+  "kind": "hub",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Equipment_Trailer_2.png?v=1770908168",
+   "width": 800,
+   "height": 600
+  },
+  "defaultSort": "created-descending",
+  "children": [
+   {
+    "title": "Low Profile Equipment Trailers",
+    "handle": "low-profile-equipment-trailers"
+   },
+   {
+    "title": "Equipment Tilt Trailers",
+    "handle": "tilt-deck-trailers"
+   },
+   {
+    "title": "Deckover Equipment Trailers",
+    "handle": "heavy-duty-equipment-models"
+   },
+   {
+    "title": "Deckover Tilt Trailers",
+    "handle": "deckover-tilt-trailers"
+   }
+  ]
+ },
+ {
+  "handle": "low-profile-equipment-trailers",
+  "title": "Low Profile Equipment Trailers",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/BP_Equipment_DOF_MR.png?v=1770907956",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/low-profile-equipment-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/low-profile-equipment-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "stryker-bumper-pull-equipment-trailer",
+   "horizon-ehz-bumper-pull-equipment-trailer",
+   "horizon-ehz-gooseneck-equipment-trailer",
+   "horizon-heh-bumper-pull-equipment-trailer",
+   "horizon-heh-gooseneck-equipment-trailer"
+  ]
+ },
+ {
+  "handle": "tilt-deck-trailers",
+  "title": "Equipment Tilt Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Tilt_Trailer_BP.png?v=1770907971",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/tilt-deck-trailers",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/equipment-tilt-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "stryker-bumper-pull-equipment-tilt-trailer-1",
+   "horizon-het-gooseneck-tilt-trailer",
+   "horizon-mtz-bumper-pull-equipment-trailer",
+   "horizon-het-bumper-pull-tilt-trailer",
+   "horizon-etz-gooseneck-equipment-tilt-trailer",
+   "horizon-etz-equipment-tilt-trailer"
+  ]
+ },
+ {
+  "handle": "heavy-duty-equipment-models",
+  "title": "Heavy Duty Equipment Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/heavy-duty-equipment-gn.png?v=1770753449",
+   "width": 2794,
+   "height": 1209
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/heavy-duty-equipment-models",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/heavy-duty-equipment-trailers",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "horizon-fhz-gooseneck-flatbed"
+  ]
+ },
+ {
+  "handle": "multi-car-haulers",
+  "title": "Multi Car Haulers",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Multi_Car_Haulers.png?v=1770909883",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/multi-car-haulers-inventory",
+    "current": false
+   },
+   {
+    "text": "View Models",
+    "href": "/collections/multi-car-haulers",
+    "current": true
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "ultra-max-53-sd-4-car-hauler",
+   "ultra-max-53-4-car-hauler",
+   "stryker-gooseneck-mesh-deck-multi-car-hauler",
+   "stryker-gooseneck-full-width-mesh-deck-multi-car-hauler",
+   "stryker-50-wedge-car-hauler",
+   "stryker-36-mesh-bumper-pull-two-car-trailer"
+  ]
+ },
+ {
+  "handle": "utility-trailers",
+  "title": "Utility Trailers",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Utility_Trailers_542460ce-a3ab-4386-b49e-256f4014f7de.png?v=1770908823",
+   "width": 800,
+   "height": 600
+  },
+  "defaultSort": "created-descending",
+  "models": [
+   "stryker-utility-trailer"
+  ]
+ },
+ {
+  "handle": "water-tank-trailer-models",
+  "title": "Water Tank Trailer Models",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/specialty_trailer_icon_c04f98b4-265e-46d4-a4e2-ec05e2273770.png?v=1775594415",
+   "width": 800,
+   "height": 600
+  },
+  "crossLinks": [
+   {
+    "text": "View Models",
+    "href": "/collections/specialty-trailer-models",
+    "current": true
+   },
+   {
+    "text": "Shop Inventory",
+    "href": "/collections/specialty-trailers-inventory",
+    "current": false
+   }
+  ],
+  "defaultSort": "manual",
+  "models": [
+   "stryker-500-gallon-water-tanker",
+   "stryker-1000-gallon-water-tanker",
+   "stryker-1500-gallon-water-tanker"
+  ]
+ },
+ {
+  "handle": "livestock",
+  "title": "Livestock Trailers",
+  "kind": "grid",
+  "description": "<p>Explore our selection of high-quality livestock and horse trailers built for safety, durability, and comfort. Whether you're hauling cattle, horses, or other animals, we offer trusted brands and reliable options to keep your livestock secure on the road.</p>",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Horse_BP.png?v=1770910779",
+   "width": 800,
+   "height": 600
+  },
+  "defaultSort": "manual",
+  "models": [
+   "cattleman-gooseneck-livestock-trailer",
+   "roundhouse-industries-gooseneck-livestock-trailer"
+  ]
+ },
+ {
+  "handle": "horse-trailers",
+  "title": "Horse Trailers",
+  "kind": "grid",
+  "image": {
+   "url": "https://cdn.shopify.com/s/files/1/0680/5150/1345/collections/Horse_GN.png?v=1770910766",
+   "width": 800,
+   "height": 600
+  },
+  "defaultSort": "created-descending",
+  "models": []
+ }
+]

@@ -9,9 +9,13 @@ each. The VIN is the variant SKU when it is a valid 17-character VIN. Specs and 
 template's key order. `tags` are the trailer-type tags the collections match on.
 The PRO export replaces this file.
 
-`stryker/models.json`: 6 model products copied read-only from Shopify on 2026-12-17 (`PUBLIC_MODEL_FIELDS`): list
-prices per variant, photos, the inventory collection, and Product Details parsed from the description's `h3` / `dt` /
-`dd` spec layout.
+`stryker/models.json`: the 65 active model products (tag `build-a-trailer`) copied read-only from Shopify on
+2026-12-17 (`PUBLIC_MODEL_FIELDS`): list prices per variant, photos, card glances (`custom.desc_*` metafields), the
+inventory collection (only when it names one of our inventory collections), and Product Details parsed from the
+description's `h3` / `dt` / `dd` spec layout. Only 5 have a price file here, so the rest show specs and the quote form.
+
+`stryker/model-collections.json`: 22 model listings (grids and hubs) with their models in the collection's own order
+(active models only), cross links, tile images and, for hubs, the child grids from the live "Bold Grid" menu.
 
 `stryker/build-price/<key>.json`: the live theme's retail price files (`assets/build-price-<key>.json`) for those
 models, copied through `BUILD_PRICE_FIELDS`, with Dexter/Apex removed. The key is the first three SKU parts,

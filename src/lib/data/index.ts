@@ -4,9 +4,10 @@
  */
 import type { DealerConfig, Lot } from "@/lib/dealers/types";
 import type { BuildPriceFile } from "@/lib/build-price/types";
-import type { Model, Unit } from "./types";
+import type { Model, ModelCollection, Unit } from "./types";
 import strykerUnits from "../../../data/sample/stryker/units.json";
 import strykerModels from "../../../data/sample/stryker/models.json";
+import strykerModelCollections from "../../../data/sample/stryker/model-collections.json";
 import bpHznFhzGn from "../../../data/sample/stryker/build-price/hzn-fhz-gn.json";
 import bpHznHetBp from "../../../data/sample/stryker/build-price/hzn-het-bp.json";
 import bpHznHetGn from "../../../data/sample/stryker/build-price/hzn-het-gn.json";
@@ -18,6 +19,9 @@ const SAMPLE_UNITS: Record<string, Unit[]> = {
 };
 const SAMPLE_MODELS: Record<string, Model[]> = {
   stryker: strykerModels as Model[],
+};
+const SAMPLE_MODEL_COLLECTIONS: Record<string, ModelCollection[]> = {
+  stryker: strykerModelCollections as ModelCollection[],
 };
 const SAMPLE_BUILD_PRICE: Record<string, Record<string, unknown>> = {
   stryker: { "hzn-fhz-gn": bpHznFhzGn, "hzn-het-bp": bpHznHetBp, "hzn-het-gn": bpHznHetGn, "hzn-hz7-gn": bpHznHz7Gn, "str-sct-gn": bpStrSctGn },
@@ -53,6 +57,19 @@ export async function getModel(dealer: DealerConfig, handle: string): Promise<Mo
   return m && scrubCopy(m);
 }
 
+export async function getModelCollection(dealer: DealerConfig, handle: string): Promise<ModelCollection | undefined> {
+  return SAMPLE_MODEL_COLLECTIONS[dealer.id]?.find((c) => c.handle === handle);
+}
+
+/** A grid's models in the collection's own order (unknown handles are skipped). */
+export async function getCollectionModels(dealer: DealerConfig, col: ModelCollection): Promise<Model[]> {
+  const all = await getModels(dealer);
+  return (col.models ?? []).flatMap((h) => {
+    const m = all.find((x) => x.handle === h);
+    return m ? [scrubCopy(m)] : [];
+  });
+}
+
 /** A model's build-and-price file (retail prices only). */
 export async function getBuildPrice(dealer: DealerConfig, key: string): Promise<BuildPriceFile | undefined> {
   const f = SAMPLE_BUILD_PRICE[dealer.id]?.[key];
@@ -77,4 +94,4 @@ export function findLot(dealer: DealerConfig, location: string): Lot | undefined
   );
 }
 
-export type { Model, Unit } from "./types";
+export type { Model, ModelCollection, Unit } from "./types";

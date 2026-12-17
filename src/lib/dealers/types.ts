@@ -86,6 +86,14 @@ export interface FacetConfig {
   field: "category" | "pullType" | "location" | "brand" | "model" | "axleCapacity" | "lengthFt" | "color" | "year" | "rampType" | "axles";
 }
 
+/** A model listing filter. `glance` reads the model's card spec with that label (e.g. "Length"). */
+export interface ModelFacetConfig {
+  id: string;
+  label: string;
+  param: string;
+  field: "pullType" | "brand" | "model" | "category" | { glance: string };
+}
+
 /** Everything that differs between dealers running this codebase. */
 export interface DealerConfig {
   id: string;
@@ -119,6 +127,8 @@ export interface DealerConfig {
   collections: InventoryCollection[];
   /** Sidebar filters, in display order. A price filter is always added last. */
   facets: FacetConfig[];
+  /** Filters on model listings (live: Pull Type, Brand, Model, Axle Capacity, Length). */
+  modelFacets: ModelFacetConfig[];
   /** Units per listing page (live: 12). */
   unitsPerPage: number;
   /** Omit to hide monthly payments until the dealer gives real terms. */

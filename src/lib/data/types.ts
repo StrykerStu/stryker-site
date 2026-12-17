@@ -130,6 +130,12 @@ export interface Model {
   leadFormRef?: string;
   /** Key of the model's build-and-price file (first three SKU parts, lowercased); none = specs and quote only. */
   buildPrice?: string;
+  /** Live page template, e.g. "build-and-price-line", "product-line-specs", "build-package". */
+  template?: string;
+  /** ISO date the model was published. Drives the "Date" sorts. */
+  listedAt?: string;
+  /** Card specs in display order ("Pull type", "GVWR", "Trailer Type", "Length", "Payload", "Axles", "Axle Capacity", "Height"). */
+  glances?: { label: string; value: string }[];
   variants: ModelVariant[];
   details: SpecGroup[];
   images: UnitImage[];
@@ -138,5 +144,24 @@ export interface Model {
 
 export const PUBLIC_MODEL_FIELDS = [
   "handle", "title", "brand", "model", "category", "pullType", "inventoryCollection", "leadFormRef",
-  "buildPrice", "variants", "details", "images", "seo",
+  "buildPrice", "template", "listedAt", "glances", "variants", "details", "images", "seo",
 ] as const satisfies readonly (keyof Model)[];
+
+/**
+ * A model listing: a grid of models with filters ("Equipment Tilt Models"), or a hub
+ * ("Deckover Models") that shows its child grids as tiles and sections.
+ */
+export interface ModelCollection {
+  handle: string;
+  title: string;
+  kind: "grid" | "hub";
+  description?: string;
+  image?: { url: string; width: number; height: number };
+  /** "View Models" / "Shop Inventory" switch; `current` marks this page. */
+  crossLinks?: { text: string; href: string; current: boolean }[];
+  defaultSort: "manual" | "title-ascending" | "title-descending" | "price-ascending" | "price-descending" | "created-ascending" | "created-descending";
+  /** Grid: model handles in the collection's own order. */
+  models?: string[];
+  /** Hub: child grids in menu order. */
+  children?: { title: string; handle: string }[];
+}

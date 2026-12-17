@@ -100,6 +100,19 @@ in the model's inventory collection), testimonials. Product JSON-LD with an Aggr
 - Supplier names (Dexter, Apex) are removed from all copy: the exporter strips them, and `scrubCopy` in the data
   layer does it again for units, models and price files.
 
+## Model listing pages
+
+`/collections/[handle]` also serves model listings; an inventory collection wins if a handle is in both.
+
+- **Model grids** (live template `build-trailers`, e.g. `tilt-deck-trailers`, `build-a-trailer`): the inventory
+  listing's layout, filters, sort and paging, with model cards (brand, title, up to six spec glances, "Starting at"
+  the lowest list price, hidden when priced on quote, "See Details"). Filters as on live: Pull Type, Brand, Model,
+  Axle Capacity, Length, plus price. The "View Models / Shop Inventory" switch comes from the live `cross_links`.
+- **Model hubs** (live `bold-grid`, e.g. `deckover-trailers`, `build-a-dump-trailer`, `equipment-trailers-models`):
+  a tile per child grid (image, title, count, from the live "Bold Grid" menu), then a section of model cards per child.
+- `src/lib/listing.ts` is now generic: the same filter counts, sorting, paging and URLs serve units and models
+  (`unitFacets`, `modelFacets`). Model filter names follow the inventory ones; only pull type is confirmed on live.
+
 ## Out of scope for now (owner, 17 December 2026)
 
 - Parts (e.g. Dexter and Apex axle parts): no parts pages or parts data.
@@ -113,6 +126,8 @@ in the model's inventory collection), testimonials. Product JSON-LD with an Aggr
 - The product page's video and feature blocks (`product-description-no-tab`), not yet in PRO's data.
 - Listing grid/list switch and the collection banner images (`custom.desktop_banner` / `mobile_banner`).
 - `/collections/<handle>/<tag>` URLs (e.g. the Roll Off Packages menu link).
+- Model hub extras: "Brands We Carry", the delivery / financing / customer service boxes, the locations list and the
+  inventory slider under the sections; Roll Off and payload hubs (packages, and payload collections not exported).
 - Package builders (`build-package*` templates: roll off bins, extensions), the model page's featured video, and the
   options table under Product Details.
 - The remaining page types in HANDOFF.md (model listings, custom and policy pages), redirects, and the PRO export.

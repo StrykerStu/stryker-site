@@ -613,3 +613,26 @@ a.pagination__item:hover { background: rgba(var(--color-foreground), 0.06); }
 .model-specs__group dd { margin: 0; display: flex; flex-direction: column; }
 .related__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .related__all { font-weight: 600; }
+
+/* ---------- Model listings ---------- */
+.model-card__price { margin: 0; font-weight: 700; font-size: 1.8rem; color: rgb(var(--color-base-accent-1)); }
+.model-card .unit-card__cta { display: block; text-align: center; text-decoration: none; }
+.collection__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.6rem; }
+.cross-links { display: inline-flex; padding: 4px; border: 2px solid #e6e6e6; border-radius: 8px; background: #fff; }
+.cross-links a { padding: 1rem 2rem; border-radius: 6px; font-size: 1.3rem; font-weight: 700; text-decoration: none; color: rgb(var(--color-foreground)); }
+.cross-links a[aria-current="page"] { background: #0b84ee; color: #fff; }
+.hub { padding-bottom: 6rem; }
+.hub__title { text-align: center; }
+.hub-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; list-style: none; margin: 2.4rem 0 4rem; padding: 0; }
+@media (min-width: 750px) { .hub-tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.hub-tile a { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.4rem; text-decoration: none; color: inherit; }
+.hub-tile img { width: 100%; height: auto; }
+.hub-tile__title { font-weight: 700; font-size: 1.4rem; }
+.hub-tile__count { font-size: 1.2rem; color: var(--color-text-muted); }
+.hub-section { margin-top: 4.8rem; }
+.hub-section__title { text-align: center; text-transform: uppercase; }
+.hub-section__title small { font-size: 1.4rem; font-weight: 500; color: var(--color-text-muted); margin-left: 0.6rem; }
+.hub-section .unit-grid { justify-content: center; }
+@media (min-width: 990px) { .hub-section .unit-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.hub-section__more { text-align: center; margin-top: 2rem; }
+.hub .collection__head { justify-content: center; }

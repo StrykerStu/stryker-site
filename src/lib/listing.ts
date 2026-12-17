@@ -5,8 +5,8 @@
  * Query parameters are the live store's (`filter.p.m.custom.*`, `filter.v.price.gte/lte`,
  * `sort_by`, `page`), so current links and indexed filter URLs keep working.
  */
-import type { CollectionCondition, DealerConfig, FacetConfig, InventoryCollection, SortKey } from "@/lib/dealers/types";
-import type { Unit } from "@/lib/data/types";
+import type { CollectionCondition, DealerConfig, FacetConfig, InventoryCollection, ModelFacetConfig, SortKey } from "@/lib/dealers/types";
+import type { Model, Unit } from "@/lib/data/types";
 
 export const SORT_OPTIONS: { value: SortKey; label: string }[] = [
   { value: "manual", label: "Featured" },
@@ -64,6 +64,44 @@ export function facetValue(unit: Unit, field: FacetConfig["field"]): string | un
   return String(v);
 }
 
+/** What a listing needs from an item, whatever it is (unit or model). */
+export interface Listable {
+  title: string;
+  price: number;
+  listedAt?: string;
+}
+
+/** A filter bound to the items it reads. */
+export interface Facet<T> {
+  id: string;
+  label: string;
+  param: string;
+  value: (item: T) => string | undefined;
+}
+
+export const unitFacets = (dealer: DealerConfig): Facet<Unit>[] =>
+  dealer.facets.map((f) => ({ id: f.id, label: f.label, param: f.param, value: (u) => facetValue(u, f.field) }));
+
+export function modelFacetValue(m: Model, field: ModelFacetConfig["field"]): string | undefined {
+  const v = typeof field === "object" ? m.glances?.find((g) => g.label === field.glance)?.value : m[field];
+  return v == null || v === "" ? undefined : String(v);
+}
+
+export const modelFacets = (dealer: DealerConfig): Facet<Model>[] =>
+  dealer.modelFacets.map((f) => ({ id: f.id, label: f.label, param: f.param, value: (m) => modelFacetValue(m, f.field) }));
+
+/** A model's list price for sorting and the price filter: its lowest priced variant (0 = price on quote). */
+export function modelPrice(m: Model): number {
+  const p = m.variants.map((v) => v.price).filter((x) => x > 0);
+  return p.length ? Math.min(...p) : 0;
+}
+
+/** Where a listing lives: its path and default sort (left out of URLs). */
+export interface ListingBase {
+  path: string;
+  defaultSort: SortKey;
+}
+
 function numeric(s: string): number | undefined {
   const n = Number(s.replace(/[,'"\s]/g, ""));
   return Number.isFinite(n) && /\d/.test(s) ? n : undefined;
@@ -87,9 +125,9 @@ export interface ListingQuery {
   page: number;
 }
 
-export function parseQuery(dealer: DealerConfig, col: InventoryCollection, sp: SearchParams): ListingQuery {
+export function parseQuery(facets: { id: string; param: string }[], base: ListingBase, sp: SearchParams): ListingQuery {
   const selected: Record<string, string[]> = {};
-  for (const f of dealer.facets) {
+  for (const f of facets) {
     const values = [...new Set(all(sp[f.param]))];
     if (values.length) selected[f.id] = values;
   }
@@ -98,19 +136,19 @@ export function parseQuery(dealer: DealerConfig, col: InventoryCollection, sp: S
     return Number.isFinite(n) && n >= 0 ? n : undefined;
   };
   const sortParam = one(sp.sort_by);
-  const sort = SORT_OPTIONS.some((o) => o.value === sortParam) ? (sortParam as SortKey) : col.defaultSort;
+  const sort = SORT_OPTIONS.some((o) => o.value === sortParam) ? (sortParam as SortKey) : base.defaultSort;
   const page = Math.max(1, Math.floor(Number(one(sp.page)) || 1));
   return { selected, priceMin: price(one(sp[PRICE_MIN_PARAM])), priceMax: price(one(sp[PRICE_MAX_PARAM])), sort, page };
 }
 
 export interface FacetResult {
-  config: FacetConfig;
+  config: { id: string; label: string; param: string };
   values: { value: string; count: number; active: boolean }[];
   activeCount: number;
 }
 
-export interface Listing {
-  items: Unit[];
+export interface Listing<T = Unit> {
+  items: T[];
   total: number;
   page: number;
   pages: number;
@@ -122,12 +160,12 @@ export interface Listing {
   priceBounds?: { min: number; max: number };
 }
 
-function passes(unit: Unit, dealer: DealerConfig, q: ListingQuery, skipFacet?: string): boolean {
-  for (const f of dealer.facets) {
+function passes<T extends Listable>(unit: T, facets: Facet<T>[], q: ListingQuery, skipFacet?: string): boolean {
+  for (const f of facets) {
     if (f.id === skipFacet) continue;
     const wanted = q.selected[f.id];
     if (!wanted) continue;
-    const v = facetValue(unit, f.field);
+    const v = f.value(unit);
     if (v == null || !wanted.some((w) => norm(w) === norm(v))) return false;
   }
   if (q.priceMin != null && unit.price < q.priceMin) return false;
@@ -135,9 +173,9 @@ function passes(unit: Unit, dealer: DealerConfig, q: ListingQuery, skipFacet?: s
   return true;
 }
 
-function sortUnits(units: Unit[], sort: SortKey): Unit[] {
-  const time = (u: Unit) => (u.listedAt ? Date.parse(u.listedAt) : 0);
-  const by: Record<SortKey, ((a: Unit, b: Unit) => number) | null> = {
+function sortUnits<T extends Listable>(units: T[], sort: SortKey): T[] {
+  const time = (u: T) => (u.listedAt ? Date.parse(u.listedAt) : 0);
+  const by: Record<SortKey, ((a: T, b: T) => number) | null> = {
     manual: null,
     "title-ascending": (a, b) => a.title.localeCompare(b.title),
     "title-descending": (a, b) => b.title.localeCompare(a.title),
@@ -154,32 +192,31 @@ function sortUnits(units: Unit[], sort: SortKey): Unit[] {
  * Filter, count, sort and page one collection. A filter's counts apply every other active
  * filter (as Shopify does), so a shopper can see what each choice would leave.
  */
-export function buildListing(dealer: DealerConfig, collectionUnits: Unit[], q: ListingQuery): Listing {
-  const facets: FacetResult[] = dealer.facets.map((config) => {
-    const wanted = (q.selected[config.id] ?? []).map(norm);
+export function buildListing<T extends Listable>(collectionUnits: T[], facetList: Facet<T>[], per: number, q: ListingQuery): Listing<T> {
+  const facets: FacetResult[] = facetList.map((f) => {
+    const wanted = (q.selected[f.id] ?? []).map(norm);
     const counts = new Map<string, number>();
     for (const u of collectionUnits) {
-      const v = facetValue(u, config.field);
+      const v = f.value(u);
       if (v != null && !counts.has(v)) counts.set(v, 0);
     }
     for (const u of collectionUnits) {
-      const v = facetValue(u, config.field);
-      if (v != null && passes(u, dealer, q, config.id)) counts.set(v, (counts.get(v) ?? 0) + 1);
+      const v = f.value(u);
+      if (v != null && passes(u, facetList, q, f.id)) counts.set(v, (counts.get(v) ?? 0) + 1);
     }
     const values = [...counts.entries()]
       .map(([value, count]) => ({ value, count, active: wanted.includes(norm(value)) }))
       .filter((v) => v.count > 0 || v.active)
       .sort((a, b) => compareValues(a.value, b.value));
-    return { config, values, activeCount: values.filter((v) => v.active).length };
+    return { config: { id: f.id, label: f.label, param: f.param }, values, activeCount: values.filter((v) => v.active).length };
   });
 
-  const matched = sortUnits(collectionUnits.filter((u) => passes(u, dealer, q)), q.sort);
-  const per = dealer.unitsPerPage;
+  const matched = sortUnits(collectionUnits.filter((u) => passes(u, facetList, q)), q.sort);
   const pages = Math.max(1, Math.ceil(matched.length / per));
   const page = Math.min(q.page, pages);
   const start = (page - 1) * per;
   const items = matched.slice(start, start + per);
-  const prices = collectionUnits.map((u) => u.price);
+  const prices = collectionUnits.map((u) => u.price).filter((p) => p > 0);
   return {
     items,
     total: matched.length,
@@ -202,13 +239,13 @@ export function isFiltered(q: ListingQuery): boolean {
  * The default sort is left out so plain collection URLs stay plain.
  */
 export function listingHref(
-  dealer: DealerConfig,
-  col: InventoryCollection,
+  facets: { id: string; param: string }[],
+  base: ListingBase,
   q: ListingQuery,
   change: { toggle?: { facet: string; value: string }; clearFacets?: boolean; clearPrice?: boolean; page?: number } = {},
 ): string {
   const params = new URLSearchParams();
-  for (const f of dealer.facets) {
+  for (const f of facets) {
     if (change.clearFacets) break;
     let values = q.selected[f.id] ?? [];
     if (change.toggle?.facet === f.id) {
@@ -221,8 +258,8 @@ export function listingHref(
     if (q.priceMin != null) params.set(PRICE_MIN_PARAM, String(q.priceMin));
     if (q.priceMax != null) params.set(PRICE_MAX_PARAM, String(q.priceMax));
   }
-  if (q.sort !== col.defaultSort) params.set("sort_by", q.sort);
+  if (q.sort !== base.defaultSort) params.set("sort_by", q.sort);
   if (change.page && change.page > 1) params.set("page", String(change.page));
   const s = params.toString();
-  return `/collections/${col.handle}${s ? `?${s}` : ""}`;
+  return `${base.path}${s ? `?${s}` : ""}`;
 }

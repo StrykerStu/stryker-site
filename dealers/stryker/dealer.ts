@@ -1,7 +1,7 @@
 import type { DealerConfig } from "@/lib/dealers/types";
 import type { DawnSettings } from "@/lib/theme/dawn";
 import theme from "./theme.settings.json";
-import { collections, facets } from "./collections";
+import { collections, facets, modelFacets } from "./collections";
 
 /**
  * Stryker Dealership Group: strykertrailers.com.
@@ -154,6 +154,7 @@ const stryker: DealerConfig = {
   },
   collections,
   facets,
+  modelFacets,
   unitsPerPage: 12,
   financing: undefined, // monthly payment comes per unit from PRO (desc_finance), not computed here
   // Same form host and variant as live (snippets/new-glance-inventory.liquid); `source` marks leads from this site.

@@ -1,4 +1,4 @@
-import type { CollectionCondition, FacetConfig, InventoryCollection, SortKey } from "@/lib/dealers/types";
+import type { ModelFacetConfig, CollectionCondition, FacetConfig, InventoryCollection, SortKey } from "@/lib/dealers/types";
 
 /**
  * Inventory listing pages, copied read-only from the live store's smart collections on 2026-12-17
@@ -97,4 +97,16 @@ export const facets: FacetConfig[] = [
   { id: "color", label: "Color", param: "filter.p.m.custom.desc_color", field: "color" },
   { id: "year", label: "Year", param: "filter.p.m.custom.year", field: "year" },
   { id: "ramp", label: "Ramp Type", param: "filter.p.m.custom.desc_ramp_type", field: "rampType" },
+];
+
+/**
+ * Model listing filters, in live order. Parameter names follow the inventory filters'
+ * metafields (custom.desc_*); only pull type is confirmed on the live model pages.
+ */
+export const modelFacets: ModelFacetConfig[] = [
+  { id: "pull", label: "Pull Type", param: "filter.p.m.custom.desc_pull_type", field: "pullType" },
+  { id: "brand", label: "Brand", param: "filter.p.m.custom.desc_brand", field: "brand" },
+  { id: "model", label: "Model", param: "filter.p.m.custom.model", field: "model" },
+  { id: "axle-capacity", label: "Axle Capacity", param: "filter.p.m.custom.desc_axle_capacity", field: { glance: "Axle Capacity" } },
+  { id: "length", label: "Length", param: "filter.p.m.custom.desc_length", field: { glance: "Length" } },
 ];

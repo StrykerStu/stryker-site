@@ -1,142 +1,145 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ListingFilters, type FilterGroup } from "@/components/ListingFilters";
-import { Pagination } from "@/components/Pagination";
+import { ListingView } from "@/components/listing/ListingView";
+import { ModelCard } from "@/components/ModelCard";
 import { UnitCard } from "@/components/UnitCard";
-import { getUnits } from "@/lib/data";
+import { getCollectionModels, getModelCollection, getUnits, type Model, type ModelCollection } from "@/lib/data";
 import { getDealer } from "@/lib/dealers/current";
-import { sanitizeHtml } from "@/lib/html";
+import type { DealerConfig } from "@/lib/dealers/types";
 import {
-  PRICE_MAX_PARAM,
-  PRICE_MIN_PARAM,
-  SORT_OPTIONS,
-  buildListing,
-  getCollection,
-  isFiltered,
-  listingHref,
-  matchesCollection,
-  parseQuery,
+  buildListing, getCollection, isFiltered, matchesCollection, modelFacets, modelPrice, parseQuery, unitFacets,
   type SearchParams,
 } from "@/lib/listing";
-import { money } from "@/lib/format";
 
 type Props = { params: Promise<{ handle: string }>; searchParams: Promise<SearchParams> };
 
-/** Filter groups open by default (live: the first three). Groups with an active filter always open. */
-const OPEN_BY_DEFAULT = 3;
+/** Models shown per child grid on a hub page before "View all". */
+const HUB_SECTION_MAX = 8;
 
+/**
+ * /collections/{handle}: an inventory collection (units, live template `shop-trailers`),
+ * a model grid (`build-trailers`) or a model hub (`bold-grid`). Inventory wins on a clash.
+ */
 async function load(props: Props) {
-  const { handle } = await props.params;
+  const handle = (await props.params).handle.toLowerCase();
+  const sp = await props.searchParams;
   const dealer = await getDealer();
-  const col = getCollection(dealer, handle.toLowerCase());
-  if (!col) notFound();
-  const q = parseQuery(dealer, col, await props.searchParams);
-  const units = (await getUnits(dealer)).filter((u) => matchesCollection(u, col));
-  return { dealer, col, q, listing: buildListing(dealer, units, q) };
+
+  const col = getCollection(dealer, handle);
+  if (col) {
+    const facets = unitFacets(dealer);
+    const base = { path: `/collections/${col.handle}`, defaultSort: col.defaultSort };
+    const q = parseQuery(facets, base, sp);
+    const units = (await getUnits(dealer)).filter((u) => matchesCollection(u, col));
+    return { kind: "inventory", dealer, col, base, facets, q, listing: buildListing(units, facets, dealer.unitsPerPage, q) } as const;
+  }
+
+  const mc = await getModelCollection(dealer, handle);
+  if (!mc) notFound();
+  if (mc.kind === "hub") {
+    const sections = await Promise.all((mc.children ?? []).map(async (c) => {
+      const child = await getModelCollection(dealer, c.handle);
+      return { ...c, collection: child, models: child ? await getCollectionModels(dealer, child) : [] };
+    }));
+    return { kind: "hub", dealer, mc, sections } as const;
+  }
+  const facets = modelFacets(dealer);
+  const base = { path: `/collections/${mc.handle}`, defaultSort: mc.defaultSort };
+  const q = parseQuery(facets, base, sp);
+  // Listings read `price` (lowest variant; 0 = on quote) for sorting and the price filter.
+  const models = (await getCollectionModels(dealer, mc)).map((m) => Object.assign(m, { price: modelPrice(m) }));
+  return { kind: "grid", dealer, mc, base, facets, q, listing: buildListing(models, facets, dealer.unitsPerPage, q) } as const;
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
-  const { dealer, col, q, listing } = await load(props);
+  const data = await load(props);
+  const { dealer } = data;
+  if (data.kind === "hub") {
+    return {
+      title: `${data.mc.title} | ${dealer.name}`,
+      description: `Explore ${data.mc.title.toLowerCase()} at ${dealer.name}: ${data.sections.map((s) => s.title).join(", ")}.`,
+      alternates: { canonical: `/collections/${data.mc.handle}` },
+    };
+  }
+  const { q, listing } = data;
+  const title = data.kind === "inventory" ? data.col.title : data.mc.title;
+  const seo = data.kind === "inventory" ? data.col.seo : undefined;
   const page = listing.page > 1 ? `?page=${listing.page}` : "";
+  const description = seo?.description ?? (data.kind === "inventory"
+    ? `Shop ${listing.total} ${title.replace(/ inventory$/i, "").toLowerCase()} in stock and on order at ${dealer.name}.`
+    : `Build and price ${listing.total} ${title.toLowerCase()} at ${dealer.name}. Compare specs and list prices, then get a quote.`);
   return {
-    title: col.seo?.title ?? `${col.title} | ${dealer.name}`,
-    description:
-      col.seo?.description ??
-      `Shop ${listing.total} ${col.title.replace(/ inventory$/i, "").toLowerCase()} in stock and on order at ${dealer.name}.`,
-    alternates: { canonical: `/collections/${col.handle}${page}` },
+    title: seo?.title ?? `${title} | ${dealer.name}`,
+    description,
+    alternates: { canonical: `${data.base.path}${page}` },
     // Filtered views stay usable and linkable but out of search results; the plain pages are indexed.
     robots: isFiltered(q) ? { index: false, follow: true } : undefined,
   };
 }
 
 export default async function CollectionPage(props: Props) {
-  const { dealer, col, q, listing } = await load(props);
-
-  const visible = listing.facets.filter((f) => f.values.length > 1 || f.activeCount > 0);
-  const groups: FilterGroup[] = visible.map((f, i) => ({
-    id: f.config.id,
-    label: f.config.label,
-    param: f.config.param,
-    values: f.values,
-    activeCount: f.activeCount,
-    open: f.activeCount > 0 || i < OPEN_BY_DEFAULT,
-  }));
-
-  const pills = listing.facets.flatMap((f) =>
-    f.values
-      .filter((v) => v.active)
-      .map((v) => ({ label: `${f.config.label}: ${v.value}`, href: listingHref(dealer, col, q, { toggle: { facet: f.config.id, value: v.value } }) })),
-  );
-  if (q.priceMin != null || q.priceMax != null) {
-    const label = q.priceMax != null ? `${money(q.priceMin ?? 0)} - ${money(q.priceMax)}` : `${money(q.priceMin ?? 0)} and up`;
-    pills.push({ label, href: listingHref(dealer, col, q, { clearPrice: true }) });
+  const data = await load(props);
+  if (data.kind === "hub") return <Hub dealer={data.dealer} mc={data.mc} sections={data.sections} />;
+  if (data.kind === "inventory") {
+    const { dealer, col, base, facets, q, listing } = data;
+    return (
+      <ListingView title={col.title} base={base} facets={facets} q={q} listing={listing} description={col.description}
+        cards={listing.items.map((u, i) => <UnitCard key={u.handle} unit={u} dealer={dealer} priority={i < 3} />)}
+        emptyLink={{ href: "/collections/shop-trailers", text: "Shop all trailer inventory" }} />
+    );
   }
-
+  const { dealer, mc, base, facets, q, listing } = data;
   return (
-    <div className="collection page-width">
+    <ListingView title={mc.title} base={base} facets={facets} q={q} listing={listing} description={mc.description} crossLinks={mc.crossLinks}
+      cards={listing.items.map((m, i) => <ModelCard key={m.handle} model={m} dealer={dealer} priority={i < 3} />)}
+      emptyLink={{ href: "/collections/build-a-trailer", text: "See all models" }} />
+  );
+}
+
+/** Hub page (live `main-collection-product-bold-grid`): tiles for each child grid, then a section per child. */
+function Hub({ dealer, mc, sections }: { dealer: DealerConfig; mc: ModelCollection; sections: { title: string; handle: string; collection?: ModelCollection; models: Model[] }[] }) {
+  const shown = sections.filter((s) => s.collection);
+  return (
+    <div className="hub page-width">
       <nav aria-label="Breadcrumb" className="breadcrumb">
         <Link href="/">Home</Link>
         <span aria-hidden="true">›</span>
-        <span aria-current="page">{col.title}</span>
+        <span aria-current="page">{mc.title}</span>
       </nav>
-      <h1 className="collection__title">{col.title}</h1>
-
-      <div className="collection__layout">
-        <aside className="collection__sidebar">
-          <ListingFilters
-            action={`/collections/${col.handle}`}
-            groups={groups}
-            pills={pills}
-            removeAllHref={listingHref(dealer, col, q, { clearFacets: true })}
-            price={{ minParam: PRICE_MIN_PARAM, maxParam: PRICE_MAX_PARAM, min: q.priceMin, max: q.priceMax, bounds: listing.priceBounds }}
-            sort={{ value: q.sort, defaultValue: col.defaultSort, options: SORT_OPTIONS }}
-          />
-        </aside>
-
-        <section className="collection__results" aria-label="Results">
-          {listing.total > 0 ? (
-            <>
-              <p className="collection__count" role="status">
-                <strong>
-                  {listing.from} - {listing.to}
-                </strong>{" "}
-                of {listing.total} {listing.total === 1 ? "result" : "results"}
-              </p>
-              <ul className="unit-grid">
-                {listing.items.map((u, i) => (
-                  <li key={u.handle}>
-                    <UnitCard unit={u} dealer={dealer} priority={i < 3} />
-                  </li>
-                ))}
-              </ul>
-              <Pagination page={listing.page} pages={listing.pages} href={(p) => listingHref(dealer, col, q, { page: p })} />
-            </>
-          ) : (
-            <div className="collection__empty" role="status">
-              <h2>No products found</h2>
-              <p>
-                {isFiltered(q) ? (
-                  <>
-                    Use fewer filters or <Link href={listingHref(dealer, col, q, { clearFacets: true })}>remove all</Link>
-                  </>
-                ) : (
-                  <>
-                    Nothing here right now. <Link href="/collections/shop-trailers">Shop all trailer inventory</Link>
-                  </>
-                )}
-              </p>
-            </div>
+      <div className="collection__head">
+        <h1 className="collection__title hub__title">{mc.title}</h1>
+        {mc.crossLinks && mc.crossLinks.length > 1 && (
+          <nav className="cross-links" aria-label="Models or inventory">
+            {mc.crossLinks.map((l) => <Link key={l.href} href={l.href} aria-current={l.current ? "page" : undefined}>{l.text}</Link>)}
+          </nav>
+        )}
+      </div>
+      <ul className="hub-tiles">
+        {shown.map((s) => (
+          <li key={s.handle} className="hub-tile">
+            <Link href={`/collections/${s.handle}`}>
+              {s.collection?.image && <Image src={s.collection.image.url} alt="" width={s.collection.image.width} height={s.collection.image.height} sizes="(min-width: 750px) 20vw, 50vw" />}
+              <span className="hub-tile__title">{s.title}</span>
+              <span className="hub-tile__count">{s.models.length} {s.models.length === 1 ? "result" : "results"}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {shown.filter((s) => s.models.length > 0).map((s) => (
+        <section key={s.handle} id={s.handle} className="hub-section" aria-labelledby={`${s.handle}-h`}>
+          <h2 className="hub-section__title" id={`${s.handle}-h`}>
+            <Link href={`/collections/${s.handle}`}>{s.title}</Link><small>({s.models.length})</small>
+          </h2>
+          <ul className="unit-grid">
+            {s.models.slice(0, HUB_SECTION_MAX).map((m) => <li key={m.handle}><ModelCard model={m} dealer={dealer} cta="Learn More" /></li>)}
+          </ul>
+          {s.models.length > HUB_SECTION_MAX && (
+            <p className="hub-section__more"><Link href={`/collections/${s.handle}`} className="button button--secondary">View all {s.models.length}</Link></p>
           )}
         </section>
-      </div>
-
-      {col.description && (
-        <section
-          className="collection__description"
-          dangerouslySetInnerHTML={{ __html: sanitizeHtml(col.description) }}
-        />
-      )}
+      ))}
     </div>
   );
 }
