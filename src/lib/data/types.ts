@@ -164,4 +164,6 @@ export interface ModelCollection {
   models?: string[];
   /** Hub: child grids in menu order. */
   children?: { title: string; handle: string }[];
+  /** Hub: the matching inventory collection, for the inventory slider. */
+  inventoryCollection?: string;
 }

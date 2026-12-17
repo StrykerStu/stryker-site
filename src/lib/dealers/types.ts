@@ -13,6 +13,25 @@ export interface Lot {
   aliases?: string[];
   /** Inventory collection handle for this lot (sold units at this lot redirect here). */
   collection?: string;
+  email?: string;
+  /** The lot's own page (live: `page_link`). */
+  page?: string;
+}
+
+/** A brand logo for "Brands We Carry" (live metaobjects `brands_with_image`). */
+export interface BrandLogo {
+  name: string;
+  logo: { src: string; width: number; height: number };
+  href: string;
+}
+
+/** One box of the "Delivery / Financing / Customer Service" row (live section `multibox-with-image`). */
+export interface ServiceBox {
+  title: string;
+  image: { src: string; width: number; height: number };
+  text?: string;
+  phone?: string;
+  button?: { label: string; href: string };
 }
 
 export interface MenuLink {
@@ -127,6 +146,16 @@ export interface DealerConfig {
   collections: InventoryCollection[];
   /** Sidebar filters, in display order. A price filter is always added last. */
   facets: FacetConfig[];
+  /** Logos shown under model hubs, for brands found on the hub's models. */
+  brands: BrandLogo[];
+  /** Blocks under model hubs (live `collection.bold-grid` template). */
+  hubBlocks: {
+    brandsHeading: string;
+    brandsText: string;
+    serviceBoxes: ServiceBox[];
+    locationsHeading: string;
+    locationsMap?: { src: string; width: number; height: number; alt: string };
+  };
   /** Filters on model listings (live: Pull Type, Brand, Model, Axle Capacity, Length). */
   modelFacets: ModelFacetConfig[];
   /** Units per listing page (live: 12). */

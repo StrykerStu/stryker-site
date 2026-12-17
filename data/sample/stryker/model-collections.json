@@ -148,7 +148,8 @@
     "title": "Bumper Pull Deckover Trailers",
     "handle": "bumper-pull-deckover-trailers"
    }
-  ]
+  ],
+  "inventoryCollection": "deckover-trailers-inventory"
  },
  {
   "handle": "hotshot-deckover-trailers",
@@ -373,7 +374,8 @@
     "title": "Gooseneck Dump Trailers",
     "handle": "gooseneck-dump-models"
    }
-  ]
+  ],
+  "inventoryCollection": "dump-trailers"
  },
  {
   "handle": "bumper-pull-dump-models",
@@ -466,7 +468,8 @@
     "title": "Deckover Tilt Trailers",
     "handle": "deckover-tilt-trailers"
    }
-  ]
+  ],
+  "inventoryCollection": "equipment-trailers-inventory"
  },
  {
   "handle": "low-profile-equipment-trailers",

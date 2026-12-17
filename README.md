@@ -110,6 +110,10 @@ in the model's inventory collection), testimonials. Product JSON-LD with an Aggr
   Axle Capacity, Length, plus price. The "View Models / Shop Inventory" switch comes from the live `cross_links`.
 - **Model hubs** (live `bold-grid`, e.g. `deckover-trailers`, `build-a-dump-trailer`, `equipment-trailers-models`):
   a tile per child grid (image, title, count, from the live "Bold Grid" menu), then a section of model cards per child.
+  Under them, as on live: "Brands We Carry" (logos for brands found on the hub's models, `dealer.brands`), the
+  Delivery / Financing / Customer Service boxes and the Locations list with map (`dealer.hubBlocks`, `dealer.lots`),
+  and an inventory slider. Live fills that slider with the hub's models under an "… Inventory" title; here it shows
+  the matching inventory collection's units (`inventoryCollection` on the hub).
 - `src/lib/listing.ts` is now generic: the same filter counts, sorting, paging and URLs serve units and models
   (`unitFacets`, `modelFacets`). Model filter names follow the inventory ones; only pull type is confirmed on live.
 
@@ -126,8 +130,8 @@ in the model's inventory collection), testimonials. Product JSON-LD with an Aggr
 - The product page's video and feature blocks (`product-description-no-tab`), not yet in PRO's data.
 - Listing grid/list switch and the collection banner images (`custom.desktop_banner` / `mobile_banner`).
 - `/collections/<handle>/<tag>` URLs (e.g. the Roll Off Packages menu link).
-- Model hub extras: "Brands We Carry", the delivery / financing / customer service boxes, the locations list and the
-  inventory slider under the sections; Roll Off and payload hubs (packages, and payload collections not exported).
+- Roll Off and payload hubs (packages, and payload collections not exported); the "Chat Now!" link (no chat widget
+  yet); hub banner images (`custom.desktop_banner` / `mobile_banner`).
 - Package builders (`build-package*` templates: roll off bins, extensions), the model page's featured video, and the
   options table under Product Details.
 - The remaining page types in HANDOFF.md (model listings, custom and policy pages), redirects, and the PRO export.

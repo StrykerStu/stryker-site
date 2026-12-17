@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BrandsWeCarry, InventorySlider, Locations, ServiceBoxes } from "@/components/hub/HubBlocks";
 import { ListingView } from "@/components/listing/ListingView";
 import { ModelCard } from "@/components/ModelCard";
 import { UnitCard } from "@/components/UnitCard";
-import { getCollectionModels, getModelCollection, getUnits, type Model, type ModelCollection } from "@/lib/data";
+import { getCollectionModels, getModelCollection, getUnits, type Model, type ModelCollection, type Unit } from "@/lib/data";
 import { getDealer } from "@/lib/dealers/current";
 import type { DealerConfig } from "@/lib/dealers/types";
 import {
@@ -43,7 +44,9 @@ async function load(props: Props) {
       const child = await getModelCollection(dealer, c.handle);
       return { ...c, collection: child, models: child ? await getCollectionModels(dealer, child) : [] };
     }));
-    return { kind: "hub", dealer, mc, sections } as const;
+    const invCol = mc.inventoryCollection ? getCollection(dealer, mc.inventoryCollection) : undefined;
+    const inventory = invCol ? { title: invCol.title, href: `/collections/${invCol.handle}`, units: (await getUnits(dealer)).filter((u) => matchesCollection(u, invCol)) } : undefined;
+    return { kind: "hub", dealer, mc, sections, inventory } as const;
   }
   const facets = modelFacets(dealer);
   const base = { path: `/collections/${mc.handle}`, defaultSort: mc.defaultSort };
@@ -81,7 +84,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function CollectionPage(props: Props) {
   const data = await load(props);
-  if (data.kind === "hub") return <Hub dealer={data.dealer} mc={data.mc} sections={data.sections} />;
+  if (data.kind === "hub") return <Hub dealer={data.dealer} mc={data.mc} sections={data.sections} inventory={data.inventory} />;
   if (data.kind === "inventory") {
     const { dealer, col, base, facets, q, listing } = data;
     return (
@@ -99,7 +102,12 @@ export default async function CollectionPage(props: Props) {
 }
 
 /** Hub page (live `main-collection-product-bold-grid`): tiles for each child grid, then a section per child. */
-function Hub({ dealer, mc, sections }: { dealer: DealerConfig; mc: ModelCollection; sections: { title: string; handle: string; collection?: ModelCollection; models: Model[] }[] }) {
+function Hub({ dealer, mc, sections, inventory }: {
+  dealer: DealerConfig;
+  mc: ModelCollection;
+  sections: { title: string; handle: string; collection?: ModelCollection; models: Model[] }[];
+  inventory?: { title: string; href: string; units: Unit[] };
+}) {
   const shown = sections.filter((s) => s.collection);
   return (
     <div className="hub page-width">
@@ -140,6 +148,10 @@ function Hub({ dealer, mc, sections }: { dealer: DealerConfig; mc: ModelCollecti
           )}
         </section>
       ))}
+      <BrandsWeCarry dealer={dealer} models={shown.flatMap((s) => s.models)} />
+      <ServiceBoxes dealer={dealer} />
+      <Locations dealer={dealer} />
+      {inventory && <InventorySlider dealer={dealer} {...inventory} />}
     </div>
   );
 }

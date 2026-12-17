@@ -28,22 +28,22 @@ const stryker: DealerConfig = {
   lots: [
     {
       id: "piedmont-al", aliases: ["Alabama", "Piedmont, AL"], name: "Piedmont, Alabama", city: "Piedmont", state: "AL",
-      address: "4971 AL-21, Piedmont, AL 36272", phone: "(602) 641-8777", collection: "alabama",
+      address: "4971 AL-21, Piedmont, AL 36272", phone: "(602) 641-8777", collection: "alabama", email: "Will@StrykerTrailers.com", page: "/pages/alabama",
       hours: { weekdays: "7 am to 4 pm Central", weekend: "Appointment Only" },
     },
     {
       id: "princeton-tx", aliases: ["Distribution Center", "Princeton, TX"], name: "Distribution Center", city: "Princeton", state: "TX",
-      phone: "(602) 641-8777", collection: "princeton-tx",
+      phone: "(602) 641-8777", collection: "princeton-tx", email: "Dean@strykertrailers.com", page: "/collections/princeton-tx",
       hours: { weekdays: "Weekdays 9 AM–5:30 PM", weekend: "Saturday 9 AM–1 PM" },
     },
     {
       id: "ocala-fl", aliases: ["Ocala, FL", "Florida"], name: "Ocala, Florida", city: "Ocala", state: "FL",
-      address: "5455 N US Hwy 441 Unit A, Ocala, FL 34475", phone: "(352) 559-8997", collection: "florida",
+      address: "5455 N US Hwy 441 Unit A, Ocala, FL 34475", phone: "(352) 559-8997", collection: "florida", email: "Riley@StrykerTrailers.com", page: "/pages/florida",
       hours: { weekdays: "8 am to 5 pm Eastern", weekend: "Appointment Only" },
     },
     {
       id: "eloy-az", aliases: ["Eloy, AZ", "Arizona"], name: "Eloy, Arizona", city: "Eloy", state: "AZ",
-      address: "226 S Sunshine Blvd, Eloy, AZ 85131", phone: "(602) 641-8777", collection: "arizona",
+      address: "226 S Sunshine Blvd, Eloy, AZ 85131", phone: "(602) 641-8777", collection: "arizona", email: "Kellen@strykertrailers.com", page: "/pages/arizona-trailers",
       hours: { weekdays: "Weekdays: 8:30 AM - 5:00 PM", weekend: "Sat: 9 AM - 1 PM | Sun: Closed" },
     },
   ],
@@ -155,6 +155,42 @@ const stryker: DealerConfig = {
   collections,
   facets,
   modelFacets,
+  // Live metaobjects `brands_with_image` (logo and brand page).
+  brands: [
+    { name: "Ascend", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/ascend-logo.svg?v=1746723621", width: 579, height: 432 }, href: "/pages/ascend" },
+    { name: "Buckeye", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/idg_QDcnhC_logos.png?v=1746723706", width: 2118, height: 691 }, href: "/pages/buckeye" },
+    { name: "Horizon", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/horizon_logo_dark.png?v=1737562440", width: 1920, height: 448 }, href: "/pages/horizon-trailers" },
+    { name: "Lamar", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/logo-lamar.png?v=1737563138", width: 3186, height: 394 }, href: "/pages/lamar-trailers" },
+    { name: "RawMaxx", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/idEVjtZhPb_logos.svg?v=1746722611", width: 280, height: 49 }, href: "/pages/rawmaxx" },
+    { name: "Stryker", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/stryker-logo_alt_2x_4d3a87a4-1519-4f43-8963-8227e5d10ce8.png?v=1704798828", width: 286, height: 50 }, href: "/pages/stryker" },
+    { name: "Qualitec", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Qualitec.png?v=1737563138", width: 600, height: 300 }, href: "/pages/qualitec" },
+    { name: "HD Trailers", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/hd_trailers.png?v=1746723907", width: 1244, height: 502 }, href: "/pages/hd-trailers" },
+    { name: "Rock Solid Cargo", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/logo_42f630c3-282a-4619-8d7b-2a9173854ce6.png?v=1737562440", width: 979, height: 446 }, href: "/pages/rock-solid-cargo" },
+    { name: "Sundowner", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/idodSbH3e4_logos.png?v=1746723810", width: 1000, height: 567 }, href: "/pages/sundowner" },
+    { name: "Dura-Haul", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/DuraHaul-logo-red-1024x287.png?v=1746724041", width: 1024, height: 287 }, href: "/pages/dura-haul" },
+  ],
+  // Live template `collection.bold-grid`: brand block, `multibox-with-image`, `collection-location-listing`.
+  hubBlocks: {
+    brandsHeading: "Brands We Carry",
+    brandsText: "We proudly offer trailers from top manufacturers. Check out the brands we carry at Stryker Trailers!",
+    serviceBoxes: [
+      {
+        title: "Delivery Available", image: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Trailer-delivery-available.jpg?v=1713467099", width: 800, height: 600 },
+        text: "If your schedule is demanding, we are happy to provide you with a quote on delivering your new trailer to your door!",
+      },
+      {
+        title: "Get Financed Today!", image: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/financing-options.jpg?v=1713467099", width: 800, height: 600 },
+        text: "Checkout our financing options available to increase your buying power today!",
+        button: { label: "GET PRE-APPROVED", href: "/pages/financing" },
+      },
+      {
+        title: "Customer Service", image: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/Customer-service-guy.jpg?v=1713467100", width: 800, height: 600 },
+        phone: "(602) 641-8777", button: { label: "CONTACT US", href: "/pages/contact" },
+      },
+    ],
+    locationsHeading: "Locations",
+    locationsMap: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/stryker-locations-map-2026-10.png?v=1794483532", width: 1140, height: 914, alt: "Map of Stryker Dealership Group locations" },
+  },
   unitsPerPage: 12,
   financing: undefined, // monthly payment comes per unit from PRO (desc_finance), not computed here
   // Same form host and variant as live (snippets/new-glance-inventory.liquid); `source` marks leads from this site.
