@@ -11,6 +11,7 @@ Planning doc: "Replacing Shopify: what strykertrailers.com uses it for" (https:/
 - Stack: Next.js (App Router, TypeScript). Every page reads through one data layer: sample JSON files in `data/sample/` now, the PRO read API later.
 - Plan for several dealers from the start: one codebase, with each dealer's settings (domain, branding, locations, lead routing).
 - Keep every current URL: `/products/{handle}`, `/collections/{handle}`, `/pages/{handle}`, `/policies/{handle}`, plus the 11,736 existing redirects.
+- Product URLs keep Shopify's current handles, even where the handle is a stock number (`/products/sp101794`). The handle is only a URL: code identifies units by VIN last-6 (owner, 17 December 2026).
 
 ## First build: page types
 
