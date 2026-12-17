@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { BrandPage, type BrandSection } from "@/components/pages/BrandPage";
 import { LocationPage } from "@/components/pages/LocationPage";
 import { LocationsPage } from "@/components/pages/LocationsPage";
@@ -44,6 +44,8 @@ async function load(props: Props) {
   const dealer = await getDealer();
   const page = await getPage(dealer, (await props.params).handle);
   if (!page) notFound();
+  // Location pages for lots not in the live Locations list redirect there (owner, 17 December 2026).
+  if (page.kind === "location" && !page.location.active) permanentRedirect("/pages/locations");
   return { dealer, page };
 }
 

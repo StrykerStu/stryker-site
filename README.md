@@ -127,6 +127,9 @@ Shopify does). Done so far:
   with the lender logos; the lot's reviews; Visit Us Today (address with Google / Apple Maps links, phone, email, hours,
   social links, Google map); and the careers band. Per-lot data comes from the `locations_details` metaobject the page
   points to; the shared blocks are `dealer.locationPage`. Each page carries `AutoDealer` JSON-LD.
+  Only the four lots in the live Locations list have a page; the other location pages (Michigan, San Antonio,
+  Powderly, North Carolina, Ohio, Kansas City, Vienna, Seminole, Springdale) redirect (308) to `/pages/locations`
+  (owner, 17 December 2026).
 - **Locations** (`/pages/locations`): the four lots in the live list (Alabama, Florida, Distribution Center, Eloy) and
   the Accounting / Title office, beside the locations map.
 - **Brand pages** (live `page.brand-landing-page`): for each model grid in the "Trailer Info" menu, the brand's models
