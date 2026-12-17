@@ -276,6 +276,18 @@ const stryker: DealerConfig = {
     title: "Get Pricing — Quick Quote",
     refParam: "shopify_product_id",
   },
+  // templates/product.inventory-rolloff.json (main section inv_* / bp_* settings); the extension is the live
+  // "roll-off-bin-extension-2ft" product (public price).
+  rollOff: {
+    heading: "Build your roll off package",
+    subheading: "This trailer is a real unit on our lot or on order. Add the matching bins at the same location, and your package goes with your quote.",
+    binCategory: "Roll Off Bin",
+    maxBins: 4,
+    brandRules: { Ascend: ["Ascend"], Horizon: ["Horizon", "Ascend"], "Dura-Haul": ["Dura-Haul"] },
+    brandLabels: { Ascend: "Stryker" },
+    defaultUpgrade: { text: "Includes tarp kit", brands: ["Ascend", "Horizon"] },
+    extension: { brands: ["Ascend"], title: "2' Roll Off Bin Extension", sku: "RO-EXT-2FT", price: 999, compareAtPrice: 1299 },
+  },
   productPage: {
     // templates/product.new-glance-inventory.json → product_form_block, glance_block
     labels: {

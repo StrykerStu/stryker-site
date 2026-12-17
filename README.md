@@ -186,8 +186,14 @@ live store were made site-relative in the export.
   whole collection (temporary redirect) rather than an empty page. The live menu's Roll Off Packages link
   (`/collections/roll-off-packages/Roll-off-Trailer-Packages`) is one: no product on Shopify has that tag, so the
   live link shows an empty list today.
-- Not built yet: the bins step's "Same as trailer" color swatch, and the inventory roll off page (`inventory-rolloff`
-  template: a unit plus bins and extensions).
+- Inventory roll off page (`src/components/build/InvPackage.tsx`, units on the live `inventory-rolloff` template:
+  base trailers and bundles): the unit is the base trailer; pick bins from the same location (1 to 4), matched by
+  the dealer's brand rules (Stryker trailers take Stryker bins, Horizon takes Horizon or Stryker, Dura-Haul takes
+  Dura-Haul), same length, and no 6′ walls under 8K axles. A 16′ Stryker trailer also lists 14′ bins with a 2′
+  extension added per bin. Identical bins are grouped with a count; "In stock only" filters On Order bins. A bundle
+  (e.g. B-1010) opens with its bins picked and its bundle price while those bins stay picked. The rules live in the
+  dealer config (`rollOff`) and `src/lib/rolloff.ts`.
+- Not built yet: the bins step's "Same as trailer" color swatch.
 
 ## Out of scope for now (owner, 17 December 2026)
 
@@ -203,7 +209,7 @@ live store were made site-relative in the export.
 - Listing grid/list switch and the collection banner images (`custom.desktop_banner` / `mobile_banner`).
 - Payload hubs (payload collections not exported); the "Chat Now!" link (no chat widget
   yet); hub banner images (`custom.desktop_banner` / `mobile_banner`).
-- The inventory roll off page (`inventory-rolloff`: a unit plus bins and extensions), the model page's featured
+- The model page's featured
   video, and the options table under Product Details.
 - `/pages/truck` (truck accessories, out of scope) and the `/blogs/news` footer link.
 - Redirects and the PRO export.

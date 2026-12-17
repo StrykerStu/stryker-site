@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
+import { InvPackage } from "@/components/build/InvPackage";
 import { Gallery } from "@/components/Gallery";
 import { LeadForm } from "@/components/LeadForm";
 import { UnitCard } from "@/components/UnitCard";
@@ -13,6 +14,7 @@ import { getDealer } from "@/lib/dealers/current";
 import type { DealerConfig } from "@/lib/dealers/types";
 import { money, telHref } from "@/lib/format";
 import { sanitizeHtml } from "@/lib/html";
+import { rollOffPackage } from "@/lib/rolloff";
 
 type Props = { params: Promise<{ handle: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> };
 
@@ -140,7 +142,9 @@ export default async function ProductPage({ params, searchParams }: Props) {
   const showSavings = unit.compareAtPrice != null && unit.compareAtPrice > unit.price;
   const formSrc = `${dealer.leadForm.src}${unit.leadFormRef ? `&${dealer.leadForm.refParam}=${encodeURIComponent(unit.leadFormRef)}` : ""}`;
 
-  const related = (await getUnits(dealer))
+  const allUnits = await getUnits(dealer);
+  const pkg = unit.template === "inventory-rolloff" && dealer.rollOff ? rollOffPackage(dealer.rollOff, unit, allUnits) : null;
+  const related = allUnits
     .filter((u) => u.handle !== unit.handle)
     .sort((a, b) => Number(b.category === unit.category) - Number(a.category === unit.category))
     .slice(0, 3);
@@ -170,6 +174,41 @@ export default async function ProductPage({ params, searchParams }: Props) {
     </div>
   );
 
+  const details = (
+    <>
+      {unit.specs && unit.specs.length > 0 && (
+        <dl className="pdp-specs">
+          {unit.specs.map((s) => (
+            <div key={s.label} className="pdp-spec">
+              <dt>{s.label}</dt>
+              <dd>{s.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+
+      {unit.upgrades && (
+        <section className="pdp-upgrades">
+          <h2>{labels.upgrades}</h2>
+          <div className="pdp-upgrades__list">
+            <span className="pdp-pill">{unit.upgrades}</span>
+          </div>
+        </section>
+      )}
+
+      {pqr && <Pqr pqr={pqr} />}
+    </>
+  );
+
+  const statusLineView = (
+    <p className="pdp-status">
+      <span className={`pdp-status__dot pdp-status__dot--${status.tone}`} aria-hidden="true" />
+      <span className={`pdp-status__text pdp-status__text--${status.tone}`}>{status.text}</span>{" "}
+      <strong>{lot?.name ?? unit.location}</strong>
+      {etaText && <small className="pdp-status__eta">: ETA {etaText}</small>}
+    </p>
+  );
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(dealer, unit)) }} />
@@ -187,14 +226,22 @@ export default async function ProductPage({ params, searchParams }: Props) {
 
         <Gallery images={unit.images} title={unit.title} />
 
+        {pkg && dealer.rollOff ? (
+          <>
+            {statusLineView}
+            <InvPackage
+              data={pkg}
+              heading={dealer.rollOff.heading}
+              subheading={dealer.rollOff.subheading}
+              form={{ src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title }}
+              disclaimer={labels.packageNote}
+              after={<div className="ipk-details">{details}</div>}
+            />
+          </>
+        ) : (
         <div className="pdp__grid">
           <div className="pdp__info">
-            <p className="pdp-status">
-              <span className={`pdp-status__dot pdp-status__dot--${status.tone}`} aria-hidden="true" />
-              <span className={`pdp-status__text pdp-status__text--${status.tone}`}>{status.text}</span>{" "}
-              <strong>{lot?.name ?? unit.location}</strong>
-              {etaText && <small className="pdp-status__eta">: ETA {etaText}</small>}
-            </p>
+            {statusLineView}
 
             {(unit.stockNumber || unit.vin) && (
               <div className="pdp-pills">
@@ -206,27 +253,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
             {/* On phones the price card sits here, above the specs, as on live. */}
             <div className="pdp__price-mobile">{priceCard}</div>
 
-            {unit.specs && unit.specs.length > 0 && (
-              <dl className="pdp-specs">
-                {unit.specs.map((s) => (
-                  <div key={s.label} className="pdp-spec">
-                    <dt>{s.label}</dt>
-                    <dd>{s.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            )}
-
-            {unit.upgrades && (
-              <section className="pdp-upgrades">
-                <h2>{labels.upgrades}</h2>
-                <div className="pdp-upgrades__list">
-                  <span className="pdp-pill">{unit.upgrades}</span>
-                </div>
-              </section>
-            )}
-
-            {pqr && <Pqr pqr={pqr} />}
+            {details}
           </div>
 
           <aside className="pdp__aside">
@@ -243,6 +270,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
             </div>
           </aside>
         </div>
+        )}
 
         {unit.description && (
           <section className="pdp-description">

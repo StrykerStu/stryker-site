@@ -7,6 +7,9 @@ Stand-in for the StrykerPRO read API. Pages never read these files directly: the
 upgrades, On Order, roll off package); the other 46 are the most recently updated published units, with three photos
 each. The VIN is the variant SKU when it is a valid 17-character VIN. Specs and card glances follow the live
 template's key order. `tags` are the trailer-type tags the collections match on.
+The 138 active roll off units (86 bins, 42 base trailers, 10 bundles) were added from the roll off exporter, bringing
+the file to 184 units. They carry `template` (`inventory-rolloff`) and, for bundles, `bundle` (base trailer title and
+price, and the bin handles in the bundle). Bins have no VIN; their handle is the ID.
 The PRO export replaces this file.
 
 `stryker/models.json`: the 65 active model products (tag `build-a-trailer`) copied read-only from Shopify on

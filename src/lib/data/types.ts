@@ -78,6 +78,13 @@ export interface Unit {
    */
   leadFormRef?: string;
   images: UnitImage[];
+  /** Live page template; "inventory-rolloff" opens the roll off package builder (this unit plus bins). */
+  template?: string;
+  /**
+   * A package listed as one product (Shopify `custom.stryker_bundle_*`): the base trailer's own title and price,
+   * and the handles of the bins it is built with. While every one of them is picked, the package sells at `price`.
+   */
+  bundle?: { trailerTitle: string; trailerPrice: number; bins: string[] };
 }
 
 /** Field whitelist for exporters: copy only these keys from PRO/Shopify records. */
@@ -86,7 +93,7 @@ export const PUBLIC_UNIT_FIELDS = [
   "tags", "pullType", "axles", "axleCapacity", "rampType", "listedAt",
   "condition", "status", "arrivingSoon", "arrivalDate", "location", "price", "compareAtPrice", "closeout",
   "badge", "monthlyPayment", "lengthFt", "glances", "specs", "description", "inventoryCollection",
-  "leadFormRef", "images",
+  "leadFormRef", "images", "template", "bundle",
 ] as const satisfies readonly (keyof Unit)[];
 
 export function pickPublicUnitFields(record: Record<string, unknown>): Partial<Unit> {

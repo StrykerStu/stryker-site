@@ -845,3 +845,35 @@ img.review__avatar { object-fit: cover; }
 .bp-standard__part + .bp-standard__part { margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid rgba(var(--color-foreground), 0.12); }
 .bp-standard__part-title { margin: 1rem 0 0; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; font-size: 1.2rem; }
 .bp-summary__note { margin: 1.2rem 0 0; font-size: 1.2rem; color: rgba(var(--color-foreground), 0.65); }
+
+/* Inventory roll off package (template inventory-rolloff) */
+.ipk-trailer { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.ipk-trailer img { width: 100%; height: auto; border-radius: 6px; display: block; }
+.ipk-trailer strong { font-size: 1.6rem; }
+.ipk-meta { margin: 0.4rem 0 0; font-size: 1.4rem; color: rgba(var(--color-foreground), 0.75); }
+.ipk-toggle { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 1.4rem; cursor: pointer; }
+.ipk-bins { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.8rem; }
+.ipk-bin { display: grid; grid-template-columns: 7.2rem minmax(0, 1fr) auto; grid-template-areas: "ph text price" "ph text qty"; gap: 0.4rem 1.2rem; align-items: center; padding: 1rem 1.2rem; border: 1px solid rgba(var(--color-foreground), 0.15); border-radius: 6px; background: #fff; }
+.ipk-bin.is-on { border: 2px solid rgb(var(--color-base-accent-1)); padding: 0.9rem 1.1rem; background: rgba(var(--color-base-accent-1), 0.04); }
+.ipk-bin > img, .ipk-bin__ph { grid-area: ph; width: 7.2rem; height: 5.4rem; object-fit: cover; border-radius: 4px; background: rgba(var(--color-foreground), 0.06); display: block; }
+.ipk-bin__text { grid-area: text; display: flex; flex-direction: column; gap: 0.2rem; font-size: 1.4rem; min-width: 0; }
+.ipk-bin__text strong { font-size: 1.5rem; }
+.ipk-bin__up { font-size: 1.2rem; color: rgba(var(--color-foreground), 0.75); }
+.ipk-bin__status { font-size: 1.2rem; color: rgba(var(--color-foreground), 0.7); }
+.ipk-bin__status.is-in { color: #1a7f37; font-weight: 600; }
+.ipk-bin__price { grid-area: price; text-align: right; font-weight: 700; font-size: 1.5rem; }
+.ipk-bin__price s { display: block; font-weight: 400; font-size: 1.2rem; color: rgba(var(--color-foreground), 0.6); }
+.ipk-qty { grid-area: qty; display: inline-flex; align-items: center; justify-self: end; border: 1px solid rgba(var(--color-foreground), 0.25); border-radius: 999px; overflow: hidden; }
+.ipk-qty button { width: 3.6rem; height: 3.6rem; border: 0; background: #fff; font: inherit; font-size: 1.8rem; cursor: pointer; color: inherit; }
+.ipk-qty button:disabled { opacity: 0.35; cursor: not-allowed; }
+.ipk-qty output { min-width: 2.4rem; text-align: center; font-weight: 700; font-size: 1.5rem; }
+.ipk-sub { display: block; font-size: 1.2rem; color: rgba(var(--color-foreground), 0.65); }
+.ipk-details { display: flex; flex-direction: column; gap: 2rem; }
+@media (max-width: 480px) {
+  .ipk-trailer { grid-template-columns: 10rem minmax(0, 1fr); }
+  .ipk-bin { grid-template-columns: 6rem minmax(0, 1fr); grid-template-areas: "ph text" "price qty"; }
+  .ipk-bin > img, .ipk-bin__ph { width: 6rem; height: 4.5rem; }
+  .ipk-bin__price { text-align: left; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.6rem; }
+  .ipk-bin__price s, .ipk-bin__price small { display: inline; white-space: nowrap; }
+}
+.ipk-bin__price small { display: block; font-weight: 400; font-size: 1.2rem; color: rgba(var(--color-foreground), 0.65); }

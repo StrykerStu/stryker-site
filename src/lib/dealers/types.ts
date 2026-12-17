@@ -216,6 +216,25 @@ export interface DealerConfig {
    */
   leadForm: { src: string; origin: string; title: string; refParam: string };
   productPage: ProductPageConfig;
+  /** Roll off package builder on inventory base trailers (live `inventory-rolloff` template). */
+  rollOff?: RollOffConfig;
   /** Set while values are placeholders, so the site can say so in dev. */
   placeholder?: string;
+}
+
+/** Settings of the live `inventory-rolloff` template (main-product-line-specs, layout "inv_package"). */
+export interface RollOffConfig {
+  heading: string;
+  subheading: string;
+  /** Category of bin units (the live bin collection). */
+  binCategory: string;
+  maxBins: number;
+  /** Trailer brand → bin brands that fit it. A brand with no rule takes bins of its own brand. */
+  brandRules: Record<string, string[]>;
+  /** Shown brand names, e.g. Stryker units are recorded as "Ascend". */
+  brandLabels?: Record<string, string>;
+  /** Text for bins of these brands that list no upgrades. */
+  defaultUpgrade?: { text: string; brands: string[] };
+  /** 14′ bins ride a 16′ trailer of these brands on a 2′ extension, priced each. */
+  extension?: { brands: string[]; title: string; sku: string; price: number; compareAtPrice?: number };
 }
