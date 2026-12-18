@@ -9,13 +9,12 @@ data layer (`src/lib/data`); pages don't change. The sample files in `data/sampl
 ## The short version
 
 PRO already builds a storefront row for every unit: its Shopify catalog feed (catalog source `stryker`). That row has
-the handle, title, body HTML, tags, template suffix, prices and every `custom.*` metafield the theme reads. Almost
+the handle, title, body HTML, tags, template suffix, prices and every `custom.*` metafield the theme reads (all but the model content blocks; see below). Almost
 every unit field below comes straight from that row. So the simplest feed is: **the same rows PRO sends Shopify,
 passed through the public-field whitelist** (`PUBLIC_UNIT_FIELDS`), plus the photo list.
 
-Note: the Stryker store's catalog still comes from Trailer Ops today (`currentMode: trailer_ops`). The PRO-sourced
-preview (3 December) is signed off but expired, with 851 title/price/body differences still marked must-match. The
-feed should come from the PRO-sourced rows, not the Trailer Ops ones.
+The Stryker store's Shopify catalog already comes from PRO (owner, 18 December 2026), so the live products are a
+fair check of what the feed will hold.
 
 ## Never in the feed
 
@@ -65,13 +64,23 @@ From `bundle_get`: the bundle's `stock_number` (B-1010), `name`, `status`, `acti
 On Shopify today this is `custom.stryker_bundle_trailer_title`, `_trailer_price` and `_bins` (Shopify product ids).
 The feed should list the bins by **handle**, not Shopify id.
 
-## Models, build & price, packages
+## Models and content blocks: a separate trailer catalog
 
-PRO has manufacturers, models (`inventory_type`: Trailer / Roll Off Bin / Roll Off Package) and configurations
-(`base_id`, name, options, colors). But configurations carry pricing **inputs** (cost estimate, margin mode), not a
-public retail price, and nothing like the build & price files (lengths, axle packages, option prices, colors) or the
-model page content. Those come from Shopify today (`models.json`, `build-price/*.json`, `package-parts.json`,
-`model-collections.json`). See Gaps.
+PRO holds units, bundles, models and configurations, but not the storefront content. Today the model content
+sections (the feature and description blocks on a model page, also copied onto every matching inventory page) live
+only as content blocks in Shopify, with no other place to store or manage them. The owner plans an external
+**trailer catalog** for this (18 December 2026).
+
+So the site reads two sources through the same data layer:
+
+- **PRO feed**: units, bundles, prices, status, photos (this document).
+- **Trailer catalog**: models and their content blocks, build & price data (lengths, axle packages, options with
+  retail prices, colors), roll off package parts, and model listings. Today: `models.json`, `build-price/*.json`,
+  `package-parts.json`, `model-collections.json`, copied from Shopify.
+
+The link between them is the model: a unit's manufacturer + model (or `base_id`) picks the catalog model whose content
+blocks show on the unit page. The catalog's public export must follow the same rule as PRO: retail prices only, no
+cost. (The older `trailer-catalog` reference repo carries dealer costs and must not feed the site.)
 
 ## Gaps for PRO
 
@@ -82,8 +91,8 @@ model page content. Those come from Shopify today (`models.json`, `build-price/*
 4. **Closeout rule**: `custom.clearance` is true on 2-1256; the rule isn't in the record.
 5. **Glance groups** and **category → collection** rules are Shopify metaobjects / collection rules. Keep them in
    the site config, or move them to PRO.
-6. **Models and build & price**: retail list prices, options with retail prices, colors and page content per model.
-   Not in PRO's catalog as public data today; either PRO exports them, or they stay as site data.
+6. **Models, content blocks and build & price**: owned by the planned trailer catalog, not PRO (see above). The
+   catalog needs a model key PRO units also carry, so a unit finds its content blocks.
 7. **Lead form key**: form host takes the Shopify product id; needs the PRO unit id.
 8. **Bundles sharing bins**: B-1021/B-1024, B-1023/B-1025 and B-1026/B-1027 list the same bins.
 9. **MCP bug**: `inventory_get` fails for any unit on a stock order with no invoice
