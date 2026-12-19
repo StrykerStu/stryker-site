@@ -3,6 +3,7 @@
  * Shows the host and the catalog's own status and message, never the key.
  */
 import { catalogUrl } from "@/lib/data/catalog";
+import themeInfo from "../../../theme.json";
 
 export const dynamic = "force-dynamic";
 
@@ -11,6 +12,7 @@ export async function GET() {
   const url = catalogUrl(raw);
   const key = process.env.CATALOG_KEY?.trim();
   const out: Record<string, unknown> = {
+    theme: `${themeInfo.version} · ${themeInfo.label}`,
     urlSet: Boolean(raw.trim()), keySet: Boolean(key),
     keyKind: key ? (key.startsWith("sb_publishable_") ? "publishable" : key.startsWith("sb_secret_") ? "SECRET - remove it" : "other") : null,
     keyLength: key?.length ?? 0,

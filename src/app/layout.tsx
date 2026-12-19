@@ -4,12 +4,14 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { getDealer } from "@/lib/dealers/current";
 import { dawnToTokens, tokensToCss } from "@/lib/theme/dawn";
 import "./globals.css";
+import themeInfo from "../../theme.json";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dealer = await getDealer();
   return {
     title: { default: dealer.name, template: `%s | ${dealer.name}` },
     icons: dealer.favicon ? [{ url: dealer.favicon }] : undefined,
+    other: { "theme-version": `${themeInfo.version} · ${themeInfo.label}` },
   };
 }
 
