@@ -10,8 +10,19 @@ import { cache } from "react";
 import type { BuildPriceFile } from "@/lib/build-price/types";
 import type { Model, ModelCard, ModelCollection, PackagePart } from "./types";
 
-const URL_ = process.env.CATALOG_URL?.replace(/\/$/, "");
-const KEY = process.env.CATALOG_KEY;
+const URL_ = catalogUrl(process.env.CATALOG_URL);
+const KEY = process.env.CATALOG_KEY?.trim();
+
+/**
+ * The catalog's base URL from CATALOG_URL, which may be a full URL, a bare host
+ * ("xyz.supabase.co") or just the project id ("xyz"). Anything after the host is dropped.
+ */
+export function catalogUrl(raw: string | undefined): string | undefined {
+  let v = raw?.trim().replace(/^["'`\s]+|["'`\s]+$/g, "");
+  if (!v) return undefined;
+  if (!/^https?:\/\//.test(v)) v = v.includes(".") ? `https://${v}` : `https://${v}.supabase.co`;
+  try { return new URL(v).origin; } catch { return undefined; }
+}
 /** Seconds a catalog read is reused before it is fetched again. */
 const REVALIDATE = 60;
 
