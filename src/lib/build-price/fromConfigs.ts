@@ -1,0 +1,121 @@
+import type { BPOption, BPStandard, BPVariant, BuildPriceFile } from "@/lib/build-price/types";
+import type { Model, ModelVariant } from "@/lib/data/types";
+
+/** The configurator section an option sits in, by its name (as the live price files group them). */
+function sectionOf(name: string): string {
+  if (/tire|axle|wheel|suspension|brake|hub/i.test(name)) return "RUNNING GEAR";
+  if (/ratchet|rail|ramp|deck|d-ring|stake|winch|strap|chain|tie/i.test(name)) return "DECK";
+  if (/light|wiring|battery|electric|solar/i.test(name)) return "ELECTRICAL AND LIGHTING";
+  if (/neck|tongue|jack|coupler|toolbox|hitch/i.test(name)) return "TONGUE";
+  if (/frame|beam|crossmember|torque/i.test(name)) return "CHASSIS";
+  if (/paint|coat|color|finish/i.test(name)) return "FINISH";
+  return "ACCESSORIES";
+}
+
+const lbs = (n: number) => `${n.toLocaleString("en-US")} lb`;
+
+/** The model's configurations (catalog configs with a Config #), or none. */
+export const configsOf = (model: Model): (ModelVariant & { configCode: string })[] =>
+  model.variants.filter((v): v is ModelVariant & { configCode: string } => !!v.configCode && v.price > 0 && v.length != null);
+
+/**
+ * The build & price input for a model built from its catalog configurations, in place of a Shopify price file.
+ * Step 1 offers each Length, then the Axle Package (axles with their tires; the Platform joins it when a model
+ * has more than one). Catalog options are Included (ticked, locked) or add-ons. Public prices only.
+ */
+export function configsFile(model: Model, palette: [string, string][]): BuildPriceFile | undefined {
+  const configs = configsOf(model);
+  if (!configs.length) return undefined;
+  const platforms = new Set(configs.map((c) => c.platform).filter(Boolean));
+  const multiPlatform = platforms.size > 1;
+
+  const variants: BPVariant[] = configs.map((c) => ({
+    sku: c.configCode,
+    length: c.length!,
+    col: 0,
+    name: c.title,
+    // "(2) 7K Axles, 14 ply tires": the axles on the card's first line, tires and payload under them.
+    axleLabel: [multiPlatform ? c.platform : "", (c.axlePackage || c.title).split(",")[0].trim()].filter(Boolean).join(" · "),
+    axleNote: [(c.axlePackage ?? "").split(",").slice(1).join(",").trim(), c.payloadLbs ? `${lbs(c.payloadLbs)} payload` : ""].filter(Boolean).join(" · ") || undefined,
+    gvwr: c.gvwrLbs ? lbs(c.gvwrLbs) : undefined,
+    axleCount: c.axleCount,
+    axleRating: c.axleRatingLbs ? c.axleRatingLbs / 1000 : undefined,
+    price: c.price,
+  }));
+
+  const options: BPOption[] = (model.options ?? []).map((o, i) => ({
+    id: "",
+    desc: o.details ? `${o.name} (${o.details})` : o.name,
+    section: sectionOf(o.name),
+    unit: o.kind === "included" ? "INCLUDED" : null,
+    col: -1,
+    price: o.kind === "included" ? 0 : (o.price ?? 0),
+    skus: o.configCodes.length ? o.configCodes : undefined,
+    oneOf: `opt${i}`,
+  }));
+
+  // "Standard features" in the build summary: each configuration's own facts (included options are added there too).
+  const standard: BPStandard[] = configs.flatMap((c): BPStandard[] => {
+    const only = configs.length > 1 ? [c.configCode] : undefined;
+    const rows: [string, string, string | undefined][] = [
+      ["DECK", "LENGTH", `${c.length}'`],
+      ["DECK", "WIDTH", c.widthIn ? `${c.widthIn}"` : undefined],
+      ["DECK", "PLATFORM", c.platform],
+      ["RUNNING GEAR", "AXLE PACKAGE", c.axlePackage],
+      ["WEIGHT RATINGS", "GVWR", c.gvwrLbs ? lbs(c.gvwrLbs) : undefined],
+      ["WEIGHT RATINGS", "PAYLOAD", c.payloadLbs ? lbs(c.payloadLbs) : undefined],
+    ];
+    return rows.filter((r): r is [string, string, string] => !!r[2]).map((r) => [r[0], r[1], r[2], only]);
+  });
+
+  return {
+    model: model.brand ?? "",
+    code: model.model ?? model.handle,
+    pull: /bumper/i.test(model.pullType ?? "") ? "BP" : "GN",
+    name: model.title,
+    title: model.title,
+    category: model.category,
+    brand: model.brand,
+    variants,
+    options,
+    standard,
+    palette,
+    variantLabel: "Axle Package",
+    priceWord: "Price",
+  };
+}
+
+const orList = (xs: string[]) => (xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} or ${xs[xs.length - 1]}`);
+const andList = (xs: string[]) => (xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
+const uniq = <T,>(xs: (T | undefined)[]) => [...new Set(xs.filter((x): x is T => x != null))];
+
+/**
+ * Product Details rows that come from the configurations, so they follow the catalog configs:
+ * LENGTH, WIDTH, AXLE OPTIONS (or AXLES), TIRES, AXLE COUNT. Other rows stay as written.
+ */
+export function withConfigSpecs(model: Model): Model {
+  const configs = configsOf(model);
+  if (!configs.length) return model;
+  const axle = (c: ModelVariant) =>
+    c.axleRatingLbs ? `${c.axleCount ? `(${c.axleCount}) ` : ""}${c.axleRatingLbs / 1000}K${/derated/i.test(c.axlePackage ?? "") ? " derated" : ""}` : undefined;
+  const short = (c: ModelVariant) => (c.axleRatingLbs ? `${c.axleRatingLbs / 1000}K` : undefined);
+  const plies = uniq(configs.map((c) => c.tirePly)).sort((a, b) => a - b);
+  const values: Record<string, string | undefined> = {
+    LENGTH: orList(uniq(configs.map((c) => c.length)).sort((a, b) => a - b).map((l) => `${l}'`)) || undefined,
+    WIDTH: orList(uniq(configs.map((c) => c.widthIn)).map((w) => `${w}"`)) || undefined,
+    "AXLE OPTIONS": orList(uniq(configs.map(axle))) || undefined,
+    "AXLE COUNT": orList(uniq(configs.map((c) => c.axleCount)).map(String)) || undefined,
+    TIRES: plies.length === 1
+      ? `${plies[0]} ply`
+      : plies.length ? plies.map((p) => `${p} ply (${andList(uniq(configs.filter((c) => c.tirePly === p).map(short)))})`).join(", ") : undefined,
+  };
+  values.AXLES = values["AXLE OPTIONS"];
+  const key = (label: string) => label.replace(/:\s*$/, "").trim().toUpperCase();
+  return {
+    ...model,
+    details: model.details.map((g) => ({
+      ...g,
+      rows: g.rows.map((r) => (values[key(r.label)] ? { ...r, value: values[key(r.label)]! } : r)),
+    })),
+  };
+}

@@ -8,6 +8,7 @@ import { UnitCard } from "@/components/UnitCard";
 import { ModelProduct, modelPriceRange } from "@/components/product/ModelProduct";
 import { Pqr } from "@/components/product/Pqr";
 import { Reviews } from "@/components/product/Reviews";
+import { configsFile, withConfigSpecs } from "@/lib/build-price/fromConfigs";
 import { findLot, getBuildPrice, getModel, getUnit, getUnits, type Model, type Unit } from "@/lib/data";
 import { inventoryCollectionFor } from "@/lib/listing";
 import { getDealer } from "@/lib/dealers/current";
@@ -30,9 +31,11 @@ async function load(handle: string) {
     if (unit.status === "Sold") permanentRedirect(`/collections/${inventoryCollectionFor(dealer, unit, findLot(dealer, unit.location)?.collection)}`);
     return { kind: "unit", dealer, unit } as const;
   }
-  const model = await getModel(dealer, key);
-  if (!model) notFound();
-  const file = model.buildPrice ? await getBuildPrice(dealer, model.buildPrice) : undefined;
+  const found = await getModel(dealer, key);
+  if (!found) notFound();
+  const model = withConfigSpecs(found);
+  // A Shopify price file when the model has one; otherwise the model's catalog configurations.
+  const file = model.buildPrice ? await getBuildPrice(dealer, model.buildPrice) : configsFile(model, dealer.productPage.buildV2.palette);
   return { kind: "model", dealer, model, file } as const;
 }
 

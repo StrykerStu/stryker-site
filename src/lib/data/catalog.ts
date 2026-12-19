@@ -46,7 +46,12 @@ interface ModelRow {
   template: string | null; inventory_collection: string | null; build_price_key: string | null; package: Model["package"] | null;
   glances: Model["glances"] | null; description: string | null; featured_video: string | null; status: string; shopify_product_id: string | null; listed_at: string | null;
   brands: { name: string; logo_url: string | null } | null;
-  model_variants: { id: string; title: string; sku: string | null; length_ft: number | null; price: number | null; compare_at_price: number | null; sort: number }[];
+  model_variants: {
+    id: string; title: string; sku: string | null; length_ft: number | null; price: number | null; compare_at_price: number | null; sort: number;
+    config_code: string | null; axle_package: string | null; platform: string | null; axle_rating_lbs: number | null; axle_count: number | null;
+    tire_ply: number | null; payload_lbs: number | null; gvwr_lbs: number | null; width_in: number | null; active: boolean | null;
+  }[];
+  model_options: { name: string; details: string | null; kind: "included" | "addon"; price: number | null; config_codes: string[] | null; sort: number }[];
   model_images: { url: string; width: number | null; height: number | null; alt: string | null; sort: number }[];
   model_spec_groups: { title: string; is_options: boolean; rows: { label: string; value: string }[]; sort: number }[];
   model_feature_items: { sort: number; features: FeatureRow | null }[];
@@ -56,12 +61,15 @@ interface GroupRow { label: string; model_codes: string[] | null; video_url: str
 const MODEL_SELECT = [
   "handle,title,model_code,category,pull_type,template,inventory_collection,build_price_key,package,glances,description,featured_video,status,shopify_product_id,listed_at",
   "brands(name,logo_url)",
-  "model_variants(id,title,sku,length_ft,price,compare_at_price,sort)",
+  // Public fields only (never cost): price is the selling price.
+  "model_variants(id,title,sku,length_ft,price,compare_at_price,sort,config_code,axle_package,platform,axle_rating_lbs,axle_count,tire_ply,payload_lbs,gvwr_lbs,width_in,active)",
+  "model_options(name,details,kind,price,config_codes,sort)",
   "model_images(url,width,height,alt,sort)",
   "model_spec_groups(title,is_options,rows,sort)",
   "model_feature_items(sort,features(title,description,media_url,media_type,media_width,media_height,media_alt))",
 ].join(",");
 
+const num = (n: number | string | null) => (n == null ? undefined : Number(n));
 const bySort = <T extends { sort: number }>(a: T, b: T) => a.sort - b.sort;
 
 function toCard(f: FeatureRow): ModelCard {
@@ -99,8 +107,14 @@ function toModel(m: ModelRow, groups: GroupRow[]): Model {
     listedAt: m.listed_at ?? undefined,
     glances: m.glances ?? [],
     description: m.description ?? undefined,
-    variants: [...m.model_variants].sort(bySort).map((v) => ({
+    variants: [...m.model_variants].filter((v) => v.active !== false).sort(bySort).map((v) => ({
       id: v.id, title: v.title, sku: v.sku ?? undefined, length: v.length_ft == null ? undefined : Number(v.length_ft), price: Number(v.price ?? 0),
+      configCode: v.config_code ?? undefined, axlePackage: v.axle_package ?? undefined, platform: v.platform ?? undefined,
+      axleRatingLbs: num(v.axle_rating_lbs), axleCount: num(v.axle_count), tirePly: num(v.tire_ply),
+      payloadLbs: num(v.payload_lbs), gvwrLbs: num(v.gvwr_lbs), widthIn: num(v.width_in),
+    })),
+    options: [...(m.model_options ?? [])].sort(bySort).map((o) => ({
+      name: o.name, details: o.details ?? undefined, kind: o.kind, price: o.price == null ? undefined : Number(o.price), configCodes: o.config_codes ?? [],
     })),
     details: [...m.model_spec_groups].sort(bySort).map((g) => ({ title: g.title, options: g.is_options, rows: g.rows ?? [] })),
     images: [...m.model_images].sort(bySort).map((i) => ({ url: i.url, width: i.width ?? 1200, height: i.height ?? 900, alt: i.alt ?? undefined })),

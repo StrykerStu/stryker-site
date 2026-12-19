@@ -119,6 +119,8 @@ export interface ProductPageConfig {
     includedHeading: string; includedNote: string; optionsHeading: string;
     summaryEyebrow: string; pickColor: string; standardFeatures: string; optionsAdded: string; noneYet: string; addInStep: string;
     finePrint: string; formReady: string; barButton: string;
+    /** Powder coat swatches [name, hex] for models built from catalog configurations (the live price files' palette). */
+    palette: [string, string][];
   };
 }
 

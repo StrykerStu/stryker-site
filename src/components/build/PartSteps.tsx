@@ -105,7 +105,7 @@ export function PartSteps({
                   onClick={() => update((P, s) => pickLength(P, s, l.length))}>
                   <span className="bp-card__title">{l.length}′</span>
                   {l.axleLabel && <span className="bp-card__sub">{l.axleLabel}</span>}
-                  <span className="bp-card__price">{l.from ? `${l.fromWord ? "From " : ""}${usd(l.from)}` : "Price on quote"}</span>
+                  <span className="bp-card__price">{l.from ? `${l.fromWord ? "from " : ""}${usd(l.from)}` : "Price on quote"}</span>
                 </button>
               ))}
             </div>

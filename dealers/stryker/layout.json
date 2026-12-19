@@ -230,7 +230,8 @@
     "specOptionsRadius": 8,
     "_buildV2": "Models (by handle) that use the v2 configurator inside this page shell: configurator beside a sticky summary and quote card, then the gray band with Featured Video. Other build models keep the older layout.",
     "buildV2": [
-      "hotshot107-non-cdl"
+      "hotshot107-non-cdl",
+      "stryker-single-wheel-deckover-trailer"
     ],
     "buildStickyTop": 110,
     "buildCardRadius": 12,

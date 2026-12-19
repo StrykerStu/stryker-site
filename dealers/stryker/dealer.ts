@@ -356,6 +356,10 @@ const stryker: DealerConfig = {
       finePrint: "Price before delivery, tax, tag and registration. Delivery available, just ask in your quote.",
       formReady: "Your build is attached. Fill in your details and send.",
       barButton: "Get my quote",
+      palette: [
+        ["Black", "#000000"], ["Gray", "#808080"], ["White", "#ffffff"], ["Light Grey", "#d3d3d3"], ["Red", "#e20000"],
+        ["Blue", "#1d1dbb"], ["Lime Green", "#32cd32"], ["Green", "#008000"], ["Orange", "#ff5414"],
+      ],
     },
     // carousel-review section on the same template
     reviews: {

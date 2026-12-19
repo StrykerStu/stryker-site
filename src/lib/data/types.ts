@@ -114,6 +114,27 @@ export interface ModelVariant {
   length?: number;
   /** Retail list price in dollars. */
   price: number;
+  /** Configuration fields (catalog configs, from PRO): the model page builds its choices from these. */
+  configCode?: string;
+  /** As shown, with tires, e.g. "(2) 7K Axles, 14 ply tires". */
+  axlePackage?: string;
+  platform?: string;
+  axleRatingLbs?: number;
+  axleCount?: number;
+  tirePly?: number;
+  payloadLbs?: number;
+  gvwrLbs?: number;
+  widthIn?: number;
+}
+
+/** An option on a model: "included" comes with the build (ticked, locked); "addon" is optional at its price. */
+export interface ModelOption {
+  name: string;
+  details?: string;
+  kind: "included" | "addon";
+  price?: number;
+  /** Config codes it applies to; empty = all. */
+  configCodes: string[];
 }
 
 export interface SpecGroup {
@@ -144,6 +165,8 @@ export interface Model {
   /** Card specs in display order ("Pull type", "GVWR", "Trailer Type", "Length", "Payload", "Axles", "Axle Capacity", "Height"). */
   glances?: { label: string; value: string }[];
   variants: ModelVariant[];
+  /** Options (catalog), for models built from configurations. */
+  options?: ModelOption[];
   details: SpecGroup[];
   images: UnitImage[];
   seo?: { title?: string; description?: string };
@@ -190,7 +213,7 @@ export interface PackagePart {
 export const PUBLIC_MODEL_FIELDS = [
   "handle", "title", "brand", "model", "category", "pullType", "inventoryCollection", "leadFormRef",
   "buildPrice", "template", "listedAt", "glances", "variants", "details", "images", "seo", "package",
-  "cards", "video", "brandLogo", "description",
+  "cards", "video", "brandLogo", "description", "options",
 ] as const satisfies readonly (keyof Model)[];
 
 /**

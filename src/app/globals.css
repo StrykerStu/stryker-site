@@ -626,6 +626,7 @@ a.pagination__item:hover { background: rgba(var(--color-foreground), 0.06); }
 .bp--v2 .bp-card__title { font-size: 1.7rem; font-weight: 700; line-height: 1.2; }
 .bp--v2 .bp-card__price { line-height: 1.5; }
 .bp--v2 .bp-card__sub { font-size: 1.25rem; line-height: 1.3; color: var(--bp-ink-2); }
+.bp--v2 .bp-sub { margin: 20px 0 10px; font-size: 1.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--bp-muted); }
 .bp--v2 .bp-card__price { font-size: 1.35rem; font-weight: 400; color: var(--bp-muted); }
 .bp--v2 .bp-swatches { display: flex; flex-wrap: wrap; gap: 6px 4px; }
 .bp--v2 .bp-swatch, .bp--v2 .bp-swatch.is-on { display: grid; justify-items: center; gap: 6px; width: 76px; padding: 4px; border: 0; background: none; font-size: 1.2rem; line-height: 1.2; text-align: center; color: var(--bp-ink-2); }

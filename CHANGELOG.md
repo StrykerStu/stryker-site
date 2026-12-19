@@ -4,6 +4,18 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.7 · Single Wheel Deckover: built from catalog configs (2026-12-19)
+/products/stryker-single-wheel-deckover-trailer now uses the v2 configurator (added to layout.json `productPage.buildV2`),
+built from the model's catalog **configurations** (PRO configs: Config #, Length, Axle Package, Platform, payload,
+public price) and **options** (Included or Add-on), not a Shopify price file. Models with a price file are unchanged.
+- Step 1: Length, then "Axle Package for 40′": axles on the card, tires and payload under them ("14 ply tires · 7,000 lb
+  payload"). Platform joins the Axle Package choice when a model has more than one.
+- Step 3 "Included": the catalog's included options, ticked and locked, grouped by area as on the live page.
+- Standard features in "Your build" come from the picked config (length, width, platform, axle package, GVWR, payload).
+- Product Details rows LENGTH, WIDTH, AXLE OPTIONS, TIRES and AXLE COUNT are generated from the configs.
+- Swatches: the live price files' 9 powder coat colors (dealer.ts `buildV2.palette`).
+- ?variant= takes a SKU or a Config #. Axle sub-label styled as on the live page (12px caps, muted); "from $16,995".
+
 ## 1.6 · Header menus close like Shopify (2026-12-19)
 - A header dropdown (Trailer Info, Trailer Inventory, …) now closes when you click anywhere else on the page, pick a link
   in it, press Escape, or open another dropdown, and after the page changes. The mobile menu closes the same way.

@@ -37,7 +37,10 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
     : await getModelUnits(dealer, model);
   const range = modelPriceRange(model);
   const formSrc = `${dealer.leadForm.src}${model.leadFormRef ? `&${dealer.leadForm.refParam}=${encodeURIComponent(model.leadFormRef)}` : ""}`;
-  const initialSku = model.variants.find((v) => v.sku && v.sku.toLowerCase() === variant?.toLowerCase())?.sku;
+  // ?variant= may name a SKU or a Config #; the configurator keys variants by Config # when built from configurations.
+  const want = variant?.toLowerCase();
+  const picked = want ? model.variants.find((v) => v.sku?.toLowerCase() === want || v.configCode?.toLowerCase() === want) : undefined;
+  const initialSku = picked && (file?.variants.some((x) => x.sku === picked.configCode) ? picked.configCode : picked.sku);
   const pkg = model.package ? await getPackage(dealer, model.package) : undefined;
   const quoteForm = { src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title };
   const specs = model.details.filter((g) => !g.options);
