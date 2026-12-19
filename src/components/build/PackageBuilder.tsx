@@ -122,7 +122,7 @@ export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, bi
   const tSave = msrp(tv) - tv.price;
 
   return (
-    <div className="bp bpk">
+    <div className="bp bp--v2 bpk">
       <div className="bp__main">
         <div className="bpk__intro">
           <h2 className="bp__heading">{heading}</h2>
