@@ -4,7 +4,7 @@ import type { Model, ModelVariant } from "@/lib/data/types";
 /** The configurator section an option sits in, by its name (as the live price files group them). */
 function sectionOf(name: string): string {
   if (/tire|axle|wheel|suspension|brake|hub/i.test(name)) return "RUNNING GEAR";
-  if (/ratchet|rail|ramp|deck|d-ring|stake|winch|strap|chain|tie/i.test(name)) return "DECK";
+  if (/extension|ratchet|rail|ramp|deck|d-ring|stake|winch|strap|chain|tie/i.test(name)) return "DECK";
   if (/light|wiring|battery|electric|solar/i.test(name)) return "ELECTRICAL AND LIGHTING";
   if (/neck|tongue|jack|coupler|toolbox|hitch/i.test(name)) return "TONGUE";
   if (/frame|beam|crossmember|torque/i.test(name)) return "CHASSIS";
@@ -43,11 +43,14 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     price: c.price,
   }));
 
+  // An add-on with no price is priced on the quote ("Quote for price"), as the live files' QUOTE options.
+  const quote = (o: { kind: string; price?: number }) => o.kind !== "included" && !o.price;
   const options: BPOption[] = (model.options ?? []).map((o, i) => ({
     id: "",
     desc: o.details ? `${o.name} (${o.details})` : o.name,
     section: sectionOf(o.name),
-    unit: o.kind === "included" ? "INCLUDED" : null,
+    unit: o.kind === "included" ? "INCLUDED" : quote(o) ? "QUOTE" : null,
+    ...(quote(o) && { quoteLabel: "Quote for price" }),
     col: -1,
     price: o.kind === "included" ? 0 : (o.price ?? 0),
     value: o.kind === "included" && o.price ? o.price : undefined,

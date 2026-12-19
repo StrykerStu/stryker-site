@@ -4,6 +4,16 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.13 · 50' Wedge split into Gooseneck and Fifth Wheel models (2026-12-19)
+The 50' Wedge listing held two models; each now has its own page from its catalog config (owner).
+- /products/stryker-50-wedge-car-hauler is the Stryker 50' Gooseneck Wedge 3 Car Hauler (PRO WDG50G7K, $20,995).
+- New /products/stryker-50-fifth-wheel-low-profile-wedge is the Stryker 50' Fifth Wheel Low Profile Wedge (PRO LPR5012K,
+  $22,995), listed next to it in Multi Car Haulers, Stryker Trailers and Trailer Info.
+- Old links to the fifth wheel variant (?variant= Shopify id, SKU or Config #) redirect to the new page:
+  `movedVariants` in dealers/stryker/dealer.ts.
+- Both use the v2 configurator: Winch ($1,000 value) and Spare Tire ($300 value) included; +3' front and rear deck
+  extensions as add-ons priced on the quote. A catalog add-on with no price shows "Quote for price".
+
 ## 1.12 · Full Width Mesh GN hauler from catalog (2026-12-19)
 /products/stryker-gooseneck-full-width-mesh-deck-multi-car-hauler now uses the v2 configurator from its catalog configs
 (PRO 36GNMESH8K-FULL, 40MESH8K-FULL, 44MESH7K-FULL) with Winch ($1,000 value) and Spare Tire ($300 value) included.

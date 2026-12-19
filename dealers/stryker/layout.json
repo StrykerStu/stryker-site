@@ -255,7 +255,9 @@
       "stryker-sct-container-tilt-trailer-non-cdl",
       "stryker-36-mesh-bumper-pull-two-car-trailer",
       "stryker-gooseneck-mesh-deck-multi-car-hauler",
-      "stryker-gooseneck-full-width-mesh-deck-multi-car-hauler"
+      "stryker-gooseneck-full-width-mesh-deck-multi-car-hauler",
+      "stryker-50-wedge-car-hauler",
+      "stryker-50-fifth-wheel-low-profile-wedge"
     ],
     "buildStickyTop": 110,
     "buildCardRadius": 12,

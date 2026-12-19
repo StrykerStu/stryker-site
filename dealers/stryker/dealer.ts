@@ -293,6 +293,10 @@ const stryker: DealerConfig = {
     defaultUpgrade: { text: "Includes tarp kit", brands: ["Ascend", "Horizon"] },
     extension: { brands: ["Ascend"], title: "2' Roll Off Bin Extension", sku: "RO-EXT-2FT", price: 999, compareAtPrice: 1299 },
   },
+  // The 50' Wedge listing held two models; the fifth wheel now has its own page (owner, 19 December 2026).
+  movedVariants: [
+    { from: "stryker-50-wedge-car-hauler", variants: ["54807663903009", "STR-WDG-50-5W-12K", "LPR5012K"], to: "stryker-50-fifth-wheel-low-profile-wedge" },
+  ],
   productPage: {
     // templates/product.new-glance-inventory.json → product_form_block, glance_block
     labels: {
