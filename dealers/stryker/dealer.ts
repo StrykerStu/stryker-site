@@ -313,7 +313,8 @@ const stryker: DealerConfig = {
     },
     // templates/product.product-line-specs.json: breadcrumb, quote box and banners
     lineSpecs: {
-      breadcrumb: "See more {brand} Trailers for sale",
+      // "See more <link> for sale"; the link goes to the brand's model page.
+      breadcrumb: { before: "See more", link: "{brand} Trailers", href: "/collections/{brand}-trailers", after: "for sale" },
       inventoryButton: "Shop Inventory",
       expertsHeading: "Experts Available",
       phone: "(602) 641-8777",
@@ -321,8 +322,7 @@ const stryker: DealerConfig = {
       banners: [
         {
           title: "Delivery Available",
-          // The live text stops at "to your"; finished here.
-          text: "If your schedule is demanding, we are happy to provide you with a quote on delivering your new trailer to your location.",
+          text: "If your schedule is demanding, we are happy to provide you with a quote on delivering your new trailer to your driveway.",
           icon: "/dealers/stryker/product/icon-delivery.svg",
           background: "/dealers/stryker/product/bg-delivery-truck.png",
           art: "/dealers/stryker/product/img-trailer.png",

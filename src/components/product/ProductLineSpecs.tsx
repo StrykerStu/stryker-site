@@ -25,7 +25,9 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after 
   });
   const specs = model.details.filter((g) => !g.options);
   const optionSpecs = model.details.filter((g) => g.options);
-  const crumb = content.breadcrumb.replace("{brand}", model.brand ?? dealer.name);
+  const brand = model.brand ?? dealer.name;
+  const crumb = content.breadcrumb;
+  const crumbHref = crumb.href.replace("{brand}", brand.toLowerCase().replace(/[^a-z0-9]+/g, "-"));
 
   return (
     <div className="pls">
@@ -34,7 +36,7 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after 
           <nav aria-label="Breadcrumb" className="breadcrumb pls__crumbs">
             <Link href="/" className="pls__home">Home</Link>
             <span aria-hidden="true" className="pls__home">›</span>
-            <span>{crumb}</span>
+            <span>{crumb.before} <Link href={crumbHref}>{crumb.link.replace("{brand}", brand)}</Link> {crumb.after}</span>
           </nav>
           <h1 className="pls__title">{model.title}</h1>
         </div>

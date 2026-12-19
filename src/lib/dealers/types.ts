@@ -106,9 +106,9 @@ export interface ProductPageConfig {
   /** "Price. Qualify. Reserve. All online." block; omit to hide. */
   priceQualifyReserve?: { heading: string; steps: string[]; portalTitle: string; options: string[] };
   reviews: { heading: string; subheading: string; items: Review[] };
-  /** Words and links of the `product-line-specs` model page; "{brand}" in the breadcrumb is the model's brand. */
+  /** Words and links of the `product-line-specs` model page. In the breadcrumb, "{brand}" is the model's brand (lowercased with dashes in `href`). */
   lineSpecs: {
-    breadcrumb: string; inventoryButton: string; expertsHeading: string; phone: string; phoneHref: string;
+    breadcrumb: { before: string; link: string; href: string; after: string }; inventoryButton: string; expertsHeading: string; phone: string; phoneHref: string;
     banners: { title: string; text: string; icon: string; background: string; art?: string; button?: { label: string; href: string } }[];
   };
 }

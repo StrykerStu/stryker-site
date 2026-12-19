@@ -167,7 +167,7 @@
       "Axles"
     ],
     "glanceIconOverrides": {
-      "Model": "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/star.svg?v=1705551351"
+      "Model": "https://ackhsorhrygptwhzwzpx.supabase.co/storage/v1/object/public/catalog/icons/star.svg"
     },
     "glanceHeadingSize": 24,
     "glanceColumns": 4,

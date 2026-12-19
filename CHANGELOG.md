@@ -4,6 +4,12 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.4 · Own icons, brand breadcrumb link (2026-12-19)
+- Spec icons (all 23) copied from Shopify into the catalog's storage (`catalog/icons/`); the site no longer loads them from Shopify.
+- Model page breadcrumb: "See more **Stryker Trailers** for sale", the brand name linking to /collections/stryker-trailers, as on Shopify.
+- New model page /collections/stryker-trailers (catalog), with Shopify's list of Stryker models; only active ones show.
+- Delivery banner ends "…delivering your new trailer to your driveway."
+
 ## 1.3 · Model page: product-line-specs (2026-12-19)
 Models on Shopify's `product-line-specs` template with no options (the three Stryker water tankers; also the
 Stryker bumper pull equipment and equipment tilt trailers, which use the same template) now match strykertrailers.com.
