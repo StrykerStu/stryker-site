@@ -1,3 +1,4 @@
+import { withoutColorCodes } from "@/lib/build-price/fromConfigs";
 import Link from "next/link";
 import { Gallery } from "@/components/Gallery";
 import { LeadForm } from "@/components/LeadForm";
@@ -25,7 +26,8 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after,
   const content = dealer.productPage.lineSpecs;
   const settings = dealer.layout.productPage;
   const glances = glanceItems(model, settings.glance);
-  const colors = (specValue(model, "Colors")?.split(/[,\n]/) ?? []).map((c) => c.trim()).filter(Boolean).map((c) => {
+  // The model's catalog colors; otherwise parsed from the Colors spec row ("Name (#hex)" or a name in colorSwatches).
+  const colors = model.colors?.length ? model.colors : (specValue(model, "Colors")?.split(/[,\n]/) ?? []).map((c) => c.trim()).filter(Boolean).map((c) => {
     const m = c.match(/^(.*?)\s*\((#[0-9a-f]{3,8})\)$/i);
     return m ? { name: m[1], hex: m[2] } : { name: c, hex: settings.colorSwatches[c] ?? "#cccccc" };
   });
@@ -209,7 +211,7 @@ function SpecList({ groups }: { groups: SpecGroup[] }) {
             {g.rows.map((r, k) => (
               <div key={r.label + k}>
                 <dt>{r.label}</dt>
-                <dd>{r.value.split("\n").map((line, n) => <span key={n}>{line}</span>)}</dd>
+                <dd>{withoutColorCodes(r.value).split("\n").map((line, n) => <span key={n}>{line}</span>)}</dd>
               </div>
             ))}
           </dl>

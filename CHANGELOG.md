@@ -4,6 +4,16 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.9 · Brand colors; Shop Inventory carousel (2026-12-19)
+**Colors by brand.** Catalog now holds each brand's paint colors (name + swatch hex) and the colors each model is offered
+in, picked from its brand's list. A model page uses its picks for the configurator swatches, the "At a Glance" swatches
+and the COLORS spec row (names only). The hex only draws the swatch: "(#000000)" codes are never shown as text, on any
+spec row. A model with no picks keeps its price file's colors.
+**Shop Inventory carousel** on every model page with units, after the live inventory-carousel section: "Shop Inventory",
+"{n} units available", "View all inventory" and round previous / next buttons, then a row that scrolls sideways
+(4 cards across from 990px, 3 from 750px, phones one card at 81% so the next peeks; at most 24). Uses the default unit
+card for now. Settings `inventory*` in layout.json; words in dealer.ts `lineSpecs.inventoryCarousel`.
+
 ## 1.8 · SCT Container Tilt Non-CDL: configs and Included box (2026-12-19)
 /products/stryker-sct-container-tilt-trailer-non-cdl now uses the v2 configurator, built from its catalog configuration
 (PRO SCT4010K, $24,395) and included options (18,000 lb winch with wireless remote, 18 ply super single spare).

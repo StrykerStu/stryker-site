@@ -52,6 +52,8 @@ export interface ProductPageLayout {
   detailsHeadingSize: number; detailsUnderline: string; detailsGapAbove: number; detailsBoxPadding: number; detailsTextSize: number; detailsTextLine: number;
   specColumns: number; specColumnsBuildWideFrom: number; specColumnsBuildMedium: number; specColumnsFrom: number; specGap: number;
   specOptionsBackground: string; specOptionsPadding: number; specOptionsRadius: number;
+  inventoryHeadingSize: number; inventoryHeadingSizeMobile: number; inventoryPaddingTop: number; inventoryPaddingBottom: number;
+  inventoryGap: number; inventoryGapMobile: number; inventoryPerView: number; inventoryPerViewTablet: number; inventoryPhoneCard: number; inventoryMax: number; inventoryButtonSize: number;
   specBlockBackground: string; specBlockPadding: number; specBlockRadius: number; specBlockGapAbove: number; specBlockTitleSize: number; specBlockColumns: number; specBlockGap: number;
   /** Model handles on the v2 configurator (build-and-price-line in this shell). */
   buildV2: string[]; buildStickyTop: number; buildCardRadius: number; buildCardBorder: string; buildCardShadow: string;
@@ -269,6 +271,27 @@ ${up(p.specColumnsBuildWideFrom)} { .pls--build .pls__specs { column-count: ${p.
 .pls__spec-group { margin-bottom: 15px; break-inside: avoid; }
 .pls__spec-group--options dl { background: ${p.specOptionsBackground}; padding: ${px(p.specOptionsPadding)}; border-radius: ${px(p.specOptionsRadius)}; }
 .pls__spec-group h3 { margin: 0 0 8px; font-size: ${px(p.specGroupTitleSize)}; font-weight: 800; text-transform: uppercase; }
+.inv-carousel { padding-top: ${px(p.inventoryPaddingTop)}; padding-bottom: ${px(p.inventoryPaddingBottom)}; }
+.inv-carousel__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 20px; }
+.inv-carousel__heading { margin: 0; font-size: ${px(p.inventoryHeadingSizeMobile)}; line-height: 1.1; font-weight: 800; }
+.inv-carousel__count { margin: 4px 0 0; font-size: 14px; color: #6b7288; }
+.inv-carousel__tools { display: flex; align-items: center; gap: 8px; }
+.inv-carousel__all { margin-right: 4px; font-size: 14px; font-weight: 700; color: #d51901; text-decoration: none; white-space: nowrap; }
+.inv-carousel__all:hover { text-decoration: underline; }
+.inv-carousel__btn { display: none; width: ${px(p.inventoryButtonSize)}; height: ${px(p.inventoryButtonSize)}; border-radius: 50%; border: 1px solid #e4e6eb; background: #fff; color: #00040c; cursor: pointer; align-items: center; justify-content: center; padding: 0; }
+.inv-carousel__btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.inv-carousel__btn:disabled { color: #b8bcc6; cursor: default; }
+.inv-carousel__track { list-style: none; margin: 0; padding: 2px 2px 12px; display: grid; grid-auto-flow: column; gap: ${px(p.inventoryGapMobile)};
+  grid-auto-columns: ${p.inventoryPhoneCard}%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.inv-carousel__track::-webkit-scrollbar { display: none; }
+.inv-carousel__slide { display: flex; scroll-snap-align: start; min-width: 0; }
+.inv-carousel__slide > * { width: 100%; }
+${up(750)} {
+  .inv-carousel__heading { font-size: ${px(p.inventoryHeadingSize)}; }
+  .inv-carousel__btn { display: inline-flex; }
+  .inv-carousel__track { gap: ${px(p.inventoryGap)}; grid-auto-columns: calc((100% - ${p.inventoryPerViewTablet - 1} * ${px(p.inventoryGap)}) / ${p.inventoryPerViewTablet}); }
+}
+${up(990)} { .inv-carousel__track { grid-auto-columns: calc((100% - ${p.inventoryPerView - 1} * ${px(p.inventoryGap)}) / ${p.inventoryPerView}); } }
 .pls__spec-block { margin-top: ${px(p.specBlockGapAbove)}; padding: ${px(p.specBlockPadding)}; background: ${p.specBlockBackground}; border-radius: ${px(p.specBlockRadius)}; }
 .pls__spec-block > h3 { margin: 0 0 10px; font-size: ${px(p.specBlockTitleSize)}; font-weight: 800; text-transform: uppercase; }
 .pls__spec-block .pls__specs { column-gap: ${px(p.specBlockGap)}; }

@@ -119,3 +119,13 @@ export function withConfigSpecs(model: Model): Model {
     })),
   };
 }
+
+/** "Black (#000000), Gray (#808080)" → "Black, Gray": color codes draw swatches, they are never shown as text. */
+export const withoutColorCodes = (text: string) => text.replace(/\s*\(#[0-9a-f]{3,8}\)/gi, "");
+
+/** The COLORS spec row lists the model's catalog colors (by name) when the model has picked them. */
+export function withCatalogColors(model: Model): Model {
+  if (!model.colors?.length) return model;
+  const names = model.colors.map((c) => c.name).join(", ");
+  return { ...model, details: model.details.map((g) => ({ ...g, rows: g.rows.map((r) => (/^colou?rs?:?$/i.test(r.label.trim()) ? { ...r, value: names } : r)) })) };
+}

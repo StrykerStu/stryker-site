@@ -8,7 +8,7 @@ import { UnitCard } from "@/components/UnitCard";
 import { ModelProduct, modelPriceRange } from "@/components/product/ModelProduct";
 import { Pqr } from "@/components/product/Pqr";
 import { Reviews } from "@/components/product/Reviews";
-import { configsFile, withConfigSpecs } from "@/lib/build-price/fromConfigs";
+import { configsFile, withCatalogColors, withConfigSpecs } from "@/lib/build-price/fromConfigs";
 import { findLot, getBuildPrice, getModel, getUnit, getUnits, type Model, type Unit } from "@/lib/data";
 import { inventoryCollectionFor } from "@/lib/listing";
 import { getDealer } from "@/lib/dealers/current";
@@ -33,9 +33,14 @@ async function load(handle: string) {
   }
   const found = await getModel(dealer, key);
   if (!found) notFound();
-  const model = withConfigSpecs(found);
+  const model = withCatalogColors(withConfigSpecs(found));
   // A Shopify price file when the model has one; otherwise the model's catalog configurations.
-  const file = model.buildPrice ? await getBuildPrice(dealer, model.buildPrice) : configsFile(model, dealer.productPage.buildV2.palette);
+  // Swatches: the model's catalog colors when picked; otherwise the price file's (or the dealer's default).
+  const palette = model.colors?.length ? model.colors.map((c): [string, string] => [c.name, c.hex]) : undefined;
+  const shopFile = model.buildPrice ? await getBuildPrice(dealer, model.buildPrice) : undefined;
+  const file = shopFile
+    ? (palette ? { ...shopFile, palette, colors: null } : shopFile)
+    : configsFile(model, palette ?? dealer.productPage.buildV2.palette);
   return { kind: "model", dealer, model, file } as const;
 }
 

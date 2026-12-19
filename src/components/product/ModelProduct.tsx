@@ -1,9 +1,11 @@
 import Link from "next/link";
+import { withoutColorCodes } from "@/lib/build-price/fromConfigs";
 import { BuildAndPrice } from "@/components/build/BuildAndPrice";
 import { PackageBuilder } from "@/components/build/PackageBuilder";
 import { Gallery } from "@/components/Gallery";
 import { LeadForm } from "@/components/LeadForm";
 import { UnitCard } from "@/components/UnitCard";
+import { InventoryCarousel } from "@/components/product/InventoryCarousel";
 import { Pqr } from "@/components/product/Pqr";
 import { ProductLineSpecs } from "@/components/product/ProductLineSpecs";
 import { Reviews } from "@/components/product/Reviews";
@@ -13,7 +15,6 @@ import type { DealerConfig } from "@/lib/dealers/types";
 import { moneyWhole } from "@/lib/format";
 import { getCollection, matchesCollection } from "@/lib/listing";
 
-const SHOP_INVENTORY_MAX = 8;
 
 export function modelPriceRange(model: Model) {
   const prices = model.variants.map((v) => v.price).filter((p) => p > 0);
@@ -45,16 +46,15 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
   const quoteForm = { src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title };
   const specs = model.details.filter((g) => !g.options);
   const optionSpecs = model.details.filter((g) => g.options);
-  const inventory = (units.length > 0 || collection) && (
-    <section className="page-width related">
-      <div className="related__head">
-        <h2>Shop Inventory</h2>
-        {collection && <Link href={`/collections/${collection.handle}`} className="related__all">View all ({units.length})</Link>}
-      </div>
-      <ul className="unit-grid">
-        {units.slice(0, SHOP_INVENTORY_MAX).map((u) => <li key={u.handle}><UnitCard unit={u} dealer={dealer} /></li>)}
-      </ul>
-    </section>
+  const inv = dealer.productPage.lineSpecs.inventoryCarousel;
+  const shown = units.slice(0, dealer.layout.productPage.inventoryMax);
+  const inventory = units.length > 0 && (
+    <InventoryCarousel
+      heading={inv.heading}
+      count={units.length === 1 ? inv.countOne : inv.countMany.replace("{n}", String(units.length))}
+      viewAll={collection ? { href: `/collections/${collection.handle}`, label: inv.viewAll } : undefined}>
+      {shown.map((u) => <UnitCard key={u.handle} unit={u} dealer={dealer} />)}
+    </InventoryCarousel>
   );
 
   // Live `product-line-specs` template: no options, so no configurator.
@@ -63,7 +63,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
       <>
         <ProductLineSpecs dealer={dealer} model={model} formSrc={formSrc}
           inventoryHref={collection ? `/collections/${collection.handle}` : undefined} />
-        {units.length > 0 && inventory}
+        {inventory}
         <Reviews reviews={reviews} />
       </>
     );
@@ -87,7 +87,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
               v2={dealer.productPage.buildV2}
             />
           } />
-        {units.length > 0 && inventory}
+        {inventory}
         <Reviews reviews={reviews} />
       </>
     );
@@ -176,17 +176,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
         )}
       </div>
 
-      {units.length > 0 && (
-        <section className="page-width related">
-          <div className="related__head">
-            <h2>Shop Inventory</h2>
-            {collection && <Link href={`/collections/${collection.handle}`} className="related__all">View all ({units.length})</Link>}
-          </div>
-          <ul className="unit-grid">
-            {units.slice(0, SHOP_INVENTORY_MAX).map((u) => <li key={u.handle}><UnitCard unit={u} dealer={dealer} /></li>)}
-          </ul>
-        </section>
-      )}
+      {inventory}
 
       <Reviews reviews={reviews} />
     </>
@@ -201,7 +191,7 @@ function SpecGroupView({ group }: { group: Model["details"][number] }) {
         {group.rows.map((r, i) => (
           <div key={r.label + i}>
             <dt>{r.label}</dt>
-            <dd>{r.value.split("\n").map((line, j) => <span key={j}>{line}</span>)}</dd>
+            <dd>{withoutColorCodes(r.value).split("\n").map((line, j) => <span key={j}>{line}</span>)}</dd>
           </div>
         ))}
       </dl>

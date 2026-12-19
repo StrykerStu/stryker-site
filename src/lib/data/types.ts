@@ -165,6 +165,8 @@ export interface Model {
   /** Card specs in display order ("Pull type", "GVWR", "Trailer Type", "Length", "Payload", "Axles", "Axle Capacity", "Height"). */
   glances?: { label: string; value: string }[];
   variants: ModelVariant[];
+  /** Paint colors the model is offered in (picked from its brand's list), in the brand's order. hex only draws the swatch. */
+  colors?: { name: string; hex: string }[];
   /** Options (catalog), for models built from configurations. */
   options?: ModelOption[];
   details: SpecGroup[];
@@ -213,7 +215,7 @@ export interface PackagePart {
 export const PUBLIC_MODEL_FIELDS = [
   "handle", "title", "brand", "model", "category", "pullType", "inventoryCollection", "leadFormRef",
   "buildPrice", "template", "listedAt", "glances", "variants", "details", "images", "seo", "package",
-  "cards", "video", "brandLogo", "description", "options",
+  "cards", "video", "brandLogo", "description", "options", "colors",
 ] as const satisfies readonly (keyof Model)[];
 
 /**

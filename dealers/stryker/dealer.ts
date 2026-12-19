@@ -316,6 +316,7 @@ const stryker: DealerConfig = {
       // "See more <link> for sale"; the link goes to the brand's model page.
       breadcrumb: { before: "See more", link: "{brand} Trailers", href: "/collections/{brand}-trailers", after: "for sale" },
       inventoryButton: "Shop Inventory",
+      inventoryCarousel: { heading: "Shop Inventory", countOne: "1 unit available", countMany: "{n} units available", viewAll: "View all inventory" },
       expertsHeading: "Experts Available",
       phone: "(602) 641-8777",
       phoneHref: "+16026418777",
