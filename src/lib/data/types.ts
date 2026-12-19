@@ -149,6 +149,19 @@ export interface Model {
   seo?: { title?: string; description?: string };
   /** Package builder (live `build-package*` templates): a trailer per hitch plus matching bins. */
   package?: ModelPackage;
+  /** Feature cards (catalog content blocks), in order. */
+  cards?: ModelCard[];
+  /** Featured video (YouTube link). */
+  video?: string;
+  /** Brand logo: the card photo when a card has none. */
+  brandLogo?: string;
+}
+
+/** A feature card: photo, title and a short text. */
+export interface ModelCard {
+  title: string;
+  description: string;
+  image?: UnitImage;
 }
 
 /** A roll off package: one build-to-order trailer per hitch, plus 1 to `maxBins` bins built to the trailer's deck length. */
@@ -175,6 +188,7 @@ export interface PackagePart {
 export const PUBLIC_MODEL_FIELDS = [
   "handle", "title", "brand", "model", "category", "pullType", "inventoryCollection", "leadFormRef",
   "buildPrice", "template", "listedAt", "glances", "variants", "details", "images", "seo", "package",
+  "cards", "video", "brandLogo",
 ] as const satisfies readonly (keyof Model)[];
 
 /**

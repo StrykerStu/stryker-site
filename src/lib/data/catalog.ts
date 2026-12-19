@@ -1,0 +1,120 @@
+/**
+ * Reads models, model content, configurations, collections and package parts from the
+ * Stryker trailer catalog (Supabase), with the publishable key. Read-only: the database only
+ * lets this key see active models (and the parts of active packages) and public fields.
+ *
+ * Used when CATALOG_URL and CATALOG_KEY are set; otherwise the data layer uses sample JSON.
+ * Inventory (units) never comes from here.
+ */
+import { cache } from "react";
+import type { BuildPriceFile } from "@/lib/build-price/types";
+import type { Model, ModelCard, ModelCollection, PackagePart } from "./types";
+
+const URL_ = process.env.CATALOG_URL?.replace(/\/$/, "");
+const KEY = process.env.CATALOG_KEY;
+/** Seconds a catalog read is reused before it is fetched again. */
+const REVALIDATE = 60;
+
+export const catalogEnabled = Boolean(URL_ && KEY);
+
+async function rest<T>(path: string): Promise<T> {
+  const res = await fetch(`${URL_}/rest/v1/${path}`, {
+    headers: { apikey: KEY!, Authorization: `Bearer ${KEY}` },
+    next: { revalidate: REVALIDATE, tags: ["catalog"] },
+  });
+  if (!res.ok) throw new Error(`Catalog ${path.split("?")[0]}: ${res.status} ${await res.text()}`);
+  return res.json() as Promise<T>;
+}
+
+type Row = Record<string, unknown>;
+interface FeatureRow { title: string | null; description: string | null; media_url: string | null; media_type: string | null; media_width: number | null; media_height: number | null; media_alt: string | null }
+interface ModelRow {
+  handle: string; title: string; model_code: string | null; category: string | null; pull_type: string | null;
+  template: string | null; inventory_collection: string | null; build_price_key: string | null; package: Model["package"] | null;
+  glances: Model["glances"] | null; featured_video: string | null; status: string; shopify_product_id: string | null; listed_at: string | null;
+  brands: { name: string; logo_url: string | null } | null;
+  model_variants: { id: string; title: string; sku: string | null; length_ft: number | null; price: number | null; compare_at_price: number | null; sort: number }[];
+  model_images: { url: string; width: number | null; height: number | null; alt: string | null; sort: number }[];
+  model_spec_groups: { title: string; is_options: boolean; rows: { label: string; value: string }[]; sort: number }[];
+  model_feature_items: { sort: number; features: FeatureRow | null }[];
+}
+interface GroupRow { label: string; model_codes: string[] | null; video_url: string | null; feature_group_items: { sort: number; features: FeatureRow | null }[] }
+
+const MODEL_SELECT = [
+  "handle,title,model_code,category,pull_type,template,inventory_collection,build_price_key,package,glances,featured_video,status,shopify_product_id,listed_at",
+  "brands(name,logo_url)",
+  "model_variants(id,title,sku,length_ft,price,compare_at_price,sort)",
+  "model_images(url,width,height,alt,sort)",
+  "model_spec_groups(title,is_options,rows,sort)",
+  "model_feature_items(sort,features(title,description,media_url,media_type,media_width,media_height,media_alt))",
+].join(",");
+
+const bySort = <T extends { sort: number }>(a: T, b: T) => a.sort - b.sort;
+
+function toCard(f: FeatureRow): ModelCard {
+  return {
+    title: f.title ?? "",
+    description: f.description ?? "",
+    image: f.media_url && f.media_type !== "video"
+      ? { url: f.media_url, width: f.media_width ?? 800, height: f.media_height ?? 600, alt: f.media_alt ?? undefined }
+      : undefined,
+  };
+}
+
+/** A model's feature cards: its own list, else the first content group (by label) that lists its model code. As in the catalog preview. */
+function cardsFor(m: ModelRow, groups: GroupRow[]) {
+  const own = [...m.model_feature_items].sort(bySort).flatMap((x) => (x.features ? [toCard(x.features)] : []));
+  const group = m.model_code ? groups.find((g) => g.model_codes?.includes(m.model_code!)) : undefined;
+  const cards = own.length ? own : (group?.feature_group_items ?? []).slice().sort(bySort).flatMap((x) => (x.features ? [toCard(x.features)] : []));
+  return { cards, video: m.featured_video || group?.video_url || undefined };
+}
+
+function toModel(m: ModelRow, groups: GroupRow[]): Model {
+  const { cards, video } = cardsFor(m, groups);
+  return {
+    handle: m.handle,
+    title: m.title,
+    brand: m.brands?.name,
+    brandLogo: m.brands?.logo_url ?? undefined,
+    model: m.model_code ?? undefined,
+    category: m.category ?? undefined,
+    pullType: m.pull_type ?? undefined,
+    inventoryCollection: m.inventory_collection ?? undefined,
+    leadFormRef: m.shopify_product_id ?? undefined,
+    buildPrice: m.build_price_key ?? undefined,
+    template: m.template ?? undefined,
+    listedAt: m.listed_at ?? undefined,
+    glances: m.glances ?? [],
+    variants: [...m.model_variants].sort(bySort).map((v) => ({
+      id: v.id, title: v.title, sku: v.sku ?? undefined, length: v.length_ft == null ? undefined : Number(v.length_ft), price: Number(v.price ?? 0),
+    })),
+    details: [...m.model_spec_groups].sort(bySort).map((g) => ({ title: g.title, options: g.is_options, rows: g.rows ?? [] })),
+    images: [...m.model_images].sort(bySort).map((i) => ({ url: i.url, width: i.width ?? 1200, height: i.height ?? 900, alt: i.alt ?? undefined })),
+    package: m.package ?? undefined,
+    cards,
+    video,
+  };
+}
+
+/** Active models only: draft part models have no page of their own yet. One request for all, reused for REVALIDATE seconds. */
+export const catalogModels = cache(async (): Promise<Model[]> => {
+  const [models, groups] = await Promise.all([
+    rest<ModelRow[]>(`models?select=${MODEL_SELECT}&status=eq.active&order=handle`),
+    rest<GroupRow[]>("feature_groups?select=label,model_codes,video_url,feature_group_items(sort,features(title,description,media_url,media_type,media_width,media_height,media_alt))&order=label"),
+  ]);
+  return models.map((m) => toModel(m, groups));
+});
+
+export const catalogCollections = cache(async (): Promise<ModelCollection[]> =>
+  (await rest<{ data: ModelCollection }[]>("model_collections?select=data")).map((r) => r.data));
+
+export const catalogBuildPrice = cache(async (key: string): Promise<BuildPriceFile | undefined> =>
+  (await rest<{ data: BuildPriceFile }[]>(`build_price_files?select=data&key=eq.${encodeURIComponent(key)}`))[0]?.data);
+
+export const catalogPackageParts = cache(async (): Promise<PackagePart[]> =>
+  (await rest<Row[]>("package_parts?select=handle,title,build_price_key,variants")).map((p) => ({
+    handle: p.handle as string,
+    title: p.title as string,
+    buildPrice: p.build_price_key as string,
+    variants: (p.variants as PackagePart["variants"]) ?? [],
+  })));

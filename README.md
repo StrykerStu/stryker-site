@@ -213,3 +213,17 @@ live store were made site-relative in the export.
   video, and the options table under Product Details.
 - `/pages/truck` (truck accessories, out of scope) and the `/blogs/news` footer link.
 - Redirects and the PRO export (field mapping and gaps: `docs/pro-feed.md`).
+
+## Catalog data (preview)
+
+Models, model content (feature cards, video), configurations, model collections, price files and
+package parts come from the Stryker trailer catalog when these are set; otherwise sample JSON is used.
+Inventory, pages and policies stay on sample data.
+
+| Variable | Value |
+| --- | --- |
+| `CATALOG_URL` | `https://ackhsorhrygptwhzwzpx.supabase.co` |
+| `CATALOG_KEY` | the catalog's publishable key (public, read-only) |
+| `SITE_INDEXABLE` | leave unset on previews (adds `noindex` and a disallow-all robots.txt); `1` only at cut-over |
+
+Only active models have pages. Catalog reads are reused for 60 seconds.

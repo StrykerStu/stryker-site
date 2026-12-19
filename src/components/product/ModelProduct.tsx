@@ -104,6 +104,9 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
           </div>
         )}
 
+        <ModelVideo url={model.video} title={model.title} />
+        <ModelCards model={model} />
+
         {specs.length > 0 && (
           <section className="model-specs" aria-labelledby="model-specs">
             <h2 id="model-specs">Product Details</h2>
@@ -152,5 +155,54 @@ function SpecGroupView({ group }: { group: Model["details"][number] }) {
         ))}
       </dl>
     </div>
+  );
+}
+
+/** YouTube id from a watch, youtu.be, shorts or embed link. */
+function youtubeId(url: string): string | undefined {
+  const m = url.match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{11})/);
+  return m?.[1];
+}
+
+function ModelVideo({ url, title }: { url?: string; title: string }) {
+  const id = url && youtubeId(url);
+  if (!id) return null;
+  return (
+    <section className="model-video" aria-label="Video">
+      <iframe src={`https://www.youtube-nocookie.com/embed/${id}`} title={`${title} video`} loading="lazy"
+        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
+    </section>
+  );
+}
+
+/** Feature cards from the catalog. A card without a photo shows the brand logo, or the brand name. */
+function ModelCards({ model }: { model: Model }) {
+  const cards = model.cards ?? [];
+  if (!cards.length) return null;
+  return (
+    <section className="model-cards" aria-labelledby="model-cards">
+      <h2 id="model-cards">Features</h2>
+      <ul className="model-cards__grid">
+        {cards.map((c, i) => (
+          <li key={c.title + i} className="model-card">
+            <div className="model-card__media">
+              {c.image ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={c.image.url} alt={c.image.alt ?? c.title} width={c.image.width} height={c.image.height} loading="lazy" />
+              ) : model.brandLogo ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img className="model-card__logo" src={model.brandLogo} alt={model.brand ?? ""} loading="lazy" />
+              ) : (
+                <span className="model-card__brand">{model.brand}</span>
+              )}
+            </div>
+            <div className="model-card__body">
+              <h3>{c.title}</h3>
+              {c.description && <p>{c.description}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

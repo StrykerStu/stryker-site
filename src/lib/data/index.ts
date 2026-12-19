@@ -1,6 +1,8 @@
 /**
  * The one data layer every page reads through.
- * Today: sample JSON in data/sample/. Later: the StrykerPRO read API, same signatures.
+ * Models, collections, price files and package parts: the trailer catalog when CATALOG_URL and
+ * CATALOG_KEY are set (see catalog.ts), else sample JSON. Units, pages and policies: sample JSON
+ * in data/sample/ until the StrykerPRO read API, same signatures.
  */
 import type { DealerConfig, Lot } from "@/lib/dealers/types";
 import type { BuildPriceFile } from "@/lib/build-price/types";
@@ -25,6 +27,7 @@ import bpStrBinStd from "../../../data/sample/stryker/build-price/str-bin-std.js
 import bpStrSr1Bp from "../../../data/sample/stryker/build-price/str-sr1-bp.json";
 import bpStrSr1Gn from "../../../data/sample/stryker/build-price/str-sr1-gn.json";
 import strykerPackageParts from "../../../data/sample/stryker/package-parts.json";
+import { catalogBuildPrice, catalogCollections, catalogEnabled, catalogModels, catalogPackageParts } from "./catalog";
 
 const SAMPLE_UNITS: Record<string, Unit[]> = {
   stryker: (strykerUnits as Unit[]).map((u) => ({ ...u, title: scrubCopy(u.title), upgrades: scrubCopy(u.upgrades), description: scrubCopy(u.description), specs: scrubCopy(u.specs), glances: scrubCopy(u.glances) })),
@@ -71,6 +74,7 @@ export async function getUnit(dealer: DealerConfig, handle: string): Promise<Uni
 }
 
 export async function getModels(dealer: DealerConfig): Promise<Model[]> {
+  if (catalogEnabled) return catalogModels();
   return SAMPLE_MODELS[dealer.id] ?? [];
 }
 
@@ -80,7 +84,8 @@ export async function getModel(dealer: DealerConfig, handle: string): Promise<Mo
 }
 
 export async function getModelCollection(dealer: DealerConfig, handle: string): Promise<ModelCollection | undefined> {
-  return SAMPLE_MODEL_COLLECTIONS[dealer.id]?.find((c) => c.handle === handle);
+  const all = catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id];
+  return all?.find((c) => c.handle === handle);
 }
 
 /** A grid's models in the collection's own order (unknown handles are skipped). */
@@ -94,13 +99,13 @@ export async function getCollectionModels(dealer: DealerConfig, col: ModelCollec
 
 /** A model's build-and-price file (retail prices only). */
 export async function getBuildPrice(dealer: DealerConfig, key: string): Promise<BuildPriceFile | undefined> {
-  const f = SAMPLE_BUILD_PRICE[dealer.id]?.[key];
+  const f = catalogEnabled ? await catalogBuildPrice(key) : SAMPLE_BUILD_PRICE[dealer.id]?.[key];
   return f ? scrubCopy(f as unknown as BuildPriceFile) : undefined;
 }
 
 /** A package's parts with their price files; parts without a price file are left out. */
 export async function getPackage(dealer: DealerConfig, pkg: ModelPackage) {
-  const parts = SAMPLE_PACKAGE_PARTS[dealer.id] ?? [];
+  const parts = catalogEnabled ? await catalogPackageParts() : SAMPLE_PACKAGE_PARTS[dealer.id] ?? [];
   const load = async (handle: string) => {
     const part = parts.find((p) => p.handle === handle);
     const file = part && (await getBuildPrice(dealer, part.buildPrice));
@@ -152,4 +157,4 @@ export async function getPolicies(dealer: DealerConfig): Promise<Policy[]> {
   return SAMPLE_POLICIES[dealer.id] ?? [];
 }
 
-export type { LocationInfo, Model, ModelCollection, ModelPackage, PackagePart, Policy, SitePage, Unit } from "./types";
+export type { LocationInfo, Model, ModelCard, ModelCollection, ModelPackage, PackagePart, Policy, SitePage, Unit } from "./types";
