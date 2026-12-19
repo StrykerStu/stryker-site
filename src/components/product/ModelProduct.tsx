@@ -5,6 +5,7 @@ import { Gallery } from "@/components/Gallery";
 import { LeadForm } from "@/components/LeadForm";
 import { UnitCard } from "@/components/UnitCard";
 import { Pqr } from "@/components/product/Pqr";
+import { ProductLineSpecs } from "@/components/product/ProductLineSpecs";
 import { Reviews } from "@/components/product/Reviews";
 import type { BuildPriceFile } from "@/lib/build-price/types";
 import { getModelUnits, getPackage, getUnits, type Model } from "@/lib/data";
@@ -41,6 +42,29 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
   const quoteForm = { src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title };
   const specs = model.details.filter((g) => !g.options);
   const optionSpecs = model.details.filter((g) => g.options);
+  const inventory = (units.length > 0 || collection) && (
+    <section className="page-width related">
+      <div className="related__head">
+        <h2>Shop Inventory</h2>
+        {collection && <Link href={`/collections/${collection.handle}`} className="related__all">View all ({units.length})</Link>}
+      </div>
+      <ul className="unit-grid">
+        {units.slice(0, SHOP_INVENTORY_MAX).map((u) => <li key={u.handle}><UnitCard unit={u} dealer={dealer} /></li>)}
+      </ul>
+    </section>
+  );
+
+  // Live `product-line-specs` template: no options, so no configurator.
+  if (model.template === "product-line-specs" && !file && !model.package) {
+    return (
+      <>
+        <ProductLineSpecs dealer={dealer} model={model} formSrc={formSrc}
+          inventoryHref={collection ? `/collections/${collection.handle}` : undefined} />
+        {units.length > 0 && inventory}
+        <Reviews reviews={reviews} />
+      </>
+    );
+  }
 
   return (
     <>

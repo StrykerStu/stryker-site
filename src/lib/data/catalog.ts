@@ -44,7 +44,7 @@ interface FeatureRow { title: string | null; description: string | null; media_u
 interface ModelRow {
   handle: string; title: string; model_code: string | null; category: string | null; pull_type: string | null;
   template: string | null; inventory_collection: string | null; build_price_key: string | null; package: Model["package"] | null;
-  glances: Model["glances"] | null; featured_video: string | null; status: string; shopify_product_id: string | null; listed_at: string | null;
+  glances: Model["glances"] | null; description: string | null; featured_video: string | null; status: string; shopify_product_id: string | null; listed_at: string | null;
   brands: { name: string; logo_url: string | null } | null;
   model_variants: { id: string; title: string; sku: string | null; length_ft: number | null; price: number | null; compare_at_price: number | null; sort: number }[];
   model_images: { url: string; width: number | null; height: number | null; alt: string | null; sort: number }[];
@@ -54,7 +54,7 @@ interface ModelRow {
 interface GroupRow { label: string; model_codes: string[] | null; video_url: string | null; feature_group_items: { sort: number; features: FeatureRow | null }[] }
 
 const MODEL_SELECT = [
-  "handle,title,model_code,category,pull_type,template,inventory_collection,build_price_key,package,glances,featured_video,status,shopify_product_id,listed_at",
+  "handle,title,model_code,category,pull_type,template,inventory_collection,build_price_key,package,glances,description,featured_video,status,shopify_product_id,listed_at",
   "brands(name,logo_url)",
   "model_variants(id,title,sku,length_ft,price,compare_at_price,sort)",
   "model_images(url,width,height,alt,sort)",
@@ -98,6 +98,7 @@ function toModel(m: ModelRow, groups: GroupRow[]): Model {
     template: m.template ?? undefined,
     listedAt: m.listed_at ?? undefined,
     glances: m.glances ?? [],
+    description: m.description ?? undefined,
     variants: [...m.model_variants].sort(bySort).map((v) => ({
       id: v.id, title: v.title, sku: v.sku ?? undefined, length: v.length_ft == null ? undefined : Number(v.length_ft), price: Number(v.price ?? 0),
     })),

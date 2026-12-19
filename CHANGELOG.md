@@ -4,6 +4,23 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.3 · Model page: product-line-specs (2026-12-19)
+Models on Shopify's `product-line-specs` template with no options (the three Stryker water tankers; also the
+Stryker bumper pull equipment and equipment tilt trailers, which use the same template) now match strykertrailers.com.
+Settings under `productPage` in layout.json; words and links under `productPage.lineSpecs` in dealer.ts.
+- Breadcrumb "Home > See more Stryker Trailers for sale"; title 36px (24px on phones) in the 1280px content width; no brand line.
+- Wide gallery (up to 1580px): large photo plus four thumbnails, gray edges, 8px corners, "Photos (N)" button.
+  Phones: photo first, edge to edge, above the title.
+- New "At a Glance": Brand, Model, Pull type, Tank Capacity, Trailer Type, GVWR, Length, Width, Axle Capacity, Axles
+  (4 across, 2 on phones), from the catalog's brand, model code, card specs and spec rows. Colors as swatches
+  (a "(#hex)" in the Colors spec sets the swatch; else `colorSwatches`).
+- Quote box on the right (380px, gray, shadow): form, red "Shop Inventory" (the model's inventory collection),
+  "Experts Available" and phone. Replaces the "Starting at" price card and the Price. Qualify. Reserve. steps on these pages.
+- Two dark banners: Delivery Available, and Get Financed Today! with Get Pre-Approved.
+- Gray band with "Product Features" cards (3 across, white, shadow, uppercase 20px titles) and "PRODUCT DETAILS"
+  (red underline, white box, intro paragraph, specs in three columns, gray values).
+- Catalog: new `description` field on models (intro paragraph), editable in the admin; filled for the three tankers.
+
 ## 1.2 · Shopify header (2026-12-19)
 - Header and announcement bar 1280px wide (1340 with 30px sides), as on strykertrailers.com; settings under `header` in layout.json.
 - Logo sizes by screen width (300 / 190 / 180 / 170px, 280 / 185 / 143px on tablets and phones, centered).

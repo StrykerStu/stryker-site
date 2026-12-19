@@ -153,6 +153,8 @@ export interface Model {
   cards?: ModelCard[];
   /** Featured video (YouTube link). */
   video?: string;
+  /** Intro paragraph above Product Details. */
+  description?: string;
   /** Brand logo: the card photo when a card has none. */
   brandLogo?: string;
 }
@@ -188,7 +190,7 @@ export interface PackagePart {
 export const PUBLIC_MODEL_FIELDS = [
   "handle", "title", "brand", "model", "category", "pullType", "inventoryCollection", "leadFormRef",
   "buildPrice", "template", "listedAt", "glances", "variants", "details", "images", "seo", "package",
-  "cards", "video", "brandLogo",
+  "cards", "video", "brandLogo", "description",
 ] as const satisfies readonly (keyof Model)[];
 
 /**

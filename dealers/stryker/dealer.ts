@@ -311,6 +311,31 @@ const stryker: DealerConfig = {
       portalTitle: "Get your customized payment options in the portal",
       options: ["Personal financing", "Business financing", "Clicklease", "Rent to own", "Cash or wire"],
     },
+    // templates/product.product-line-specs.json: breadcrumb, quote box and banners
+    lineSpecs: {
+      breadcrumb: "See more {brand} Trailers for sale",
+      inventoryButton: "Shop Inventory",
+      expertsHeading: "Experts Available",
+      phone: "(602) 641-8777",
+      phoneHref: "+16026418777",
+      banners: [
+        {
+          title: "Delivery Available",
+          // The live text stops at "to your"; finished here.
+          text: "If your schedule is demanding, we are happy to provide you with a quote on delivering your new trailer to your location.",
+          icon: "/dealers/stryker/product/icon-delivery.svg",
+          background: "/dealers/stryker/product/bg-delivery-truck.png",
+          art: "/dealers/stryker/product/img-trailer.png",
+        },
+        {
+          title: "Get Financed Today!",
+          text: "Checkout our financing options available to increase your buying power today!",
+          icon: "/dealers/stryker/product/icon-finance.svg",
+          background: "/dealers/stryker/product/bg-delivery.png",
+          button: { label: "GET PRE-APPROVED", href: "/pages/pre-approval" },
+        },
+      ],
+    },
     // carousel-review section on the same template
     reviews: {
       heading: "Testimonials",

@@ -37,7 +37,7 @@ export default async function DesignPage() {
               <caption>{group}</caption>
               <tbody>
                 {Object.entries(values as Record<string, unknown>).map(([k, v]) => (
-                  <tr key={k}><th scope="row">{k}</th><td>{Array.isArray(v) ? v.join(", ") : String(v)}</td></tr>
+                  <tr key={k}><th scope="row">{k}</th><td>{Array.isArray(v) ? v.join(", ") : v && typeof v === "object" ? Object.entries(v).map(([a, b]) => `${a}: ${b}`).join(", ") : String(v)}</td></tr>
                 ))}
               </tbody>
             </table>
