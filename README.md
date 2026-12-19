@@ -225,5 +225,6 @@ Inventory, pages and policies stay on sample data.
 | `CATALOG_URL` | `https://ackhsorhrygptwhzwzpx.supabase.co` |
 | `CATALOG_KEY` | the catalog's publishable key (public, read-only) |
 | `SITE_INDEXABLE` | leave unset on previews (adds `noindex` and a disallow-all robots.txt); `1` only at cut-over |
+| `PREVIEW_PASSWORD` | optional: when set, every page asks for this password (any user name) |
 
 Only active models have pages. Catalog reads are reused for 60 seconds.
