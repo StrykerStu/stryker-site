@@ -63,6 +63,8 @@ export function PartSteps({
   const optionsTitle = optionsHeading;
   const optionsNote = v2 && anyIncluded ? (allIncluded ? v2.includedNote : `${v2.includedNote} ${v2.addNote}`) : optionsHelp;
   const colorHelpText = colorHelp ?? file.colorNote;
+  // Pages built from catalog configs: one grid of option cards, no categories (owner).
+  const flat = !!P.D.flatOptions;
 
   const row = (o: OptionView) => (
     <li key={o.key} className={`bp-opt${o.on ? " is-on" : ""}${o.disabled && !o.included ? " is-off" : ""}${o.child ? " bp-opt--child" : ""}${o.included ? " is-incl" : ""}`}>
@@ -184,15 +186,19 @@ export function PartSteps({
               <span className="bp-step__num">{optionsNum}</span>{optionsTitle}
               {optionsTag && <span className="bp-step__tag">{optionsTag}</span>}
             </h3>
-            {!allIncluded && <p className="bp-step__tools">
+            {flat ? (sum.added.length > 0 && <p className="bp-step__tools">
+              <button type="button" className="link-button" onClick={() => update(clearAll)}>Clear options</button>
+            </p>) : !allIncluded && <p className="bp-step__tools">
               <button type="button" className="link-button" onClick={() => setOpen(open.size === sections.length ? new Set() : new Set(sections.map((x) => x.key)))}>
                 {open.size === sections.length ? "Collapse all" : "Expand all"}
               </button>
               {sum.added.length > 0 && <> · <button type="button" className="link-button" onClick={() => update(clearAll)}>Clear options</button></>}
             </p>}
           </div>
-          {optionsNote && <p className="bp-step__help">{optionsNote}</p>}
-          {sections.map((sec) => (
+          {!(flat && v2) && optionsNote && <p className="bp-step__help">{optionsNote}</p>}
+          {/* Catalog-config pages: no categories, just the option cards in catalog order. */}
+          {flat && <ul className="bp-opts">{sections.flatMap((sec) => sec.blocks.flatMap((b) => (b.type === "cards" ? b.items : []))).map(row)}</ul>}
+          {!flat && sections.map((sec) => (
             <details key={sec.key} className="bp-sec" open={open.has(sec.key)}
               onToggle={(e) => {
                 const isOpen = (e.currentTarget as HTMLDetailsElement).open;

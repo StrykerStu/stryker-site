@@ -4,6 +4,12 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.21 · Options without categories (2026-12-19)
+Pages built from catalog configs (the Stryker model pages and both Roll Off Package builders) show one "Options" step
+with a single grid of option cards: no category accordions, no "Collapse all" (owner). "Clear options" shows once
+something is added. Full price-file catalogs (like Horizon) keep their categories; a full-catalog build may get its own
+page template later.
+
 ## 1.20 · Roll off package builders on the v2 look (2026-12-19)
 The Gooseneck and Bumper Pull Roll Off Package builders use the v2 configurator styling (owner): square option cards
 with the check badge, round color swatches, and the same length, bin count and step styling as the model pages.
