@@ -4,6 +4,11 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.12 · Full Width Mesh GN hauler from catalog (2026-12-19)
+/products/stryker-gooseneck-full-width-mesh-deck-multi-car-hauler now uses the v2 configurator from its catalog configs
+(PRO 36GNMESH8K-FULL, 40MESH8K-FULL, 44MESH7K-FULL) with Winch ($1,000 value) and Spare Tire ($300 value) included.
+- 36′ $18,495 and 44′ $21,995 from PRO. PRO has no price on 40MESH8K-FULL, so 40′ keeps the site's $19,995.
+
 ## 1.11 · Gooseneck Mesh Multi Car Hauler from catalog (2026-12-19)
 /products/stryker-gooseneck-mesh-deck-multi-car-hauler now uses the v2 configurator from its catalog configs (PRO
 36GNMESH8K, 40MESH8K, 44MESH7K, at PRO's prices) with Winch ($1,000 value) and Spare Tire ($300 value) included.
