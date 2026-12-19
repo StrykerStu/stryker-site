@@ -18,6 +18,8 @@ const KEY = process.env.CATALOG_KEY?.trim();
  * ("xyz.supabase.co") or just the project id ("xyz"). Anything after the host is dropped.
  */
 export function catalogUrl(raw: string | undefined): string | undefined {
+  const found = raw?.match(/https:\/\/[a-z0-9-]+\.supabase\.co/i)?.[0];
+  if (found) return found.toLowerCase();
   let v = raw?.trim().replace(/^["'`\s]+|["'`\s]+$/g, "");
   if (!v) return undefined;
   if (!/^https?:\/\//.test(v)) v = v.includes(".") ? `https://${v}` : `https://${v}.supabase.co`;
