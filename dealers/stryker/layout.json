@@ -263,6 +263,8 @@
       "stryker-roll-off-bin",
       "stryker-bumper-pull-roll-off-base"
     ],
+    "_buildDefaultColor": "Color picked when a build page opens (trailers, package trailers and bins), if the model offers it. The shopper can change or clear it.",
+    "buildDefaultColor": "Black",
     "buildStickyTop": 110,
     "buildCardRadius": 12,
     "buildCardBorder": "1px solid #E4E6EB",

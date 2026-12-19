@@ -56,7 +56,7 @@ export interface ProductPageLayout {
   inventoryGap: number; inventoryGapMobile: number; inventoryPerView: number; inventoryPerViewTablet: number; inventoryPhoneCard: number; inventoryMax: number; inventoryButtonSize: number;
   specBlockBackground: string; specBlockPadding: number; specBlockRadius: number; specBlockGapAbove: number; specBlockTitleSize: number; specBlockColumns: number; specBlockGap: number;
   /** Model handles on the v2 configurator (build-and-price-line in this shell). */
-  buildV2: string[]; buildStickyTop: number; buildCardRadius: number; buildCardBorder: string; buildCardShadow: string;
+  buildV2: string[]; buildDefaultColor?: string; buildStickyTop: number; buildCardRadius: number; buildCardBorder: string; buildCardShadow: string;
   buildBarBackground: string; buildBarWidth: number; buildBarRadius: number;
   videoHeadingSize: number; videoMaxWidth: number; specGroupTitleSize: number; specRowSize: number; specLabelColor: string; specValueColor: string;
 }

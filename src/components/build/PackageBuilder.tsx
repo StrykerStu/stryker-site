@@ -30,6 +30,8 @@ interface Props {
   initialLength?: number;
   after?: ReactNode;
   disclaimer?: string;
+  /** Color picked at start for the trailer and bins when offered (layout.json productPage.buildDefaultColor). */
+  defaultColor?: string;
 }
 
 interface State { hitch: number; t: BuildState[]; b: BuildState | null; bins: number }
@@ -40,7 +42,7 @@ interface State { hitch: number; t: BuildState[]; b: BuildState | null; bins: nu
  * trailer's deck length), their color and options. Each part keeps its own price file and site prices;
  * the package total and the build text for the quote form cover the trailer plus every bin.
  */
-export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, binNote, productTitle, form, initialHitch, initialLength, after, disclaimer }: Props) {
+export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, binNote, productTitle, form, initialHitch, initialLength, after, disclaimer, defaultColor }: Props) {
   const PB = useMemo(() => (bin ? prepare(bin.file, bin.part.variants) : null), [bin]);
   const PT = useMemo(() => {
     const binLens = PB ? new Set(PB.variants.map((v) => v.length)) : null;
@@ -59,9 +61,9 @@ export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, bi
   const [st, setSt] = useState<State>(() => {
     const h = initialHitch ? PT.findIndex((t) => t.label.toLowerCase().startsWith(initialHitch.toLowerCase())) : -1;
     const hitch = Math.max(0, h);
-    const t = PT.map(({ P }) => { const s = initialState(P); return initialLength ? pickLength(P, s, initialLength) : s; });
+    const t = PT.map(({ P }) => { const s = initialState(P, undefined, defaultColor); return initialLength ? pickLength(P, s, initialLength) : s; });
     const L = variantOf(PT[hitch].P, t[hitch]).length;
-    const b = PB ? pickLength(PB, initialState(PB), L) : null;
+    const b = PB ? pickLength(PB, initialState(PB, undefined, defaultColor), L) : null;
     return { hitch, t, b, bins: 1 };
   });
 

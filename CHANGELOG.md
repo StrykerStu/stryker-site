@@ -4,6 +4,11 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.22 · Builds start on Black (2026-12-19)
+Every build page opens with Black picked as the color (owner): model pages, and the trailer and bins in the Roll Off
+Package builders. It is only picked where the model offers Black; the shopper can change or clear it. Set in
+layout.json `productPage.buildDefaultColor`.
+
 ## 1.21 · Options without categories (2026-12-19)
 Pages built from catalog configs (the Stryker model pages and both Roll Off Package builders) show one "Options" step
 with a single grid of option cards: no category accordions, no "Collapse all" (owner). "Clear options" shows once

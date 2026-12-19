@@ -78,6 +78,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
           crumbTarget={hub ? { href: `/collections/${hub.handle}`, title: hub.title } : undefined}
           build={
             <BuildAndPrice
+              defaultColor={dealer.layout.productPage.buildDefaultColor}
               file={file}
               shopVariants={model.variants.map((v) => ({ sku: v.sku, length: v.length, price: v.price }))}
               productTitle={model.title}
@@ -111,6 +112,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
 
         {model.package && pkg && pkg.trailers.length > 0 ? (
           <PackageBuilder
+            defaultColor={dealer.layout.productPage.buildDefaultColor}
             heading={model.package.heading}
             subheading={model.package.subheading}
             trailers={pkg.trailers}
@@ -126,6 +128,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
           />
         ) : file ? (
           <BuildAndPrice
+            defaultColor={dealer.layout.productPage.buildDefaultColor}
             file={file}
             shopVariants={model.variants.map((v) => ({ sku: v.sku, length: v.length, price: v.price }))}
             productTitle={model.title}

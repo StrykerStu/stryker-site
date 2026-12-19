@@ -296,10 +296,13 @@ export function pickLength(P: Prepared, s: BuildState, L: number): BuildState {
   return pickVariant(P, s, v.sku);
 }
 
-export function initialState(P: Prepared, preferredSku?: string): BuildState {
+/** `defaultColor` (layout.json productPage.buildDefaultColor) is picked at start when the model offers it. */
+export function initialState(P: Prepared, preferredSku?: string, defaultColor?: string): BuildState {
   const v = P.variants.find((x) => x.sku === preferredSku) || (P.D.defaultSku && P.variants.find((x) => x.sku === P.D.defaultSku)) || P.variants[0];
   const pal = palette(P);
-  return settle(P, { sku: v.sku, color: !P.D.noColor && pal.length === 1 ? pal[0][0] : null, sel: {} });
+  const want = defaultColor?.toLowerCase();
+  const color = P.D.noColor ? null : pal.length === 1 ? pal[0][0] : (want && pal.find(([n]) => n.toLowerCase() === want)?.[0]) || null;
+  return settle(P, { sku: v.sku, color, sel: {} });
 }
 
 // ---------- color ----------

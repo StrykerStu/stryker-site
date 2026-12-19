@@ -20,6 +20,8 @@ interface Props {
   after?: ReactNode;
   /** v2 layout and words (live build-and-price-line template). */
   v2?: DealerConfig["productPage"]["buildV2"];
+  /** Color picked at start when the model offers it (layout.json productPage.buildDefaultColor). */
+  defaultColor?: string;
 }
 
 /**
@@ -27,9 +29,9 @@ interface Props {
  * (assets/build-price.js): pick a length (and axle package), a color and options;
  * the "Your build" card totals list prices and the quote form receives the build as text.
  */
-export function BuildAndPrice({ file, shopVariants, productTitle, form, initialSku, after, v2 }: Props) {
+export function BuildAndPrice({ file, shopVariants, productTitle, form, initialSku, after, v2, defaultColor }: Props) {
   const P = useMemo(() => prepare(file, shopVariants), [file, shopVariants]);
-  const [s, setS] = useState<BuildState>(() => initialState(P, initialSku));
+  const [s, setS] = useState<BuildState>(() => initialState(P, initialSku, defaultColor));
 
   const update = useCallback((fn: (P: ReturnType<typeof prepare>, s: BuildState) => BuildState) => setS((cur) => fn(P, cur)), [P]);
 
