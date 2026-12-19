@@ -1,3 +1,4 @@
+import { configsFile, configsOf } from "@/lib/build-price/fromConfigs";
 /**
  * The one data layer every page reads through.
  * Models, collections, price files and package parts: the trailer catalog when CATALOG_URL and
@@ -114,6 +115,14 @@ export async function getBuildPrice(dealer: DealerConfig, key: string): Promise<
 export async function getPackage(dealer: DealerConfig, pkg: ModelPackage) {
   const parts = catalogEnabled ? await catalogPackageParts() : SAMPLE_PACKAGE_PARTS[dealer.id] ?? [];
   const load = async (handle: string) => {
+    // A catalog model with configurations (roll off bases and bins): its configs are the part's variants.
+    const model = catalogEnabled ? await getModel(dealer, handle) : undefined;
+    if (model && configsOf(model).length) {
+      const palette = model.colors?.length ? model.colors.map((c): [string, string] => [c.name, c.hex]) : dealer.productPage.buildV2.palette;
+      const file = configsFile(model, palette);
+      const variants = configsOf(model).map((c) => ({ sku: c.configCode, length: c.length!, price: c.price, compareAtPrice: c.compareAtPrice }));
+      if (file) return { part: { handle: model.handle, title: model.title, buildPrice: "", variants }, file };
+    }
     const part = parts.find((p) => p.handle === handle);
     const file = part && (await getBuildPrice(dealer, part.buildPrice));
     return part && file ? { part: scrubCopy(part), file } : undefined;

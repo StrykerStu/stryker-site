@@ -127,6 +127,8 @@ export interface ModelVariant {
   widthIn?: number;
   /** Capacity in cubic yards (roll off bins). */
   cubicYards?: number;
+  /** MSRP (PRO Fixed MSRP), when set. */
+  compareAtPrice?: number;
 }
 
 /** An option on a model: "included" comes with the build (ticked, locked); "addon" is optional at its price. */

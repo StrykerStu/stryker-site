@@ -296,6 +296,9 @@ const stryker: DealerConfig = {
   // The 50' Wedge listing held two models; the fifth wheel now has its own page (owner, 19 December 2026).
   movedVariants: [
     { from: "stryker-50-wedge-car-hauler", variants: ["54807663903009", "STR-WDG-50-5W-12K", "LPR5012K"], to: "stryker-50-fifth-wheel-low-profile-wedge" },
+    // The Roll Off Package held both hitches; the bumper pull package has its own page (owner, 19 December 2026).
+    { from: "stryker-gooseneck-roll-off-package", variants: ["53703722762529", "53703722795297", "STR-PKG-BP-14-7K", "STR-PKG-BP-16-7K"], to: "stryker-bumper-pull-roll-off-package" },
+    { from: "stryker-gooseneck-roll-off-package", param: "hitch", variants: ["bumper", "bumper-pull", "bp"], to: "stryker-bumper-pull-roll-off-package" },
   ],
   productPage: {
     // templates/product.new-glance-inventory.json → product_form_block, glance_block

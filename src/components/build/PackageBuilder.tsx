@@ -112,7 +112,9 @@ export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, bi
 
   // Step numbers: 1 hitch, then the trailer's steps, then the bins'.
   const trailerSteps = 1 + (cur.P.D.noColor ? 0 : 1) + (optionSections(cur.P, ts).length ? 1 : 0);
-  const binFirst = 2 + trailerSteps;
+  // One trailer (a package per hitch): no hitch step.
+  const oneHitch = PT.length === 1;
+  const binFirst = (oneHitch ? 1 : 2) + trailerSteps;
   const scrollTo = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
   const tSum = summary(cur.P, ts);
   const bSum = PB && st.b ? summary(PB, st.b) : null;
@@ -127,7 +129,7 @@ export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, bi
           <p>{subheading}</p>
         </div>
 
-        <section className="bp-step" aria-labelledby="bpk-step-hitch">
+        {!oneHitch && <section className="bp-step" aria-labelledby="bpk-step-hitch">
           <h3 className="bp-step__title" id="bpk-step-hitch"><span className="bp-step__num">1</span>Hitch</h3>
           <p className="bp-step__help">Pick how you tow it.</p>
           <div className="bp-lengths" role="radiogroup" aria-label="Hitch">
@@ -138,7 +140,7 @@ export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, bi
               </button>
             ))}
           </div>
-        </section>
+        </section>}
 
         <PartSteps
           key={`t${st.hitch}`}
@@ -146,7 +148,7 @@ export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, bi
           s={ts}
           update={updateTrailer}
           id={`bpk-t${st.hitch}`}
-          first={2}
+          first={oneHitch ? 1 : 2}
           lengthHeading="Trailer deck length"
           lengthHelp={`Every trailer includes all standard features.${PB ? " Bins are built to match the deck length." : ""}`}
           lengthExtra={tSave > 0 ? (

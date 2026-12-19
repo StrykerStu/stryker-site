@@ -4,6 +4,17 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.18 · Roll Off Package split into Gooseneck and Bumper Pull (2026-12-19)
+Two package models (owner), each built from catalog configs instead of Shopify price files:
+- /products/stryker-gooseneck-roll-off-package is the Stryker Gooseneck Roll Off Package: the Gooseneck Roll Off Base
+  configs (14′ and 16′; the 20′ stays off until it is its own model) with 1 to 4 matching 4' wall Roll Off Bins.
+- New /products/stryker-bumper-pull-roll-off-package is the Stryker Bumper Pull Roll Off Package (14′ and 16′), listed
+  next to it in Roll Off Builds, Trailer Info and Stryker Trailers.
+- Old links to the bumper pull package (?hitch=bumper, its Shopify variant ids or SKUs) redirect to the new page.
+- A package part may name a catalog model: its configurations and options feed the builder, so trailer and bin
+  prices come from PRO (via the catalog). A package with one trailer has no Hitch step.
+- Model variants carry their MSRP (compare-at) for Standard Price / You Save.
+
 ## 1.17 · Bumper Pull Roll Off Base page; bin tarp included (2026-12-19)
 - New /products/stryker-bumper-pull-roll-off-base on the v2 configurator from PRO SR1-14BP7K ($11,495) and SR1-16BP7K
   ($12,495), 17,500 lb Winch with Wireless Remote included ($1,000 value). Spec rows corrected for bumper pull

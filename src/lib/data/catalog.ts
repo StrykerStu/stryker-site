@@ -112,7 +112,7 @@ function toModel(m: ModelRow, groups: GroupRow[]): Model {
       id: v.id, title: v.title, sku: v.sku ?? undefined, length: v.length_ft == null ? undefined : Number(v.length_ft), price: Number(v.price ?? 0),
       configCode: v.config_code ?? undefined, axlePackage: v.axle_package ?? undefined, platform: v.platform ?? undefined,
       axleRatingLbs: num(v.axle_rating_lbs), axleCount: num(v.axle_count), tirePly: num(v.tire_ply),
-      payloadLbs: num(v.payload_lbs), gvwrLbs: num(v.gvwr_lbs), widthIn: num(v.width_in), cubicYards: num(v.cubic_yards),
+      payloadLbs: num(v.payload_lbs), gvwrLbs: num(v.gvwr_lbs), widthIn: num(v.width_in), cubicYards: num(v.cubic_yards), compareAtPrice: num(v.compare_at_price),
     })),
     // The model's picks, in the brand's order; a pick missing from the brand's list is not shown.
     colors: [...(m.brands?.brand_colors ?? [])].sort(bySort).filter((c) => m.colors?.includes(c.name)).map((c) => ({ name: c.name, hex: c.hex })),

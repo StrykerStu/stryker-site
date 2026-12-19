@@ -242,9 +242,9 @@ export interface DealerConfig {
   productPage: ProductPageConfig;
   /**
    * Model variants that moved to their own model page. A link to `from` with ?variant= naming one of `variants`
-   * (Shopify variant id, SKU or Config #) redirects to `to`, so old links keep working.
+   * (Shopify variant id, SKU or Config #), or `param` naming one, redirects to `to`, so old links keep working.
    */
-  movedVariants?: { from: string; variants: string[]; to: string }[];
+  movedVariants?: { from: string; variants: string[]; to: string; /** Query parameter to match (default "variant"). */ param?: string }[];
   /** Roll off package builder on inventory base trailers (live `inventory-rolloff` template). */
   rollOff?: RollOffConfig;
   /** Set while values are placeholders, so the site can say so in dev. */

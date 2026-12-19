@@ -134,7 +134,10 @@ export default async function ProductPage({ params, searchParams }: Props) {
     const { dealer, model, file } = loaded;
     const q = await searchParams;
     const v = q.variant, hitch = q.hitch, length = Number(q.length) || undefined;
-    const moved = typeof v === "string" && dealer.movedVariants?.find((m) => m.from === model.handle && m.variants.some((x) => x.toLowerCase() === v.toLowerCase()));
+    const moved = dealer.movedVariants?.find((m) => {
+      const val = q[m.param ?? "variant"];
+      return m.from === model.handle && typeof val === "string" && m.variants.some((x) => x.toLowerCase() === val.toLowerCase());
+    });
     if (moved) permanentRedirect(`/products/${moved.to}`);
     return (
       <>
