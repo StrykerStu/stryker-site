@@ -19,7 +19,8 @@ import { collections, facets, modelFacets } from "./collections";
 const stryker: DealerConfig = {
   id: "stryker",
   name: "Stryker Dealership Group",
-  domains: ["strykertrailers.com", "www.strykertrailers.com"],
+  // new.strykertrailers.com is the preview until cut-over; trailerswap.com falls back here (DEALER_ID) until it gets its own dealer.
+  domains: ["strykertrailers.com", "www.strykertrailers.com", "new.strykertrailers.com"],
   phone: "602-641-8777",
   logo: { src: "/dealers/stryker/logo-on-dark.png", alt: "Stryker Trailers", width: 502, height: 90, displayWidth: 300 },
   favicon: "/dealers/stryker/favicon-32.png",

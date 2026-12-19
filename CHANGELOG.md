@@ -4,6 +4,11 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.25 · new.strykertrailers.com (2026-12-19)
+The Stryker site's preview moves to new.strykertrailers.com (owner), added to the Stryker dealer's domains. Other
+hosts (trailerswap.com, the Vercel URL) still fall back to Stryker until they get a dealer of their own. Still noindex
+until cut-over (`SITE_INDEXABLE`).
+
 ## 1.24 · Stryker on unit cards, category breadcrumbs (2026-12-19)
 - Units recorded under the supplier name show "Stryker" (owner): the unit card brand line, the unit page brand line and
   structured data, and the title and description text ("Ascend SCT" → "Stryker SCT"). The recorded brand still drives
