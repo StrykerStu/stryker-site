@@ -1,9 +1,11 @@
 import type { DealerConfig } from "./types";
 import stryker from "../../../dealers/stryker/dealer";
+import defaultDealer from "../../../dealers/default/dealer";
 
-const DEALERS: DealerConfig[] = [stryker];
+const DEALERS: DealerConfig[] = [stryker, defaultDealer];
 
-const DEFAULT_DEALER = process.env.DEALER_ID ?? "stryker";
+/** A domain no dealer claims shows the clean default starter (DEALER_ID overrides it for local dev). */
+const DEFAULT_DEALER = process.env.DEALER_ID ?? "default";
 
 export function listDealers(): DealerConfig[] {
   return DEALERS;

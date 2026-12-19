@@ -28,6 +28,7 @@ import bpStrBinStd from "../../../data/sample/stryker/build-price/str-bin-std.js
 import bpStrSr1Bp from "../../../data/sample/stryker/build-price/str-sr1-bp.json";
 import bpStrSr1Gn from "../../../data/sample/stryker/build-price/str-sr1-gn.json";
 import strykerPackageParts from "../../../data/sample/stryker/package-parts.json";
+import defaultPolicies from "../../../data/sample/default/policies.json";
 import { catalogBuildPrice, catalogCollections, catalogEnabled, catalogModels, catalogPackageParts } from "./catalog";
 
 const SAMPLE_UNITS: Record<string, Unit[]> = {
@@ -44,6 +45,7 @@ const SAMPLE_PAGES: Record<string, SitePage[]> = {
 };
 const SAMPLE_POLICIES: Record<string, Policy[]> = {
   stryker: strykerPolicies as Policy[],
+  default: defaultPolicies as Policy[],
 };
 const SAMPLE_BUILD_PRICE: Record<string, Record<string, unknown>> = {
   stryker: { "hzn-fhz-gn": bpHznFhzGn, "hzn-het-bp": bpHznHetBp, "hzn-het-gn": bpHznHetGn, "hzn-hz7-gn": bpHznHz7Gn, "str-sct-gn": bpStrSctGn,
@@ -86,9 +88,24 @@ export async function getUnit(dealer: DealerConfig, handle: string): Promise<Uni
   return (await getUnits(dealer, { includeSold: true })).find((u) => u.handle === handle);
 }
 
+/** The dealer's models: the catalog (or sample models), kept to the dealer's `catalogBrands` when set. */
 export async function getModels(dealer: DealerConfig): Promise<Model[]> {
-  if (catalogEnabled) return catalogModels();
-  return SAMPLE_MODELS[dealer.id] ?? [];
+  const all = catalogEnabled ? await catalogModels() : SAMPLE_MODELS[dealer.id] ?? [];
+  if (!dealer.catalogBrands) return all;
+  const brands = new Set(dealer.catalogBrands.map((b) => b.toLowerCase()));
+  return all.filter((m) => !!m.brand && brands.has(m.brand.toLowerCase()));
+}
+
+/** Model listings this dealer can show: with `catalogBrands` set, only those holding at least one of its models. */
+async function dealerCollections(dealer: DealerConfig): Promise<ModelCollection[]> {
+  const all = (catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [];
+  if (!dealer.catalogBrands) return all;
+  const mine = new Set((await getModels(dealer)).map((m) => m.handle));
+  const byHandle = new Map(all.map((c) => [c.handle, c]));
+  const has = (c: ModelCollection, depth = 0): boolean =>
+    (c.models ?? []).some((h) => mine.has(h)) ||
+    (depth < 3 && (c.children ?? []).some((ch) => { const x = byHandle.get(ch.handle); return !!x && has(x, depth + 1); }));
+  return all.filter((c) => has(c));
 }
 
 export async function getModel(dealer: DealerConfig, handle: string): Promise<Model | undefined> {
@@ -97,13 +114,13 @@ export async function getModel(dealer: DealerConfig, handle: string): Promise<Mo
 }
 
 export async function getModelCollection(dealer: DealerConfig, handle: string): Promise<ModelCollection | undefined> {
-  const all = catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id];
-  return all?.find((c) => c.handle === handle);
+  const all = await dealerCollections(dealer);
+  return all.find((c) => c.handle === handle);
 }
 
 /** The first hub whose child grids list the model (the live breadcrumb's "Deckover Models"), if any. */
 export async function getModelHub(dealer: DealerConfig, handle: string): Promise<ModelCollection | undefined> {
-  const all = (catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [];
+  const all = await dealerCollections(dealer);
   const byHandle = new Map(all.map((c) => [c.handle, c]));
   return all.find((c) => c.kind === "hub" && (c.children ?? []).some((ch) => byHandle.get(ch.handle)?.models?.includes(handle)));
 }
@@ -115,7 +132,7 @@ export async function getModelHub(dealer: DealerConfig, handle: string): Promise
 export async function getModelCrumb(dealer: DealerConfig, model: { handle: string; category?: string }): Promise<{ handle: string; title: string } | undefined> {
   const hub = await getModelHub(dealer, model.handle);
   if (!hub) return undefined;
-  const all = (catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [];
+  const all = await dealerCollections(dealer);
   const cat = model.category?.toLowerCase();
   const grid = cat ? (hub.children ?? []).map((ch) => all.find((c) => c.handle === ch.handle))
     .find((c) => c && c.models?.includes(model.handle) && c.title.toLowerCase().startsWith(cat)) : undefined;

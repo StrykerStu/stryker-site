@@ -215,6 +215,11 @@ export interface DealerConfig {
   collections: InventoryCollection[];
   /** Sidebar filters, in display order. A price filter is always added last. */
   facets: FacetConfig[];
+  /**
+   * Catalog brands this dealer sells (model `brand`, case ignored). Leave out to show the whole catalog; `[]` shows
+   * no catalog models (the default starter).
+   */
+  catalogBrands?: string[];
   /** Logos shown under model hubs, for brands found on the hub's models. */
   brands: BrandLogo[];
   /** Blocks under model hubs (live `collection.bold-grid` template). */

@@ -4,6 +4,16 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.26 · Default starter dealer (2026-12-19)
+A clean default dealer (`dealers/default`) that every new site starts from (owner). Domains no dealer claims show it
+instead of the Stryker site (west.trailerdealer.com, trailerswap.com, the Vercel URL); `DEALER_ID` still overrides it.
+- Neutral look: charcoal header and footer, white page, one blue accent (theme.settings.json), placeholder
+  "YOUR DEALER" wordmark, plain hero, Shop Trailers listing, placeholder privacy and terms pages.
+- Dealers now pick their catalog brands (`catalogBrands`). The default has none, so no Stryker models, model
+  listings, units or pages show on it. Stryker leaves it unset and keeps the whole catalog.
+- To start a dealer: copy `dealers/default` to `dealers/<id>`, set name, domains, logo, phone, lots and
+  `catalogBrands`, and register it in `src/lib/dealers/registry.ts`.
+
 ## 1.25 · new.strykertrailers.com (2026-12-19)
 The Stryker site's preview moves to new.strykertrailers.com (owner), added to the Stryker dealer's domains. Other
 hosts (trailerswap.com, the Vercel URL) still fall back to Stryker until they get a dealer of their own. Still noindex

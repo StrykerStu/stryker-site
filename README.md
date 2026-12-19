@@ -57,8 +57,13 @@ testimonials and related units. Product JSON-LD for search.
 
 ## Adding a dealer
 
-Add `dealers/<id>/dealer.ts` + `theme.settings.json`, register it in `src/lib/dealers/registry.ts`, and add its
-sample data. Nothing in `src/` is dealer-specific.
+Copy `dealers/default` (the clean starter) to `dealers/<id>` and `public/dealers/default` to `public/dealers/<id>`.
+Set `id`, `name`, `domains`, logo, phone, lots, menus and `catalogBrands` (the catalog brands it sells), change the
+colors in `theme.settings.json`, and register it in `src/lib/dealers/registry.ts`. Then add the domain to the same
+Vercel project (Production). A domain no dealer claims shows the default starter; `DEALER_ID` overrides that.
+
+Still Stryker-only, to move into settings: the configurator's red (`--bp-red` in globals.css), the model-page
+banner button and inventory link reds (layout.ts), and the quote form host.
 
 ## Inventory listing pages
 
