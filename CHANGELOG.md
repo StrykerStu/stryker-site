@@ -11,7 +11,7 @@ and adds a line here, newest first. The live version shows at /catalog-status an
 - Menu 16px, 32px apart, chevron arrows, current section underlined; dropdowns 298px wide with 45px rows.
 - Phones: larger menu button, centered logo, tap-to-call icon.
 - Breadcrumbs 14px with ">" chevrons. Letter spacing 0 site-wide (Shopify's custom styles), setting `text.letterSpacing`.
-- Not copied: Log in and My Garage (the new site has no customer accounts).
+- Left off by decision: My Garage (not needed) and Log in (not for now).
 
 ## 1.1 · Shopify width and product cards (2026-12-19)
 - New settings file `dealers/stryker/layout.json` (widths, spacing, columns, text sizes), listed on /design.
