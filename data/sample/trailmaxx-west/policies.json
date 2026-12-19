@@ -1,0 +1,14 @@
+[
+  {
+    "handle": "privacy-policy",
+    "title": "Privacy policy",
+    "bodyHtml": "<p><strong>Placeholder.</strong> Replace this with the dealer's own privacy policy. The default starter ships without one.</p>",
+    "updatedAt": "2026-12-19T00:00:00Z"
+  },
+  {
+    "handle": "terms-of-service",
+    "title": "Terms of service",
+    "bodyHtml": "<p><strong>Placeholder.</strong> Replace this with the dealer's own terms of service. The default starter ships without one.</p>",
+    "updatedAt": "2026-12-19T00:00:00Z"
+  }
+]

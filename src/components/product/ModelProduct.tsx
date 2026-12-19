@@ -10,7 +10,7 @@ import { Pqr } from "@/components/product/Pqr";
 import { ProductLineSpecs } from "@/components/product/ProductLineSpecs";
 import { Reviews } from "@/components/product/Reviews";
 import type { BuildPriceFile } from "@/lib/build-price/types";
-import { getModelCrumb, getModelUnits, getPackage, getUnits, type Model } from "@/lib/data";
+import { getModelCollection, getModelCrumb, getModelUnits, getPackage, getUnits, type Model } from "@/lib/data";
 import type { DealerConfig } from "@/lib/dealers/types";
 import { moneyWhole } from "@/lib/format";
 import { getCollection, matchesCollection } from "@/lib/listing";
@@ -43,6 +43,8 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
   const picked = want ? model.variants.find((v) => v.sku?.toLowerCase() === want || v.configCode?.toLowerCase() === want) : undefined;
   const initialSku = picked && (file?.variants.some((x) => x.sku === picked.configCode) ? picked.configCode : picked.sku);
   const pkg = model.package ? await getPackage(dealer, model.package) : undefined;
+  // No inventory listing for this model on this dealer: the crumb points at its model listing instead.
+  const modelCrumb = collection ? undefined : (await getModelCrumb(dealer, model)) ?? (await getModelCollection(dealer, "build-a-trailer"));
   const quoteForm = { src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title };
   const specs = model.details.filter((g) => !g.options);
   const optionSpecs = model.details.filter((g) => g.options);
@@ -100,7 +102,9 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
         <nav aria-label="Breadcrumb" className="breadcrumb">
           <Link href="/">Home</Link>
           <span aria-hidden="true">›</span>
-          {collection ? <Link href={`/collections/${collection.handle}`}>{model.category ?? collection.title}</Link> : <span>{model.category ?? "Build a Trailer"}</span>}
+          {collection ? <Link href={`/collections/${collection.handle}`}>{model.category ?? collection.title}</Link>
+            : modelCrumb ? <Link href={`/collections/${modelCrumb.handle}`}>{modelCrumb.title}</Link>
+            : <span>{model.category ?? "Build a Trailer"}</span>}
         </nav>
 
         <header className="pdp__header">

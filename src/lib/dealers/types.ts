@@ -243,7 +243,13 @@ export interface DealerConfig {
    * The quote form, embedded as an iframe as on the live site. Submitting it creates the
    * customer portal in PRO. The host posts `stryker:resize` and `stryker:lead_submitted`.
    */
+  /**
+   * Quote form embedded from the dealer's form host. With `origin` empty there is no form host: the quote box shows
+   * a button linking to `src` (tel:, mailto: or a contact page; anything after ? or & is dropped) labelled `title`.
+   */
   leadForm: { src: string; origin: string; title: string; refParam: string };
+  /** Dealer's own titles for catalog model listings, by handle (e.g. build-a-trailer → "Trail Maxx Trailers"). */
+  modelCollectionTitles?: Record<string, string>;
   productPage: ProductPageConfig;
   /**
    * Model variants that moved to their own model page. A link to `from` with ?variant= naming one of `variants`

@@ -29,6 +29,7 @@ import bpStrSr1Bp from "../../../data/sample/stryker/build-price/str-sr1-bp.json
 import bpStrSr1Gn from "../../../data/sample/stryker/build-price/str-sr1-gn.json";
 import strykerPackageParts from "../../../data/sample/stryker/package-parts.json";
 import defaultPolicies from "../../../data/sample/default/policies.json";
+import trailMaxxWestPolicies from "../../../data/sample/trailmaxx-west/policies.json";
 import { catalogBuildPrice, catalogCollections, catalogEnabled, catalogModels, catalogPackageParts } from "./catalog";
 
 const SAMPLE_UNITS: Record<string, Unit[]> = {
@@ -46,6 +47,7 @@ const SAMPLE_PAGES: Record<string, SitePage[]> = {
 const SAMPLE_POLICIES: Record<string, Policy[]> = {
   stryker: strykerPolicies as Policy[],
   default: defaultPolicies as Policy[],
+  "trailmaxx-west": trailMaxxWestPolicies as Policy[],
 };
 const SAMPLE_BUILD_PRICE: Record<string, Record<string, unknown>> = {
   stryker: { "hzn-fhz-gn": bpHznFhzGn, "hzn-het-bp": bpHznHetBp, "hzn-het-gn": bpHznHetGn, "hzn-hz7-gn": bpHznHz7Gn, "str-sct-gn": bpStrSctGn,
@@ -98,7 +100,10 @@ export async function getModels(dealer: DealerConfig): Promise<Model[]> {
 
 /** Model listings this dealer can show: with `catalogBrands` set, only those holding at least one of its models. */
 async function dealerCollections(dealer: DealerConfig): Promise<ModelCollection[]> {
-  const all = (catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [];
+  const titles = dealer.modelCollectionTitles ?? {};
+  const rename = <T extends { handle: string; title: string }>(c: T): T => (titles[c.handle] ? { ...c, title: titles[c.handle] } : c);
+  const all = ((catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [])
+    .map((c) => ({ ...rename(c), children: c.children?.map(rename) }));
   if (!dealer.catalogBrands) return all;
   const mine = new Set((await getModels(dealer)).map((m) => m.handle));
   const byHandle = new Map(all.map((c) => [c.handle, c]));

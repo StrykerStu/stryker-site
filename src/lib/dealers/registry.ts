@@ -1,8 +1,9 @@
 import type { DealerConfig } from "./types";
 import stryker from "../../../dealers/stryker/dealer";
 import defaultDealer from "../../../dealers/default/dealer";
+import trailMaxxWest from "../../../dealers/trailmaxx-west/dealer";
 
-const DEALERS: DealerConfig[] = [stryker, defaultDealer];
+const DEALERS: DealerConfig[] = [stryker, trailMaxxWest, defaultDealer];
 
 /** A domain no dealer claims shows the clean default starter (DEALER_ID overrides it for local dev). */
 const DEFAULT_DEALER = process.env.DEALER_ID ?? "default";

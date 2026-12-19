@@ -4,6 +4,17 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.27 · Trail Maxx dealer (2026-12-19)
+A Trail Maxx dealer site at west.trailerdealer.com (`dealers/trailmaxx-west`, owner), copied from the default starter.
+Live without a password and not indexable (`SITE_INDEXABLE` stays unset).
+- Shows Trail Maxx catalog models only (`catalogBrands: ["Trail Maxx"]`); draft models stay hidden until made active.
+- Menu: Trail Maxx Trailers (model listing) and Shop Inventory (empty until it has an inventory feed).
+- Quote box: a dealer with no form host (`leadForm.origin` empty) now shows a call button instead of an embedded
+  form, so this site never sends leads to Stryker's form host.
+- Dealers can retitle catalog model listings (`modelCollectionTitles`): here build-a-trailer reads "Trail Maxx Trailers".
+- Model pages with no inventory listing on the dealer link their breadcrumb to their model listing.
+- Placeholders still: business name ("Trailer Dealer West"), phone, wordmark logo, lots, colors.
+
 ## 1.26 · Default starter dealer (2026-12-19)
 A clean default dealer (`dealers/default`) that every new site starts from (owner). Domains no dealer claims show it
 instead of the Stryker site (west.trailerdealer.com, trailerswap.com, the Vercel URL); `DEALER_ID` still overrides it.

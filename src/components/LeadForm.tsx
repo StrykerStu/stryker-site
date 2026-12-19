@@ -41,6 +41,15 @@ export function LeadForm({ src, origin, title, retryLabel = "Get Quick Quote" }:
     return () => window.removeEventListener("message", onMessage);
   }, [origin]);
 
+  if (!origin) {
+    // No form host: a plain contact button (dealer.leadForm with an empty origin).
+    return (
+      <div className="lead-form" data-state="ready">
+        <a className="button button--primary lead-form__retry" href={src.replace(/[?&].*$/, "")}>{title}</a>
+      </div>
+    );
+  }
+
   return (
     <div className="lead-form" data-state={state}>
       {state === "loading" && (
