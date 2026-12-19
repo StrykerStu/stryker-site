@@ -110,6 +110,15 @@ export interface ProductPageConfig {
   lineSpecs: {
     breadcrumb: { before: string; link: string; href: string; after: string }; inventoryButton: string; expertsHeading: string; phone: string; phoneHref: string;
     banners: { title: string; text: string; icon: string; background: string; art?: string; button?: { label: string; href: string } }[];
+    /** Featured Video heading in the gray band. */
+    videoHeading: string;
+  };
+  /** Words of the v2 build & price configurator (models listed in layout.json productPage.buildV2). */
+  buildV2: {
+    heading: string; intro: string; lengthHelp: string; colorHelp: string; noColor: string;
+    includedHeading: string; includedNote: string; optionsHeading: string;
+    summaryEyebrow: string; pickColor: string; standardFeatures: string; optionsAdded: string; noneYet: string; addInStep: string;
+    finePrint: string; formReady: string; barButton: string;
   };
 }
 

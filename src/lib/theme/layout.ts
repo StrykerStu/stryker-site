@@ -44,13 +44,18 @@ export interface ProductPageLayout {
   glanceGap: number; glanceIconSize: number; glanceIconGap: number; glanceLabelSize: number; glanceValueSize: number;
   colorSwatches: Record<string, string>;
   bannersGap: number; bannersFrom: number; bannerRadius: number; bannerBackground: string; bannerTitleSize: number; bannerTextSize: number;
-  bandBackground: string; bandPadding: number; bandPaddingMobile: number;
+  bandBackground: string; bandPadding: number; bandPaddingMobile: number; bandPaddingFrom: number; /** The band is white on phones (live page). */ bandWhiteUpTo: number;
   featuresHeading: string; featuresHeadingSize: number; featuresHeadingSizeMobile: number;
   featureColumnsWide: number; featureColumnsWideFrom: number; featureColumnsMedium: number; featureColumnsMediumFrom: number;
   featureGapDown: number; featureGapAcross: number; featureRadius: number; featureShadow: string;
   featurePadding: number; featureTitleSize: number; featureTitleLine: number; featureTitleUppercase: boolean; featureTextSize: number; featureTextLine: number;
   detailsHeadingSize: number; detailsUnderline: string; detailsGapAbove: number; detailsBoxPadding: number; detailsTextSize: number; detailsTextLine: number;
-  specColumns: number; specColumnsFrom: number; specGap: number; specGroupTitleSize: number; specRowSize: number; specLabelColor: string; specValueColor: string;
+  specColumns: number; specColumnsBuildWideFrom: number; specColumnsBuildMedium: number; specColumnsFrom: number; specGap: number;
+  specOptionsBackground: string; specOptionsPadding: number; specOptionsRadius: number;
+  /** Model handles on the v2 configurator (build-and-price-line in this shell). */
+  buildV2: string[]; buildStickyTop: number; buildCardRadius: number; buildCardBorder: string; buildCardShadow: string;
+  buildBarBackground: string; buildBarWidth: number; buildBarRadius: number;
+  videoHeadingSize: number; videoMaxWidth: number; specGroupTitleSize: number; specRowSize: number; specLabelColor: string; specValueColor: string;
 }
 
 const px = (n: unknown) => `${Number(n)}px`;
@@ -237,7 +242,8 @@ ${up(p.bannersFrom)} { .pls__banner-button { font-size: 18px; } }
 .pls__banner-art { position: absolute; right: 0; bottom: 0; width: 143px; height: auto; }
 
 .pls__band { background: ${p.bandBackground}; padding: ${px(p.bandPaddingMobile)} 0 0; }
-${up(p.galleryGridFrom)} { .pls__band { padding: ${px(p.bandPadding)} 0; } }
+${up(p.bandPaddingFrom)} { .pls__band { padding: ${px(p.bandPadding)} 0; } }
+@media (max-width: ${p.bandWhiteUpTo}px) { .pls__band { background: #fff; } }
 .pls__features-title { margin: 0 0 32px; font-size: ${px(p.featuresHeadingSizeMobile)}; line-height: 34px; font-weight: 800; }
 ${up(p.galleryGridFrom)} { .pls__features-title { font-size: ${px(p.featuresHeadingSize)}; } }
 .pls__features { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: ${px(p.featureGapDown)} ${px(p.featureGapAcross)}; }
@@ -256,15 +262,35 @@ ${up(p.featureColumnsWideFrom)} { .pls__features { grid-template-columns: repeat
 .pls__details-title { display: inline-block; margin: 0 0 16px; font-size: ${px(p.detailsHeadingSize)}; line-height: 1.475; font-weight: 700; text-transform: uppercase; border-bottom: ${p.detailsUnderline}; }
 .pls__details-box { background: #fff; padding: ${px(p.detailsBoxPadding)}; }
 .pls__details-text { margin: 0 0 20px; font-size: ${px(p.detailsTextSize)}; line-height: ${px(p.detailsTextLine)}; }
-.pls__specs { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 ${px(p.specGap)}; }
-${up(p.specColumnsFrom)} { .pls__specs { grid-template-columns: repeat(${p.specColumns}, minmax(0, 1fr)); } }
-.pls__spec-group { margin-bottom: 16px; }
+.pls__specs { column-gap: ${px(p.specGap)}; }
+${up(p.specColumnsFrom)} { .pls__specs { column-count: ${p.specColumns}; } .pls--build .pls__specs { column-count: ${p.specColumnsBuildMedium}; } }
+${up(p.specColumnsBuildWideFrom)} { .pls--build .pls__specs { column-count: ${p.specColumns}; } }
+.pls__spec-group { margin-bottom: 15px; break-inside: avoid; }
+.pls__spec-group--options dl { background: ${p.specOptionsBackground}; padding: ${px(p.specOptionsPadding)}; border-radius: ${px(p.specOptionsRadius)}; }
 .pls__spec-group h3 { margin: 0 0 8px; font-size: ${px(p.specGroupTitleSize)}; font-weight: 800; text-transform: uppercase; }
 .pls__spec-group dl { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .pls__spec-group dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; font-size: ${px(p.specRowSize)}; line-height: 16px; font-weight: 600; }
 .pls__spec-group dt { padding-left: 8px; color: ${p.specLabelColor}; text-transform: uppercase; }
 .pls__spec-group dt::after { content: ":"; }
 .pls__spec-group dd { margin: 0; color: ${p.specValueColor}; display: flex; flex-direction: column; }
-.pls__options-title { font-size: 24px; font-weight: 800; margin: 16px 0; }
+.pls__video { margin-bottom: 32px; }
+.pls__video h2 { margin: 0 0 32px; font-size: ${px(p.featuresHeadingSizeMobile)}; line-height: 34px; font-weight: 800; }
+${up(p.galleryGridFrom)} { .pls__video h2 { font-size: ${px(p.videoHeadingSize)}; } }
+.pls__video-frame { max-width: ${px(p.videoMaxWidth)}; aspect-ratio: 16 / 9; }
+.pls__video-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* build-and-price-line in this shell: configurator beside a sticky summary and quote card. */
+.pls__build { padding-bottom: 49px; }
+.pls__build .bp { margin-top: 0; gap: 16px; }
+${up(p.sidebarFrom)} {
+  .pls__build .bp { grid-template-columns: minmax(0, 1fr) ${px(p.sidebarWidth)}; column-gap: ${px(p.sidebarGap)}; align-items: start; }
+  .pls__build .bp__aside { position: sticky; top: var(--bp-sticky-top, ${px(p.buildStickyTop)}); max-height: none; overflow: visible; }
+}
+.pls__build .bp-sum2, .pls__build .bp-quote { border: ${p.buildCardBorder}; border-radius: ${px(p.buildCardRadius)}; box-shadow: ${p.buildCardShadow}; overflow: hidden; }
+.pls__build .bp-quote { background: ${p.sidebarBackground}; padding: 20px; }
+.pls__build .bp-quote .lead-form { min-height: 452px; }
+@media (max-width: 749px) { .bp--v2 .bp-opt.is-incl .bp-opt__main { padding: 9px 4px; } }
+.bp-bar--v2 { background: ${p.buildBarBackground}; }
+${up(750)} { .bp-bar.bp-bar--v2 { width: min(${px(p.buildBarWidth)}, calc(100% - 32px)); border-radius: ${px(p.buildBarRadius)}; } }
 `;
 }

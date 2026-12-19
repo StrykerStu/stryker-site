@@ -1,8 +1,9 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { LeadForm } from "@/components/LeadForm";
 import type { BuildPriceFile } from "@/lib/build-price/types";
+import type { DealerConfig } from "@/lib/dealers/types";
 import { PartSteps } from "@/components/build/PartSteps";
 import { useQuoteForm } from "@/components/build/useQuoteForm";
 import { buildText, initialState, modelLabel, palette, prepare, removeOption, summary, usd, type BuildState } from "@/lib/build-price/engine";
@@ -17,6 +18,8 @@ interface Props {
   initialSku?: string;
   /** Shown under the configurator steps (e.g. the "Price. Qualify. Reserve." block). */
   after?: ReactNode;
+  /** v2 layout and words (live build-and-price-line template). */
+  v2?: DealerConfig["productPage"]["buildV2"];
 }
 
 /**
@@ -24,7 +27,7 @@ interface Props {
  * (assets/build-price.js): pick a length (and axle package), a color and options;
  * the "Your build" card totals list prices and the quote form receives the build as text.
  */
-export function BuildAndPrice({ file, shopVariants, productTitle, form, initialSku, after }: Props) {
+export function BuildAndPrice({ file, shopVariants, productTitle, form, initialSku, after, v2 }: Props) {
   const P = useMemo(() => prepare(file, shopVariants), [file, shopVariants]);
   const [s, setS] = useState<BuildState>(() => initialState(P, initialSku));
 
@@ -40,6 +43,23 @@ export function BuildAndPrice({ file, shopVariants, productTitle, form, initialS
 
   const { formSrc, stale, refresh, quoteRef, totalRef, bar } = useQuoteForm(form.src, buildText(P, s, productTitle));
 
+  // v2: an aside taller than the window sticks by its bottom edge (live --pls-sticky-top), so the form can be reached.
+  const asideRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const el = asideRef.current;
+    if (!v2 || !el) return;
+    const fit = () => {
+      const over = el.offsetHeight - window.innerHeight;
+      if (over > -110) el.style.setProperty("--bp-sticky-top", `${-over}px`);
+      else el.style.removeProperty("--bp-sticky-top");
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    window.addEventListener("resize", fit);
+    return () => { ro.disconnect(); window.removeEventListener("resize", fit); };
+  }, [v2]);
+
   const sum = summary(P, s);
   const colors = palette(P);
   const colorStep = !file.noColor;
@@ -47,6 +67,113 @@ export function BuildAndPrice({ file, shopVariants, productTitle, form, initialS
   const priceWord = file.priceWord || "List price";
   const label = modelLabel(P, s);
   const scrollTo = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+
+  if (v2) {
+    const chips = (
+      <p className="bp-chips">
+        <span className="bp-chip">{label}</span>
+        {colorStep && (s.color
+          ? <span className="bp-chip"><span className="bp-chip__dot" style={{ background: colors.find((c) => c[0] === s.color)?.[1] }} />{s.color}</span>
+          : <button type="button" className="bp-chip bp-chip--add" onClick={() => scrollTo("bp-color")}>{v2.pickColor}</button>)}
+      </p>
+    );
+    const premium = sum.color > 0 ? [{ key: "_color", name: `Premium color: ${s.color}`, price: "+" + usd(sum.color) }] : [];
+    const added = [...premium, ...sum.added];
+    const optsLabel = `${sum.added.length} option${sum.added.length === 1 ? "" : "s"}`;
+    return (
+      <div className="bp bp--v2">
+        <div className="bp__main">
+          <div className="bp-intro">
+            <h2 className="bp__heading">{v2.heading}</h2>
+            <p>{v2.intro}</p>
+          </div>
+          <div className="bp-steps">
+            <PartSteps P={P} s={s} update={update} id="bp" lengthHelp={file.step1Help ?? v2.lengthHelp} colorHelp={file.colorNote ?? v2.colorHelp}
+              optionsHeading={v2.optionsHeading} v2={v2} />
+          </div>
+          {after && <div className="bp-after">{after}</div>}
+        </div>
+
+        <aside className="bp__aside" ref={asideRef}>
+          <div className="bp-sum2" aria-live="polite">
+            <div className="bp-sum2__head">
+              <small>{v2.summaryEyebrow}</small>
+              <h3>{productTitle}</h3>
+              {chips}
+            </div>
+            <div className="bp-sum2__price" ref={totalRef}>
+              <span>{priceWord} as built</span>
+              <strong>{sum.base ? usd(sum.total) : "On quote"}</strong>
+              {sum.base > 0 && sum.opt > 0 && <small>{usd(sum.base)} base + {usd(sum.opt)} options</small>}
+            </div>
+            <div className="bp-sum2__body">
+              {sum.canAdd && (
+                <>
+                  <p className="bp-sum2__sh"><span>{v2.optionsAdded}</span><b>{added.length}</b></p>
+                  {added.length ? (
+                    <ul className="bp-sum2__list">
+                      {added.map((a) => (
+                        <li key={a.key}>
+                          <span>{a.name}</span><b>{a.price}</b>
+                          {a.key !== "_color" && (
+                            <button type="button" className="bp-x" aria-label={`Remove ${a.name}`} onClick={() => update((P, s) => removeOption(P, s, a.key))}>
+                              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" /></svg>
+                            </button>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="bp-sum2__empty">{v2.noneYet} <button type="button" className="link-button" onClick={() => scrollTo("bp-options")}>{v2.addInStep.replace("{n}", String(colorStep ? 3 : 2))}</button></p>
+                  )}
+                </>
+              )}
+              {sum.standardCount > 0 && (
+                <details className={`bp-sum2__std${sum.canAdd ? "" : " is-only"}`} open={!sum.canAdd}>
+                  <summary><span>{v2.standardFeatures}{sum.upgradedCount ? ` · ${sum.upgradedCount} upgraded` : ""}</span><b>{sum.standardCount}</b></summary>
+                  <div className="bp-sum2__stdbody">
+                    {sum.upgraded.length > 0 && (
+                      <>
+                        <p className="bp-sum2__g">Upgraded on your build</p>
+                        <ul className="bp-sum2__list">{sum.upgraded.map((r) => <li key={r.label} className="is-up"><span>{r.label}</span><b><s>{r.value}</s>{r.upgradedTo}</b></li>)}</ul>
+                      </>
+                    )}
+                    {sum.standardGroups.map((g) => (
+                      <div key={g.title}>
+                        <p className="bp-sum2__g">{g.title}</p>
+                        <ul className="bp-sum2__list">{g.rows.map((r, i) => <li key={r.label + i}><span>{r.label}</span><b>{r.value}</b></li>)}</ul>
+                      </div>
+                    ))}
+                  </div>
+                </details>
+              )}
+            </div>
+            <p className="bp-sum2__fine">{v2.finePrint}</p>
+          </div>
+
+          <div className="bp-quote" id="bp-quote" ref={quoteRef}>
+            <p className="bp-quote__note">
+              {stale ? (
+                <>You&apos;ve changed your build since you started the form.{" "}
+                  <button type="button" className="link-button" onClick={refresh}>
+                    Update the form with your changes
+                  </button>{" "}(you&apos;ll re-enter your details).</>
+              ) : v2.formReady}
+            </p>
+            <LeadForm key={formSrc} src={formSrc} origin={form.origin} title={form.title} />
+          </div>
+        </aside>
+
+        <div className={`bp-bar bp-bar--v2${bar ? " is-on" : ""}`} aria-hidden={!bar}>
+          <div className="bp-bar__text">
+            <small>{priceWord} as built · {label} · {optsLabel}</small>
+            <strong>{sum.base ? usd(sum.total) : "On quote"}</strong>
+          </div>
+          <button type="button" className="bp-bar__button" tabIndex={bar ? 0 : -1} onClick={() => scrollTo("bp-quote")}>{v2.barButton}</button>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="bp">

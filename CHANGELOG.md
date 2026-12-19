@@ -4,6 +4,26 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.5 · Hotshot Elite: build & price v2 (2026-12-19)
+/products/hotshot107-non-cdl (Shopify template `build-and-price-line`) now matches strykertrailers.com.
+Models on the new layout are listed in layout.json `productPage.buildV2` (only the HSE for now); other build models
+keep the older layout until each is matched. Words under `productPage.buildV2` and `lineSpecs.videoHeading` in dealer.ts.
+- Same page shell as 1.3: breadcrumb, 36px title, wide gallery. The breadcrumb links to the model's hub when it has one
+  ("See more **Deckover Models** for sale" → /collections/deckover-trailers); otherwise the brand page as before.
+- Configurator beside a sticky right column (380px): "Configure your trailer" with intro, numbered steps with help text,
+  length cards with a red check, round color swatches with the picked color named at the right ("No color picked yet").
+- When every option comes with the model (the HSE's six upgrades) step 3 is "Included": "Included with every build at
+  no extra charge.", green checks in two columns, nothing to click. Otherwise "Upgrades & options" with red boxes.
+- "Your build" card: chips (length, color or "+ Pick a color"), "Price as built" in red, Standard features (open, grouped,
+  with a count) when nothing can be added, else "Options added" first; fine print about delivery, tax, tag and registration.
+  Quote card under it (gray, "Your build is attached…"). A column taller than the window sticks by its bottom edge.
+- Dark floating bar "Price as built · 40′ · 0 options" + red "Get my quote" when neither the price nor the form is on screen.
+- Price. Qualify. Reserve. under the configurator; its payment tiles now have icons and step labels their 1.25 line height (all pages, as on Shopify).
+- Gray band opens with "Featured Video" (900px, from the catalog), then Product Features and PRODUCT DETAILS.
+- Product Details: spec groups flow down columns as Shopify lays them out (build pages 2 across from 769px, 3 from
+  1366px; product-line-specs pages 3 from 769px; 1 on phones), and an OPTIONS group sits in a gray box in its column. The band is white on phones (≤550px) and its 64px padding starts at 991px.
+- Catalog: the HSE's OPTIONS spec group (Toolbox Mount, Winch System, Securement) split back out of Frame & Construction.
+
 ## 1.4 · Own icons, brand breadcrumb link (2026-12-19)
 - Spec icons (all 23) copied from Shopify into the catalog's storage (`catalog/icons/`); the site no longer loads them from Shopify.
 - Model page breadcrumb: "See more **Stryker Trailers** for sale", the brand name linking to /collections/stryker-trailers, as on Shopify.

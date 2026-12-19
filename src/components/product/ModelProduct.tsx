@@ -8,7 +8,7 @@ import { Pqr } from "@/components/product/Pqr";
 import { ProductLineSpecs } from "@/components/product/ProductLineSpecs";
 import { Reviews } from "@/components/product/Reviews";
 import type { BuildPriceFile } from "@/lib/build-price/types";
-import { getModelUnits, getPackage, getUnits, type Model } from "@/lib/data";
+import { getModelHub, getModelUnits, getPackage, getUnits, type Model } from "@/lib/data";
 import type { DealerConfig } from "@/lib/dealers/types";
 import { moneyWhole } from "@/lib/format";
 import { getCollection, matchesCollection } from "@/lib/listing";
@@ -60,6 +60,30 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
       <>
         <ProductLineSpecs dealer={dealer} model={model} formSrc={formSrc}
           inventoryHref={collection ? `/collections/${collection.handle}` : undefined} />
+        {units.length > 0 && inventory}
+        <Reviews reviews={reviews} />
+      </>
+    );
+  }
+
+  // Live `build-and-price-line` with the v2 configurator, in the same page shell.
+  if (file && !model.package && dealer.layout.productPage.buildV2.includes(model.handle)) {
+    const hub = await getModelHub(dealer, model.handle);
+    return (
+      <>
+        <ProductLineSpecs dealer={dealer} model={model} formSrc={formSrc}
+          crumbTarget={hub ? { href: `/collections/${hub.handle}`, title: hub.title } : undefined}
+          build={
+            <BuildAndPrice
+              file={file}
+              shopVariants={model.variants.map((v) => ({ sku: v.sku, length: v.length, price: v.price }))}
+              productTitle={model.title}
+              form={quoteForm}
+              initialSku={initialSku}
+              after={pqr && <Pqr pqr={pqr} />}
+              v2={dealer.productPage.buildV2}
+            />
+          } />
         {units.length > 0 && inventory}
         <Reviews reviews={reviews} />
       </>

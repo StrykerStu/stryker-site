@@ -7,14 +7,20 @@ import type { DealerConfig } from "@/lib/dealers/types";
 type SpecGroup = Model["details"][number];
 
 /**
- * The live `product-line-specs` template (models with no options, e.g. the water tankers):
+ * The live `product-line-specs` template (models with no options, e.g. the water tankers), and the
+ * same shell for `build-and-price-line` models on the v2 configurator (`build`: shown in place of
+ * At a Glance, the quote box and the banners; the band then opens with Featured Video).
+ * Product-line-specs:
  * breadcrumb and title, a wide gallery, "At a Glance" with colors beside a quote box
  * (form, Shop Inventory, Experts Available), the delivery and finance banners, then a gray
  * band with Product Features and Product Details. Sizes are in dealers/<id>/layout.json
  * (productPage); words and links in dealer.productPage.lineSpecs.
  */
-export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after }: {
+export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after, build, crumbTarget }: {
   dealer: DealerConfig; model: Model; formSrc: string; inventoryHref?: string; after?: React.ReactNode;
+  build?: React.ReactNode;
+  /** The breadcrumb's collection (e.g. the model's hub); the brand's model page when not set. */
+  crumbTarget?: { href: string; title: string };
 }) {
   const content = dealer.productPage.lineSpecs;
   const settings = dealer.layout.productPage;
@@ -23,20 +29,20 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after 
     const m = c.match(/^(.*?)\s*\((#[0-9a-f]{3,8})\)$/i);
     return m ? { name: m[1], hex: m[2] } : { name: c, hex: settings.colorSwatches[c] ?? "#cccccc" };
   });
-  const specs = model.details.filter((g) => !g.options);
-  const optionSpecs = model.details.filter((g) => g.options);
   const brand = model.brand ?? dealer.name;
   const crumb = content.breadcrumb;
-  const crumbHref = crumb.href.replace("{brand}", brand.toLowerCase().replace(/[^a-z0-9]+/g, "-"));
+  const crumbHref = crumbTarget?.href ?? crumb.href.replace("{brand}", brand.toLowerCase().replace(/[^a-z0-9]+/g, "-"));
+  const crumbText = crumbTarget?.title ?? crumb.link.replace("{brand}", brand);
+  const videoId = model.video && youtubeId(model.video);
 
   return (
-    <div className="pls">
+    <div className={`pls${build ? " pls--build" : ""}`}>
       <div className="pls__head">
         <div className="pls__width pls__titles">
           <nav aria-label="Breadcrumb" className="breadcrumb pls__crumbs">
             <Link href="/" className="pls__home">Home</Link>
             <span aria-hidden="true" className="pls__home">›</span>
-            <span>{crumb.before} <Link href={crumbHref}>{crumb.link.replace("{brand}", brand)}</Link> {crumb.after}</span>
+            <span>{crumb.before} <Link href={crumbHref}>{crumbText}</Link> {crumb.after}</span>
           </nav>
           <h1 className="pls__title">{model.title}</h1>
         </div>
@@ -45,6 +51,7 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after 
         </div>
       </div>
 
+      {build ? <div className="pls__width pls__build">{build}</div> : (
       <div className="pls__width">
         <div className="pls__main">
           <div className="pls__glance">
@@ -110,9 +117,19 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after 
           ))}
         </div>
       </div>
+      )}
 
       <section className="pls__band">
         <div className="pls__width">
+          {videoId && (
+            <section className="pls__video" aria-labelledby="pls-video">
+              <h2 id="pls-video">{content.videoHeading}</h2>
+              <div className="pls__video-frame">
+                <iframe src={`https://www.youtube-nocookie.com/embed/${videoId}`} title={`${model.title} video`} loading="lazy"
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
+              </div>
+            </section>
+          )}
           {(model.cards?.length ?? 0) > 0 && (
             <section aria-labelledby="pls-features">
               <h2 id="pls-features" className="pls__features-title">{settings.featuresHeading}</h2>
@@ -138,18 +155,12 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after 
             </section>
           )}
 
-          {specs.length > 0 && (
+          {model.details.length > 0 && (
             <section className="pls__details" aria-labelledby="pls-details">
               <h2 id="pls-details" className="pls__details-title">Product Details</h2>
               <div className="pls__details-box">
                 {model.description && <p className="pls__details-text">{model.description}</p>}
-                <SpecColumns groups={specs} columns={settings.specColumns} />
-                {optionSpecs.length > 0 && (
-                  <>
-                    <h3 className="pls__options-title">Options</h3>
-                    <SpecColumns groups={optionSpecs} columns={settings.specColumns} />
-                  </>
-                )}
+                <SpecColumns groups={model.details} />
               </div>
             </section>
           )}
@@ -160,57 +171,33 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after 
   );
 }
 
-/** Groups split into contiguous columns of about equal height, in order (as the live page reads). */
-function SpecColumns({ groups, columns }: { groups: SpecGroup[]; columns: number }) {
+/**
+ * Spec groups flowing down CSS columns, as the live page lays them out (column-count with
+ * break-inside: avoid); an options group sits in a gray box. Column counts are in layout.json.
+ */
+function SpecColumns({ groups }: { groups: SpecGroup[] }) {
   return (
     <div className="pls__specs">
-      {splitColumns(groups, columns).map((col, i) => (
-        <div key={i} className="pls__spec-col">
-          {col.map((g, j) => (
-            <div key={g.title + j} className="pls__spec-group">
-              <h3>{g.title}</h3>
-              <dl>
-                {g.rows.map((r, k) => (
-                  <div key={r.label + k}>
-                    <dt>{r.label}</dt>
-                    <dd>{r.value.split("\n").map((line, n) => <span key={n}>{line}</span>)}</dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          ))}
+      {groups.map((g, j) => (
+        <div key={g.title + j} className={`pls__spec-group${g.options ? " pls__spec-group--options" : ""}`}>
+          <h3>{g.title}</h3>
+          <dl>
+            {g.rows.map((r, k) => (
+              <div key={r.label + k}>
+                <dt>{r.label}</dt>
+                <dd>{r.value.split("\n").map((line, n) => <span key={n}>{line}</span>)}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       ))}
     </div>
   );
 }
 
-/** Smallest tallest-column split of groups into `n` contiguous columns; a heading counts as two rows. */
-export function splitColumns<T extends { rows: unknown[] }>(groups: T[], n: number): T[][] {
-  const w = groups.map((g) => g.rows.length + 2);
-  const cols = Math.max(1, Math.min(n, groups.length));
-  const sum = (a: number, b: number) => w.slice(a, b).reduce((s, x) => s + x, 0);
-  // best[k][i]: least possible tallest column placing groups i.. into k columns
-  const memo = new Map<string, { h: number; cut: number }>();
-  const best = (k: number, i: number): { h: number; cut: number } => {
-    const key = `${k}:${i}`;
-    if (memo.has(key)) return memo.get(key)!;
-    let r = { h: sum(i, w.length), cut: w.length };
-    if (k > 1) for (let j = i + 1; j <= w.length - (k - 1); j++) {
-      const h = Math.max(sum(i, j), best(k - 1, j).h);
-      if (h < r.h) r = { h, cut: j };
-    }
-    memo.set(key, r);
-    return r;
-  };
-  const out: T[][] = [];
-  let i = 0;
-  for (let k = cols; k >= 1; k--) {
-    const cut = k === 1 ? groups.length : best(k, i).cut;
-    out.push(groups.slice(i, cut));
-    i = cut;
-  }
-  return out.filter((c) => c.length);
+/** YouTube id from a watch, youtu.be, shorts or embed link. */
+export function youtubeId(url: string): string | undefined {
+  return url.match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{11})/)?.[1];
 }
 
 function norm(s: string) { return s.toLowerCase().replace(/[^a-z0-9]/g, ""); }

@@ -117,7 +117,7 @@
     "buttonLetterSpacing": 0
   },
   "productPage": {
-    "_about": "Model pages on the product-line-specs template (models with no options, e.g. water tankers). Matched to strykertrailers.com on 2026-12-19.",
+    "_about": "Model pages on the product-line-specs and build-and-price-line templates. Matched to strykertrailers.com on 2026-12-19.",
     "contentMaxWidth": 1340,
     "contentPadding": 30,
     "contentPaddingMobile": 16,
@@ -190,6 +190,8 @@
     "bandBackground": "#F5F5F5",
     "bandPadding": 64,
     "bandPaddingMobile": 24,
+    "bandPaddingFrom": 991,
+    "bandWhiteUpTo": 550,
     "featuresHeading": "Product Features",
     "featuresHeadingSize": 32,
     "featuresHeadingSizeMobile": 24,
@@ -213,12 +215,31 @@
     "detailsBoxPadding": 16,
     "detailsTextSize": 16,
     "detailsTextLine": 34,
+    "_specColumns": "Spec groups flow down CSS columns as on the live page: specColumns from specColumnsFrom (1 below). Build pages (buildV2): specColumnsBuildMedium from specColumnsFrom, specColumns from specColumnsBuildWideFrom.",
     "specColumns": 3,
+    "specColumnsBuildWideFrom": 1366,
+    "specColumnsBuildMedium": 2,
     "specColumnsFrom": 769,
     "specGap": 20,
     "specGroupTitleSize": 18,
     "specRowSize": 12,
     "specLabelColor": "#00040C",
-    "specValueColor": "#ACACAC"
+    "specValueColor": "#ACACAC",
+    "specOptionsBackground": "#F5F5F5",
+    "specOptionsPadding": 16,
+    "specOptionsRadius": 8,
+    "_buildV2": "Models (by handle) that use the v2 configurator inside this page shell: configurator beside a sticky summary and quote card, then the gray band with Featured Video. Other build models keep the older layout.",
+    "buildV2": [
+      "hotshot107-non-cdl"
+    ],
+    "buildStickyTop": 110,
+    "buildCardRadius": 12,
+    "buildCardBorder": "1px solid #E4E6EB",
+    "buildCardShadow": "0 1px 2px rgba(16, 24, 40, 0.04), 0 4px 16px rgba(16, 24, 40, 0.06)",
+    "buildBarBackground": "#00040C",
+    "buildBarWidth": 760,
+    "buildBarRadius": 12,
+    "videoHeadingSize": 32,
+    "videoMaxWidth": 900
   }
 }

@@ -88,6 +88,13 @@ export async function getModelCollection(dealer: DealerConfig, handle: string): 
   return all?.find((c) => c.handle === handle);
 }
 
+/** The first hub whose child grids list the model (the live breadcrumb's "Deckover Models"), if any. */
+export async function getModelHub(dealer: DealerConfig, handle: string): Promise<ModelCollection | undefined> {
+  const all = (catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [];
+  const byHandle = new Map(all.map((c) => [c.handle, c]));
+  return all.find((c) => c.kind === "hub" && (c.children ?? []).some((ch) => byHandle.get(ch.handle)?.models?.includes(handle)));
+}
+
 /** A grid's models in the collection's own order (unknown handles are skipped). */
 export async function getCollectionModels(dealer: DealerConfig, col: ModelCollection): Promise<Model[]> {
   const all = await getModels(dealer);

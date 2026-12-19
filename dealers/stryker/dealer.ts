@@ -319,6 +319,7 @@ const stryker: DealerConfig = {
       expertsHeading: "Experts Available",
       phone: "(602) 641-8777",
       phoneHref: "+16026418777",
+      videoHeading: "Featured Video",
       banners: [
         {
           title: "Delivery Available",
@@ -335,6 +336,26 @@ const stryker: DealerConfig = {
           button: { label: "GET PRE-APPROVED", href: "/pages/pre-approval" },
         },
       ],
+    },
+    // v2 configurator, as the live build-and-price-line template words it.
+    buildV2: {
+      heading: "Configure your trailer",
+      intro: "Choose your deck length, color and options. Your price updates as you go, and your build is attached to your quote.",
+      lengthHelp: "Every configuration includes all standard features. Pick the length and axles that fit your loads.",
+      colorHelp: "Powder coat is included at no charge. Swatches are approximate; ask to see a sample.",
+      noColor: "No color picked yet",
+      includedHeading: "Included",
+      includedNote: "Included with every build at no extra charge.",
+      optionsHeading: "Upgrades & options",
+      summaryEyebrow: "Your build",
+      pickColor: "+ Pick a color",
+      standardFeatures: "Standard features",
+      optionsAdded: "Options added",
+      noneYet: "None yet.",
+      addInStep: "Add options in step {n}",
+      finePrint: "Price before delivery, tax, tag and registration. Delivery available, just ask in your quote.",
+      formReady: "Your build is attached. Fill in your details and send.",
+      barButton: "Get my quote",
     },
     // carousel-review section on the same template
     reviews: {
