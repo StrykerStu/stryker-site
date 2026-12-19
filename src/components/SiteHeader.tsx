@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { HeaderMenu } from "@/components/HeaderMenu";
 import type { DealerConfig } from "@/lib/dealers/types";
 
 /**
@@ -17,6 +18,10 @@ export function SiteHeader({ dealer }: { dealer: DealerConfig }) {
           <div className="page-width announcement__inner">
             {announcement.href ? (
               <a className="announcement__message" href={announcement.href}>
+                <svg className="announcement__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"
+                    d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" />
+                </svg>
                 {announcement.text}
               </a>
             ) : (
@@ -74,31 +79,17 @@ export function SiteHeader({ dealer }: { dealer: DealerConfig }) {
           </Link>
 
           <nav aria-label="Main" className="site-header__menu">
-            <ul>
-              {menus.main.map((item) =>
-                item.links?.length ? (
-                  <li key={item.url}>
-                    <details className="dropdown">
-                      <summary className="site-header__menu-item">{item.title}</summary>
-                      <ul className={`dropdown__list color-${dealer.schemes.page}`}>
-                        {item.links.map((sub) => (
-                          <li key={sub.url + sub.title}>
-                            <Link href={sub.url}>{sub.title}</Link>
-                          </li>
-                        ))}
-                      </ul>
-                    </details>
-                  </li>
-                ) : (
-                  <li key={item.url}>
-                    <Link href={item.url} className="site-header__menu-item">
-                      {item.title}
-                    </Link>
-                  </li>
-                ),
-              )}
-            </ul>
+            <HeaderMenu items={menus.main} dropdownScheme={dealer.schemes.page} />
           </nav>
+
+          <div className="site-header__icons">
+            <a href={`tel:+1${dealer.phone.replace(/\D/g, "")}`} className="site-header__phone" aria-label={`Call ${dealer.phone}`}>
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"
+                  d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" />
+              </svg>
+            </a>
+          </div>
 
         </div>
       </header>

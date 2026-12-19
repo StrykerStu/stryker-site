@@ -1,5 +1,8 @@
 {
   "_about": "Layout settings for this site: widths, spacing, columns, text sizes. Sizes are in pixels; 'from' values are screen widths in pixels. Matched to strykertrailers.com on 2026-12-19. Change a value here and every page follows; also listed on /design.",
+  "text": {
+    "letterSpacing": 0
+  },
   "page": {
     "maxWidth": 1600,
     "paddingDesktop": 30,
@@ -11,13 +14,66 @@
     "pageTitleMobile": 28,
     "mobileUpTo": 749
   },
+  "header": {
+    "maxWidth": 1340,
+    "padding": 30,
+    "paddingMobile": 16,
+    "menuFrom": 990,
+    "heightDesktop": 100,
+    "heightTablet": 90,
+    "tabletFrom": 750,
+    "heightMobile": 72,
+    "logoWidths": {
+      "1400": 300,
+      "1200": 190,
+      "1025": 180,
+      "990": 170,
+      "750": 280,
+      "600": 185,
+      "0": 143
+    },
+    "logoMenuGap": 32,
+    "menuFontSize": 16,
+    "menuWeight": 500,
+    "menuGap": 32,
+    "arrowGap": 8,
+    "arrowWidth": 14,
+    "activeUnderline": true,
+    "dropdownWidth": 298,
+    "dropdownItemHeight": 45,
+    "dropdownFontSize": 16,
+    "announcementFrom": 750,
+    "announcementHeight": 36,
+    "announcementTallFrom": 1200,
+    "announcementTallHeight": 50,
+    "announcementBorder": "1px solid #707070",
+    "announcementIndent": 26,
+    "announcementIndentNarrow": 12,
+    "announcementFontSize": 13,
+    "announcementGap": 16,
+    "breadcrumbSize": 14,
+    "breadcrumbHeightDesktop": 49,
+    "breadcrumbHeightMobile": 30,
+    "mobilePhoneIcon": true
+  },
   "collection": {
     "sidebarFrom": 1025,
     "sidebarWidth": 260,
     "sidebarGap": 30,
     "modelSort": "price-descending",
-    "modelFilters": ["pull", "trailer-type", "brand", "model", "axle-capacity", "length", "ramp-type"],
-    "filtersOpen": ["pull", "trailer-type"],
+    "modelFilters": [
+      "pull",
+      "trailer-type",
+      "brand",
+      "model",
+      "axle-capacity",
+      "length",
+      "ramp-type"
+    ],
+    "filtersOpen": [
+      "pull",
+      "trailer-type"
+    ],
     "modelPriceFilter": false
   },
   "productGrid": {
