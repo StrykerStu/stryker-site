@@ -4,6 +4,18 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.10 · Options step; 36' Mesh BP Two Car from catalog (2026-12-19)
+**Options step** (every v2 configurator page). Step 3 is now "Options" instead of "Included". Options that come with
+the build are highlighted, locked boxes (red border and tint, ticked checkbox) that say "Included" with their value under
+it ("$1,000 value") when the catalog gives one; the value is never added to the price. Add-ons are unticked boxes at
+"+$price". Help: "Highlighted options come with this build at no extra charge." plus "Tick any others to add them."
+when some can be added. Models built from catalog configs list each section's options in one list in catalog order (no
+Included / Add-ons split), so the same option shows highlighted on one model and unticked on a cheaper one.
+"Your build" lists included options as "Included · $300 value". Words in dealer.ts `buildV2`.
+**36' Mesh Bumper Pull Two Car** (/products/stryker-36-mesh-bumper-pull-two-car-trailer) now uses the v2 configurator
+from its catalog config (PRO ULT36B8K, $15,495 as PRO has it) with Winch and Spare Tire included.
+One-config models get a "Size" step with one card: "One 36′ build with (2) 8K Axles and every standard feature included."
+
 ## 1.9 · Brand colors; Shop Inventory carousel (2026-12-19)
 **Colors by brand.** Catalog now holds each brand's paint colors (name + swatch hex) and the colors each model is offered
 in, picked from its brand's list. A model page uses its picks for the configurator swatches, the "At a Glance" swatches

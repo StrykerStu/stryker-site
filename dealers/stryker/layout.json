@@ -252,7 +252,8 @@
     "buildV2": [
       "hotshot107-non-cdl",
       "stryker-single-wheel-deckover-trailer",
-      "stryker-sct-container-tilt-trailer-non-cdl"
+      "stryker-sct-container-tilt-trailer-non-cdl",
+      "stryker-36-mesh-bumper-pull-two-car-trailer"
     ],
     "buildStickyTop": 110,
     "buildCardRadius": 12,

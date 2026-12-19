@@ -30,6 +30,8 @@ export interface BPOption {
   skus?: string[];
   oneOf?: string;
   quoteLabel?: string;
+  /** What an INCLUDED option is worth (shown as "$300 value"); never added to the price. */
+  value?: number;
 }
 
 /** [section, label, value, skus?] */
@@ -64,11 +66,13 @@ export interface BuildPriceFile {
   setHelp?: Record<string, string>;
   quoteBase?: boolean;
   noun?: string;
+  /** Options in one list per section, in file order (no Included / Add-ons split), so models compare side by side. */
+  flatOptions?: boolean;
 }
 
 /** Whitelist for exporters. */
 export const BUILD_PRICE_FIELDS = [
   "model", "code", "pull", "name", "title", "category", "brand", "priceBook", "variants", "options", "standard",
   "palette", "premiumMsrp", "colors", "colorNote", "noColor", "variantLabel", "priceWord", "compact",
-  "step1Heading", "step1Help", "defaultSku", "setHelp", "quoteBase", "noun",
+  "step1Heading", "step1Help", "defaultSku", "setHelp", "quoteBase", "noun", "flatOptions",
 ] as const satisfies readonly (keyof BuildPriceFile)[];

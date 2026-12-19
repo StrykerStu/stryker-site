@@ -118,7 +118,8 @@ export interface ProductPageConfig {
   /** Words of the v2 build & price configurator (models listed in layout.json productPage.buildV2). */
   buildV2: {
     heading: string; intro: string; lengthHelp: string; colorHelp: string; noColor: string;
-    includedHeading: string; includedNote: string; optionsHeading: string;
+    /** Options step: includedNote when some options come with the build, plus addNote when others can be added. */
+    includedNote: string; addNote: string; optionsHeading: string;
     summaryEyebrow: string; pickColor: string; standardFeatures: string; optionsAdded: string; noneYet: string; addInStep: string;
     finePrint: string; formReady: string; barButton: string;
     /** Powder coat swatches [name, hex] for models built from catalog configurations (the live price files' palette). */

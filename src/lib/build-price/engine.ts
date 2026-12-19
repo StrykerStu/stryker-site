@@ -430,7 +430,7 @@ export interface OptionView {
 export function optionView(P: Prepared, s: BuildState, o: Opt, hint = "", asAdd = false): OptionView {
   const on = has(s, o.key), why = blocked(P, s, o), std = o.unit === "STANDARD" || incl(o), v = variantOf(P, s);
   let price = incl(o) ? "Included" : std ? "Standard" : quoted(o) ? o.quoteLabel || "Quote" : usd(o.price);
-  let sub = incl(o) ? usd(0) : quoted(o) ? (o.quoteLabel ? "" : "priced on your quote") : "";
+  let sub = incl(o) ? (o.value ? `${usd(o.value)} value` : "") : quoted(o) ? (o.quoteLabel ? "" : "priced on your quote") : "";
   if (perFt(o)) { price = usd(Math.round(o.price * v.length)); sub = `${usd2(o.price)}/ft × ${v.length}′`; }
   else if (/painted black/i.test(o.desc) && /toolboxes|racks/i.test(o.desc)) {
     price = on ? usd(lineTotal(P, s, o)) : usd(o.price);
@@ -450,8 +450,8 @@ export function optionView(P: Prepared, s: BuildState, o: Opt, hint = "", asAdd 
     on,
     disabled: !!why || std,
     included: incl(o),
-    control: o.one && !asAdd ? "radio" : "checkbox",
-    radioName: o.one && !asAdd ? `bp-${P.D.code}-${o.one}` : undefined,
+    control: o.one && !asAdd && !incl(o) ? "radio" : "checkbox",
+    radioName: o.one && !asAdd && !incl(o) ? `bp-${P.D.code}-${o.one}` : undefined,
     price,
     sub,
     qty: on && o.unit === "EACH" ? qtyOf(P, s, o) : undefined,
@@ -509,11 +509,12 @@ export function optionSections(P: Prepared, s: BuildState): SectionView[] {
     const adds = list.filter((o) => !incl(o) && !isSet(o));
     const incs = list.filter(incl);
     const blocks: SectionBlock[] = [];
-    if (incs.length) {
+    if (P.D.flatOptions) blocks.push({ type: "cards", items: list.map((o) => card(o, incl(o) ? "" : hintOf(o.group), true)) });
+    else if (incs.length) {
       if (sets.length || adds.length) blocks.push({ type: "head", title: "Included", tag: "No charge" });
       blocks.push({ type: "cards", items: incs.map((o) => card(o, "")) });
     }
-    for (const n of sets) {
+    if (!P.D.flatOptions) for (const n of sets) {
       const first = list.find((o) => isSet(o) && o.one === n);
       const st = first ? stdFor(P, first) : null;
       const fs = family(n) ? segs.filter((sg) => sg.items.some((o) => isSet(o) && o.one === n)) : null;
@@ -532,7 +533,7 @@ export function optionSections(P: Prepared, s: BuildState): SectionView[] {
         );
       }
     }
-    if (adds.length) {
+    if (!P.D.flatOptions && adds.length) {
       if (blocks.length) blocks.push({ type: "head", title: "Add-ons", tag: "Pick any" });
       blocks.push({ type: "cards", items: adds.map((o) => card(o, hintOf(o.group), true)) });
     }
@@ -569,7 +570,7 @@ export function summary(P: Prepared, s: BuildState) {
   const inc = t.picks.filter(incl), add = t.picks.filter((o) => !incl(o));
   const std0 = standardFor(P, s);
   const stdNames = new Set(std0.map((x) => title(x[1])));
-  const std: BPStandard[] = std0.concat(inc.filter((o) => !stdNames.has(title(cleanDesc(o.desc)))).map((o): BPStandard => ["INCLUDED", cleanDesc(o.desc), "Included at no charge"]));
+  const std: BPStandard[] = std0.concat(inc.filter((o) => !stdNames.has(title(cleanDesc(o.desc)))).map((o): BPStandard => ["INCLUDED", cleanDesc(o.desc), o.value ? `Included · ${usd(o.value)} value` : "Included at no charge"]));
   const up = stdUpgrades(P, s);
   const SEC: Record<string, string> = {
     "WEIGHT RATING": "Weight rating", "WEIGHT RATINGS": "Weight rating", TONGUE: P.D.pull === "BP" ? "Tongue" : "Gooseneck & tongue", CHASSIS: "Frame",

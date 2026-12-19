@@ -30,7 +30,7 @@ interface Props {
   /** Shown beside the options heading, e.g. "Priced per bin". */
   optionsTag?: string;
   /** v2 layout (live build-and-price-line): color name beside the step title, help above the swatches, "Included" step. */
-  v2?: { noColor: string; includedHeading: string; includedNote: string };
+  v2?: { noColor: string; includedNote: string; addNote: string };
 }
 
 /**
@@ -58,7 +58,10 @@ export function PartSteps({
   const heading1 = lengthHeading || file.step1Heading || "Deck length";
   // Every option is part of the model (e.g. the HSE's upgrades): shown as an "Included" checklist.
   const allIncluded = !!v2 && P.options.length > 0 && P.options.every((o) => o.unit === "INCLUDED");
-  const optionsTitle = allIncluded ? v2.includedHeading : optionsHeading;
+  // v2: one "Options" step. Options that come with the build are highlighted, locked boxes; the rest can be added.
+  const anyIncluded = P.options.some((o) => o.unit === "INCLUDED");
+  const optionsTitle = optionsHeading;
+  const optionsNote = v2 && anyIncluded ? (allIncluded ? v2.includedNote : `${v2.includedNote} ${v2.addNote}`) : optionsHelp;
   const colorHelpText = colorHelp ?? file.colorNote;
 
   const row = (o: OptionView) => (
@@ -188,7 +191,7 @@ export function PartSteps({
               {sum.added.length > 0 && <> · <button type="button" className="link-button" onClick={() => update(clearAll)}>Clear options</button></>}
             </p>}
           </div>
-          {allIncluded ? <p className="bp-step__help">{v2.includedNote}</p> : optionsHelp && <p className="bp-step__help">{optionsHelp}</p>}
+          {optionsNote && <p className="bp-step__help">{optionsNote}</p>}
           {sections.map((sec) => (
             <details key={sec.key} className="bp-sec" open={open.has(sec.key)}
               onToggle={(e) => {
@@ -199,7 +202,7 @@ export function PartSteps({
                 <span className="bp-sec__label">{sec.label}</span>
                 <span className={`bp-sec__meta${sec.metaOn ? " is-on" : ""}`}>{sec.meta}</span>
               </summary>
-              <div className={`bp-sec__body${sec.blocks.every((b) => b.type === "cards" && b.items.every((o) => o.included)) ? " bp-sec__body--incl" : ""}`}>
+              <div className={`bp-sec__body${!v2 && sec.blocks.every((b) => b.type === "cards" && b.items.every((o) => o.included)) ? " bp-sec__body--incl" : ""}`}>
                 {sec.blocks.map((b, i) =>
                   b.type === "head" ? (
                     <div key={i} className="bp-set">

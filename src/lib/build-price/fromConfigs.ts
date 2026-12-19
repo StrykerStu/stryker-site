@@ -50,6 +50,7 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     unit: o.kind === "included" ? "INCLUDED" : null,
     col: -1,
     price: o.kind === "included" ? 0 : (o.price ?? 0),
+    value: o.kind === "included" && o.price ? o.price : undefined,
     skus: o.configCodes.length ? o.configCodes : undefined,
     oneOf: `opt${i}`,
   }));
@@ -81,7 +82,13 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     standard,
     palette,
     variantLabel: "Axle Package",
+    flatOptions: true,
     priceWord: "Price",
+    // One configuration: step 1 is "Size" with one card, as the live single-build price files have it.
+    ...(configs.length === 1 && {
+      step1Heading: "Size",
+      step1Help: `One ${configs[0].length}′ build with ${(configs[0].axlePackage || "").split(",")[0].trim() || "its axles"} and every standard feature included.`,
+    }),
   };
 }
 
