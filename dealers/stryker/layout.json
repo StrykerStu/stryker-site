@@ -259,7 +259,8 @@
       "stryker-50-wedge-car-hauler",
       "stryker-50-fifth-wheel-low-profile-wedge",
       "stryker-container-tilt-trailer",
-      "stryker-gooseneck-roll-off-base"
+      "stryker-gooseneck-roll-off-base",
+      "stryker-roll-off-bin"
     ],
     "buildStickyTop": 110,
     "buildCardRadius": 12,

@@ -84,8 +84,9 @@ export function BuildAndPrice({ file, shopVariants, productTitle, form, initialS
       <div className="bp bp--v2">
         <div className="bp__main">
           <div className="bp-intro">
-            <h2 className="bp__heading">{v2.heading}</h2>
-            <p>{v2.intro}</p>
+            {/* A file with its own noun ("bin") swaps it in: "Configure your bin", "Choose your size…". */}
+            <h2 className="bp__heading">{file.noun ? v2.heading.replace(/\btrailer\b/i, file.noun) : v2.heading}</h2>
+            <p>{file.noun ? v2.intro.replace(/\bdeck length\b/i, "size") : v2.intro}</p>
           </div>
           <div className="bp-steps">
             <PartSteps P={P} s={s} update={update} id="bp" lengthHelp={file.step1Help ?? v2.lengthHelp} colorHelp={file.colorNote ?? v2.colorHelp}

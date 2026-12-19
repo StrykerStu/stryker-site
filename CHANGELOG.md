@@ -4,6 +4,13 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.16 · Roll Off Bin page from catalog (2026-12-19)
+New /products/stryker-roll-off-bin (4' walls; it was a hidden part of the Roll Off Package) on the v2 configurator from
+its PRO configs SR2-14, SR2-16 and SR2-20 ($5,000, $5,500, $6,000), with the 2' Roll Off Bin Extension as a $999 add-on.
+- Catalog configurations carry cubic yards (catalog migration 0012, PRO "Cubic Yards"). A model without axles shows
+  its size cards as "14 cubic yards" and is worded as a bin: "Configure your bin", "Choose your size…".
+- The 6' wall bin (SR3-16x6, SR3-20x6) is in the catalog as data only: no page until it has photos.
+
 ## 1.15 · Gooseneck Roll Off Base page from catalog (2026-12-19)
 New /products/stryker-gooseneck-roll-off-base (it was a hidden part of the Roll Off Package) on the v2 configurator from
 its PRO configs: 14′ SR1-14GN7K, 16′ SR1-16GN7K, SR1-16GN8KT and SR1-16GN10KT. The 17,500 lb Winch with Wireless

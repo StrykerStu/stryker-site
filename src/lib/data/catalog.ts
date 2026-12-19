@@ -50,7 +50,7 @@ interface ModelRow {
   model_variants: {
     id: string; title: string; sku: string | null; length_ft: number | null; price: number | null; compare_at_price: number | null; sort: number;
     config_code: string | null; axle_package: string | null; platform: string | null; axle_rating_lbs: number | null; axle_count: number | null;
-    tire_ply: number | null; payload_lbs: number | null; gvwr_lbs: number | null; width_in: number | null; active: boolean | null;
+    tire_ply: number | null; payload_lbs: number | null; gvwr_lbs: number | null; width_in: number | null; cubic_yards: number | null; active: boolean | null;
   }[];
   model_options: { name: string; details: string | null; kind: "included" | "addon"; price: number | null; config_codes: string[] | null; sort: number }[];
   model_images: { url: string; width: number | null; height: number | null; alt: string | null; sort: number }[];
@@ -63,7 +63,7 @@ const MODEL_SELECT = [
   "handle,title,model_code,category,pull_type,template,inventory_collection,build_price_key,package,glances,description,featured_video,status,shopify_product_id,listed_at,colors",
   "brands(name,logo_url,brand_colors(name,hex,sort))",
   // Public fields only (never cost): price is the selling price.
-  "model_variants(id,title,sku,length_ft,price,compare_at_price,sort,config_code,axle_package,platform,axle_rating_lbs,axle_count,tire_ply,payload_lbs,gvwr_lbs,width_in,active)",
+  "model_variants(id,title,sku,length_ft,price,compare_at_price,sort,config_code,axle_package,platform,axle_rating_lbs,axle_count,tire_ply,payload_lbs,gvwr_lbs,width_in,cubic_yards,active)",
   "model_options(name,details,kind,price,config_codes,sort)",
   "model_images(url,width,height,alt,sort)",
   "model_spec_groups(title,is_options,rows,sort)",
@@ -112,7 +112,7 @@ function toModel(m: ModelRow, groups: GroupRow[]): Model {
       id: v.id, title: v.title, sku: v.sku ?? undefined, length: v.length_ft == null ? undefined : Number(v.length_ft), price: Number(v.price ?? 0),
       configCode: v.config_code ?? undefined, axlePackage: v.axle_package ?? undefined, platform: v.platform ?? undefined,
       axleRatingLbs: num(v.axle_rating_lbs), axleCount: num(v.axle_count), tirePly: num(v.tire_ply),
-      payloadLbs: num(v.payload_lbs), gvwrLbs: num(v.gvwr_lbs), widthIn: num(v.width_in),
+      payloadLbs: num(v.payload_lbs), gvwrLbs: num(v.gvwr_lbs), widthIn: num(v.width_in), cubicYards: num(v.cubic_yards),
     })),
     // The model's picks, in the brand's order; a pick missing from the brand's list is not shown.
     colors: [...(m.brands?.brand_colors ?? [])].sort(bySort).filter((c) => m.colors?.includes(c.name)).map((c) => ({ name: c.name, hex: c.hex })),

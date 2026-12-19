@@ -125,6 +125,8 @@ export interface ModelVariant {
   payloadLbs?: number;
   gvwrLbs?: number;
   widthIn?: number;
+  /** Capacity in cubic yards (roll off bins). */
+  cubicYards?: number;
 }
 
 /** An option on a model: "included" comes with the build (ticked, locked); "addon" is optional at its price. */

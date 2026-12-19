@@ -4,7 +4,7 @@ import type { Model, ModelVariant } from "@/lib/data/types";
 /** The configurator section an option sits in, by its name (as the live price files group them). */
 function sectionOf(name: string): string {
   if (/tire|axle|wheel|suspension|brake|hub/i.test(name)) return "RUNNING GEAR";
-  if (/extension|ratchet|rail|ramp|deck|d-ring|stake|winch|strap|chain|tie/i.test(name)) return "DECK";
+  if (/ratchet|rail|ramp|deck|d-ring|stake|winch|strap|chain|tie/i.test(name)) return "DECK";
   if (/light|wiring|battery|electric|solar/i.test(name)) return "ELECTRICAL AND LIGHTING";
   if (/neck|tongue|jack|coupler|toolbox|hitch/i.test(name)) return "TONGUE";
   if (/frame|beam|crossmember|torque/i.test(name)) return "CHASSIS";
@@ -31,14 +31,21 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
   // Roll off bases carry their lift ("Scissor Lift", "Telescopic Lift") where other models carry a platform.
   const platformLabel = [...platforms].every((p) => /\blift$/i.test(p!)) ? "LIFT" : "PLATFORM";
 
+  // Models without axles (roll off bins): the size card shows capacity in place of an axle package.
+  const noAxles = configs.every((c) => !c.axlePackage && !c.axleCount);
+  const yards = (c: ModelVariant) => (c.cubicYards ? `${c.cubicYards} cubic yards` : "");
   const variants: BPVariant[] = configs.map((c) => ({
     sku: c.configCode,
     length: c.length!,
     col: 0,
     name: c.title,
     // "(2) 7K Axles, 14 ply tires": the axles on the card's first line, tires and payload under them.
-    axleLabel: [multiPlatform ? c.platform : "", (c.axlePackage || c.title).split(",")[0].trim()].filter(Boolean).join(" · "),
-    axleNote: [(c.axlePackage ?? "").split(",").slice(1).join(",").trim(), c.payloadLbs ? `${lbs(c.payloadLbs)} payload` : ""].filter(Boolean).join(" · ") || undefined,
+    axleLabel: noAxles
+      ? yards(c) || c.title
+      : [multiPlatform ? c.platform : "", (c.axlePackage || c.title).split(",")[0].trim()].filter(Boolean).join(" · "),
+    axleNote: noAxles
+      ? (c.widthIn ? `${c.widthIn}" wide` : undefined)
+      : [(c.axlePackage ?? "").split(",").slice(1).join(",").trim(), c.payloadLbs ? `${lbs(c.payloadLbs)} payload` : ""].filter(Boolean).join(" · ") || undefined,
     gvwr: c.gvwrLbs ? lbs(c.gvwrLbs) : undefined,
     axleCount: c.axleCount,
     axleRating: c.axleRatingLbs ? c.axleRatingLbs / 1000 : undefined,
@@ -63,10 +70,12 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
   // "Standard features" in the build summary: each configuration's own facts (included options are added there too).
   const standard: BPStandard[] = configs.flatMap((c): BPStandard[] => {
     const only = configs.length > 1 ? [c.configCode] : undefined;
+    const top = noAxles ? "BIN" : "DECK";
     const rows: [string, string, string | undefined][] = [
-      ["DECK", "LENGTH", `${c.length}'`],
-      ["DECK", "WIDTH", c.widthIn ? `${c.widthIn}"` : undefined],
-      ["DECK", platformLabel, c.platform],
+      [top, "LENGTH", `${c.length}'`],
+      [top, "WIDTH", c.widthIn ? `${c.widthIn}"` : undefined],
+      [top, platformLabel, c.platform],
+      [top, "CAPACITY", c.cubicYards ? `${c.cubicYards} cubic yards` : undefined],
       ["RUNNING GEAR", "AXLE PACKAGE", c.axlePackage],
       ["WEIGHT RATINGS", "GVWR", c.gvwrLbs ? lbs(c.gvwrLbs) : undefined],
       ["WEIGHT RATINGS", "PAYLOAD", c.payloadLbs ? lbs(c.payloadLbs) : undefined],
@@ -86,7 +95,13 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     options,
     standard,
     palette,
-    variantLabel: "Axle Package",
+    variantLabel: noAxles ? "Size" : "Axle Package",
+    // A bin: one card per length, its capacity under it.
+    ...(noAxles && { noun: "bin" }),
+    ...(noAxles && configs.length > 1 && {
+      step1Heading: "Size",
+      step1Help: "Every size includes all standard features. Pick the length that fits your loads.",
+    }),
     flatOptions: true,
     // Opens on the first configuration in catalog order (the live files' defaultSku).
     defaultSku: configs[0].configCode,
