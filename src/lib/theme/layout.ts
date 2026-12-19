@@ -317,7 +317,6 @@ ${up(p.sidebarFrom)} {
 .pls__build .bp-sum2, .pls__build .bp-quote { border: ${p.buildCardBorder}; border-radius: ${px(p.buildCardRadius)}; box-shadow: ${p.buildCardShadow}; overflow: hidden; }
 .pls__build .bp-quote { background: ${p.sidebarBackground}; padding: 20px; }
 .pls__build .bp-quote .lead-form { min-height: 452px; }
-@media (max-width: 749px) { .bp--v2 .bp-opt.is-incl .bp-opt__main { padding: 9px 4px; } }
 .bp-bar--v2 { background: ${p.buildBarBackground}; }
 ${up(750)} { .bp-bar.bp-bar--v2 { width: min(${px(p.buildBarWidth)}, calc(100% - 32px)); border-radius: ${px(p.buildBarRadius)}; } }
 `;

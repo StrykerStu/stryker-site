@@ -4,6 +4,12 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.19 · Options as square cards (2026-12-19)
+On v2 model pages each option is a square card like the length and axle cards (owner): name, then the price (or
+"Included" and its value), and the red check badge when picked or included. Cards sit in the same grid (two across on
+phones). The checkbox stays inside each card for keyboard and screen readers, with a focus ring. The old phone padding
+for included rows is gone.
+
 ## 1.18 · Roll Off Package split into Gooseneck and Bumper Pull (2026-12-19)
 Two package models (owner), each built from catalog configs instead of Shopify price files:
 - /products/stryker-gooseneck-roll-off-package is the Stryker Gooseneck Roll Off Package: the Gooseneck Roll Off Base
