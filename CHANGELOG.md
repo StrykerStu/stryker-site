@@ -4,6 +4,11 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.6 · Header menus close like Shopify (2026-12-19)
+- A header dropdown (Trailer Info, Trailer Inventory, …) now closes when you click anywhere else on the page, pick a link
+  in it, press Escape, or open another dropdown, and after the page changes. The mobile menu closes the same way.
+  The menus still open without JavaScript.
+
 ## 1.5 · Hotshot Elite: build & price v2 (2026-12-19)
 /products/hotshot107-non-cdl (Shopify template `build-and-price-line`) now matches strykertrailers.com.
 Models on the new layout are listed in layout.json `productPage.buildV2` (only the HSE for now); other build models

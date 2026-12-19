@@ -1,13 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { HeaderMenu } from "@/components/HeaderMenu";
+import { HeaderMenuCloser } from "@/components/HeaderMenuCloser";
 import type { DealerConfig } from "@/lib/dealers/types";
 
 /**
  * Announcement bar + header, after v1.95's header group:
  * announcement (scheme-4 colors, phone, top menu) and a header with the logo
  * middle-left and dropdown menus (the phone lives in the announcement bar). Dropdowns are <details>, so the
- * header works without JavaScript.
+ * header works without JavaScript; HeaderMenuCloser closes them on an outside click, a link, Escape or a page change.
  */
 export function SiteHeader({ dealer }: { dealer: DealerConfig }) {
   const { announcement, topMenu, menus, logo } = dealer;
@@ -41,6 +42,7 @@ export function SiteHeader({ dealer }: { dealer: DealerConfig }) {
       )}
 
       <header className={`site-header color-${dealer.schemes.header}`}>
+        <HeaderMenuCloser />
         <div className="page-width site-header__inner">
           <details className="site-header__drawer">
             <summary aria-label="Menu">
