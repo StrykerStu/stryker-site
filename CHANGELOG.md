@@ -4,6 +4,12 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.17 · Bumper Pull Roll Off Base page; bin tarp included (2026-12-19)
+- New /products/stryker-bumper-pull-roll-off-base on the v2 configurator from PRO SR1-14BP7K ($11,495) and SR1-16BP7K
+  ($12,495), 17,500 lb Winch with Wireless Remote included ($1,000 value). Spec rows corrected for bumper pull
+  (owner): 2-5/16" Coupler, 5K Jack, Locking Toolbox.
+- Every Stryker bin includes the Tarp System, a $400 value (owner): included on the 4' bin page and on the 6' bin data.
+
 ## 1.16 · Roll Off Bin page from catalog (2026-12-19)
 New /products/stryker-roll-off-bin (4' walls; it was a hidden part of the Roll Off Package) on the v2 configurator from
 its PRO configs SR2-14, SR2-16 and SR2-20 ($5,000, $5,500, $6,000), with the 2' Roll Off Bin Extension as a $999 add-on.
