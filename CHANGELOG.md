@@ -4,6 +4,12 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.11 · Gooseneck Mesh Multi Car Hauler from catalog (2026-12-19)
+/products/stryker-gooseneck-mesh-deck-multi-car-hauler now uses the v2 configurator from its catalog configs (PRO
+36GNMESH8K, 40MESH8K, 44MESH7K, at PRO's prices) with Winch ($1,000 value) and Spare Tire ($300 value) included.
+- Configurators built from configs open on the first configuration in catalog order (here 44′, as the live page does).
+- The generated AXLES spec row names the lengths when axles follow the length: "(2) 8K on 36' and 40', (3) 7K on 44'".
+
 ## 1.10 · Options step; 36' Mesh BP Two Car from catalog (2026-12-19)
 **Options step** (every v2 configurator page). Step 3 is now "Options" instead of "Included". Options that come with
 the build are highlighted, locked boxes (red border and tint, ticked checkbox) that say "Included" with their value under

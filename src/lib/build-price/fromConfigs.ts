@@ -83,6 +83,8 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     palette,
     variantLabel: "Axle Package",
     flatOptions: true,
+    // Opens on the first configuration in catalog order (the live files' defaultSku).
+    defaultSku: configs[0].configCode,
     priceWord: "Price",
     // One configuration: step 1 is "Size" with one card, as the live single-build price files have it.
     ...(configs.length === 1 && {
@@ -116,7 +118,12 @@ export function withConfigSpecs(model: Model): Model {
       ? `${plies[0]} ply`
       : plies.length ? plies.map((p) => `${p} ply (${andList(uniq(configs.filter((c) => c.tirePly === p).map(short)))})`).join(", ") : undefined,
   };
-  values.AXLES = values["AXLE OPTIONS"];
+  // When axles follow the length: "(2) 8K on 36' and 40', (3) 7K on 44'".
+  const lengthsOf = (a: string) => uniq(configs.filter((c) => axle(c) === a).map((c) => c.length)).sort((x, y) => x - y);
+  const axleList = uniq(configs.map(axle)).sort((x, y) => lengthsOf(x)[0] - lengthsOf(y)[0]);
+  const byLength = uniq(configs.map((c) => c.length)).length > 1 && axleList.length > 1 && axleList.every((a) =>
+    configs.filter((c) => lengthsOf(a).includes(c.length!)).every((c) => axle(c) === a));
+  values.AXLES = byLength ? axleList.map((a) => `${a} on ${andList(lengthsOf(a).map((l) => `${l}'`))}`).join(", ") : values["AXLE OPTIONS"];
   const key = (label: string) => label.replace(/:\s*$/, "").trim().toUpperCase();
   return {
     ...model,
