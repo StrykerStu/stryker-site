@@ -4,6 +4,11 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.14 · SCT Container Tilt - CDL from catalog (2026-12-19)
+/products/stryker-container-tilt-trailer now uses the v2 configurator from its catalog config (PRO SCT4012K, $25,995,
+MSRP $30,995) in place of the Shopify price file, as the Non-CDL does: 18,000 lb Winch with Wireless Remote ($1,000
+value) and Spare Tire ($300 value) included.
+
 ## 1.13 · 50' Wedge split into Gooseneck and Fifth Wheel models (2026-12-19)
 The 50' Wedge listing held two models; each now has its own page from its catalog config (owner).
 - /products/stryker-50-wedge-car-hauler is the Stryker 50' Gooseneck Wedge 3 Car Hauler (PRO WDG50G7K, $20,995).
