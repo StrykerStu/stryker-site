@@ -4,6 +4,12 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.23 · Stryker water tankers on catalog configs (2026-12-19)
+The 500, 1000 and 1500 Gallon Water Tanker pages use the v2 configurator, built from their PRO configs (SWTR500,
+SWTR1000, SWTR1500) instead of a plain spec page. Each has one size card (14′, 16′, 17′ with its axles), Charcoal,
+and the Matching Spare Tire & Wheel as Included ($300 value). Price and Standard Price come from the config's public
+price and MSRP. Tank models say "Configure your tanker" and list length and width under "TRAILER" (no deck).
+
 ## 1.22 · Builds start on Black (2026-12-19)
 Every build page opens with Black picked as the color (owner): model pages, and the trailer and bins in the Roll Off
 Package builders. It is only picked where the model offers Black; the shopper can change or clear it. Set in

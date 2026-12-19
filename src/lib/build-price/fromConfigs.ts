@@ -33,6 +33,7 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
 
   // Models without axles (roll off bins): the size card shows capacity in place of an axle package.
   const noAxles = configs.every((c) => !c.axlePackage && !c.axleCount);
+  const tank = /\btank/i.test(model.title);
   const yards = (c: ModelVariant) => (c.cubicYards ? `${c.cubicYards} cubic yards` : "");
   const variants: BPVariant[] = configs.map((c) => ({
     sku: c.configCode,
@@ -70,7 +71,8 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
   // "Standard features" in the build summary: each configuration's own facts (included options are added there too).
   const standard: BPStandard[] = configs.flatMap((c): BPStandard[] => {
     const only = configs.length > 1 ? [c.configCode] : undefined;
-    const top = noAxles ? "BIN" : "DECK";
+    // A tank trailer has no deck: its length and width sit under "TRAILER".
+    const top = noAxles ? "BIN" : tank ? "TRAILER" : "DECK";
     const rows: [string, string, string | undefined][] = [
       [top, "LENGTH", `${c.length}'`],
       [top, "WIDTH", c.widthIn ? `${c.widthIn}"` : undefined],
@@ -98,6 +100,8 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     variantLabel: noAxles ? "Size" : "Axle Package",
     // A bin: one card per length, its capacity under it.
     ...(noAxles && { noun: "bin" }),
+    // A tanker: "Configure your tanker", "Choose your size, color and options".
+    ...(!noAxles && tank && { noun: "tanker" }),
     ...(noAxles && configs.length > 1 && {
       step1Heading: "Size",
       step1Help: "Every size includes all standard features. Pick the length that fits your loads.",

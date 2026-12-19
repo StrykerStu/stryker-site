@@ -261,7 +261,10 @@
       "stryker-container-tilt-trailer",
       "stryker-gooseneck-roll-off-base",
       "stryker-roll-off-bin",
-      "stryker-bumper-pull-roll-off-base"
+      "stryker-bumper-pull-roll-off-base",
+      "stryker-500-gallon-water-tanker",
+      "stryker-1000-gallon-water-tanker",
+      "stryker-1500-gallon-water-tanker"
     ],
     "_buildDefaultColor": "Color picked when a build page opens (trailers, package trailers and bins), if the model offers it. The shopper can change or clear it.",
     "buildDefaultColor": "Black",
