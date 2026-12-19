@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { brandLabel } from "@/lib/brand";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { InvPackage } from "@/components/build/InvPackage";
@@ -114,7 +115,7 @@ function jsonLd(dealer: DealerConfig, unit: Unit) {
     name: unit.title,
     sku: unit.stockNumber,
     ...(unit.vin ? { productID: unit.vin } : {}),
-    brand: unit.brand ? { "@type": "Brand", name: unit.brand } : undefined,
+    brand: unit.brand ? { "@type": "Brand", name: brandLabel(dealer, unit.brand) } : undefined,
     image: unit.images.slice(0, 5).map((i) => i.url),
     itemCondition: unit.condition === "New" ? "https://schema.org/NewCondition" : "https://schema.org/UsedCondition",
     offers: {
@@ -233,7 +234,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
         </nav>
 
         <header className="pdp__header">
-          {unit.brand && <p className="pdp__brand">{unit.brand}</p>}
+          {unit.brand && <p className="pdp__brand">{brandLabel(dealer, unit.brand)}</p>}
           <h1 className="pdp__title">{unit.title}</h1>
         </header>
 

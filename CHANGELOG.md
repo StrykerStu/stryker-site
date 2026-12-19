@@ -4,6 +4,17 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.24 · Stryker on unit cards, category breadcrumbs (2026-12-19)
+- Units recorded under the supplier name show "Stryker" (owner): the unit card brand line, the unit page brand line and
+  structured data, and the title and description text ("Ascend SCT" → "Stryker SCT"). The recorded brand still drives
+  the roll off package rules. Set in dealer.ts `rollOff.brandLabels`.
+- Model page breadcrumbs link the model's own category grid when the hub has one (owner: the SCTs belong in Container
+  Tilt): both SCTs → Container Tilt Models, Single Wheel Deckover → Single Wheel Deckover Models. Others keep their hub.
+
+Catalog data in the same change (no site code): the SCTs left the Hotshot Deckover grid; both Roll Off Package spec
+tables now match their base trailers (jack, toolbox, coupler, tires, lift) and the bin model (7-gauge floor, 10-gauge
+sides, the 8 bin colors); the base trailers' tire rows use the configs' ply (14, 18 with 10K axles).
+
 ## 1.23 · Stryker water tankers on catalog configs (2026-12-19)
 The 500, 1000 and 1500 Gallon Water Tanker pages use the v2 configurator, built from their PRO configs (SWTR500,
 SWTR1000, SWTR1500) instead of a plain spec page. Each has one size card (14′, 16′, 17′ with its axles), Charcoal,

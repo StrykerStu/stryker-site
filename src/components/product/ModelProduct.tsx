@@ -10,7 +10,7 @@ import { Pqr } from "@/components/product/Pqr";
 import { ProductLineSpecs } from "@/components/product/ProductLineSpecs";
 import { Reviews } from "@/components/product/Reviews";
 import type { BuildPriceFile } from "@/lib/build-price/types";
-import { getModelHub, getModelUnits, getPackage, getUnits, type Model } from "@/lib/data";
+import { getModelCrumb, getModelUnits, getPackage, getUnits, type Model } from "@/lib/data";
 import type { DealerConfig } from "@/lib/dealers/types";
 import { moneyWhole } from "@/lib/format";
 import { getCollection, matchesCollection } from "@/lib/listing";
@@ -71,7 +71,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
 
   // Live `build-and-price-line` with the v2 configurator, in the same page shell.
   if (file && !model.package && dealer.layout.productPage.buildV2.includes(model.handle)) {
-    const hub = await getModelHub(dealer, model.handle);
+    const hub = await getModelCrumb(dealer, model);
     return (
       <>
         <ProductLineSpecs dealer={dealer} model={model} formSrc={formSrc}

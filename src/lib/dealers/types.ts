@@ -260,7 +260,7 @@ export interface RollOffConfig {
   maxBins: number;
   /** Trailer brand → bin brands that fit it. A brand with no rule takes bins of its own brand. */
   brandRules: Record<string, string[]>;
-  /** Shown brand names, e.g. Stryker units are recorded as "Ascend". */
+  /** Shown brand names, e.g. Stryker units are recorded as "Ascend" (unit cards, unit pages, package bins). */
   brandLabels?: Record<string, string>;
   /** Text for bins of these brands that list no upgrades. */
   defaultUpgrade?: { text: string; brands: string[] };

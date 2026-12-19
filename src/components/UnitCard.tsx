@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { DealerConfig } from "@/lib/dealers/types";
 import type { Unit } from "@/lib/data";
+import { brandLabel } from "@/lib/brand";
 import { Badge } from "./Badge";
 import { Price } from "./Price";
 
@@ -51,7 +52,7 @@ export function UnitCard({ unit, dealer, priority = false }: { unit: Unit; deale
       </Link>
 
       <div className="unit-card__body">
-        {unit.brand && <p className="unit-card__brand">{unit.brand}</p>}
+        {unit.brand && <p className="unit-card__brand">{brandLabel(dealer, unit.brand)}</p>}
         <h3 className="unit-card__title">
           <Link href={href}>{unit.title}</Link>
         </h3>

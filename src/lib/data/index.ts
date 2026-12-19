@@ -64,9 +64,21 @@ export function scrubCopy<T>(value: T): T {
   return value;
 }
 
+/**
+ * A unit's text with its supplier name swapped for the shown brand ("Ascend SCT" → "Stryker SCT"). `brand` keeps
+ * the recorded name: the roll off package rules match on it, and unit cards and pages show it through brandLabel.
+ */
+function relabel(dealer: DealerConfig, u: Unit): Unit {
+  const shown = u.brand && dealer.rollOff?.brandLabels?.[u.brand];
+  if (!shown) return u;
+  const re = new RegExp(`\\b${u.brand}\\b`, "g");
+  const fix = (t?: string) => t?.replace(re, shown);
+  return { ...u, title: fix(u.title)!, description: fix(u.description) };
+}
+
 /** Units for listings: sold units are left out unless asked for. */
 export async function getUnits(dealer: DealerConfig, opts: { includeSold?: boolean } = {}): Promise<Unit[]> {
-  const all = SAMPLE_UNITS[dealer.id] ?? [];
+  const all = (SAMPLE_UNITS[dealer.id] ?? []).map((u) => relabel(dealer, u));
   return opts.includeSold ? all : all.filter((u) => u.status !== "Sold");
 }
 
@@ -94,6 +106,20 @@ export async function getModelHub(dealer: DealerConfig, handle: string): Promise
   const all = (catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [];
   const byHandle = new Map(all.map((c) => [c.handle, c]));
   return all.find((c) => c.kind === "hub" && (c.children ?? []).some((ch) => byHandle.get(ch.handle)?.models?.includes(handle)));
+}
+
+/**
+ * The breadcrumb collection for a model page: the hub's grid named for the model's category when there is one
+ * ("Container Tilt" → Container Tilt Models), else the hub itself (Deckover Models).
+ */
+export async function getModelCrumb(dealer: DealerConfig, model: { handle: string; category?: string }): Promise<{ handle: string; title: string } | undefined> {
+  const hub = await getModelHub(dealer, model.handle);
+  if (!hub) return undefined;
+  const all = (catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [];
+  const cat = model.category?.toLowerCase();
+  const grid = cat ? (hub.children ?? []).map((ch) => all.find((c) => c.handle === ch.handle))
+    .find((c) => c && c.models?.includes(model.handle) && c.title.toLowerCase().startsWith(cat)) : undefined;
+  return grid ? { handle: grid.handle, title: grid.title } : { handle: hub.handle, title: hub.title };
 }
 
 /** A grid's models in the collection's own order (unknown handles are skipped). */
