@@ -228,10 +228,19 @@
     "specOptionsBackground": "#F5F5F5",
     "specOptionsPadding": 16,
     "specOptionsRadius": 8,
+    "_specBlock": "An options group with no rows titles a block: it and the options groups after it sit in one full-width gray box under the spec columns (Shopify's INCLUDED box on the SCT Non-CDL), its groups in specBlockColumns from specColumnsFrom.",
+    "specBlockBackground": "#F5F5F5",
+    "specBlockPadding": 20,
+    "specBlockRadius": 4,
+    "specBlockGapAbove": 20,
+    "specBlockTitleSize": 24,
+    "specBlockColumns": 3,
+    "specBlockGap": 20,
     "_buildV2": "Models (by handle) that use the v2 configurator inside this page shell: configurator beside a sticky summary and quote card, then the gray band with Featured Video. Other build models keep the older layout.",
     "buildV2": [
       "hotshot107-non-cdl",
-      "stryker-single-wheel-deckover-trailer"
+      "stryker-single-wheel-deckover-trailer",
+      "stryker-sct-container-tilt-trailer-non-cdl"
     ],
     "buildStickyTop": 110,
     "buildCardRadius": 12,

@@ -4,6 +4,16 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.8 · SCT Container Tilt Non-CDL: configs and Included box (2026-12-19)
+/products/stryker-sct-container-tilt-trailer-non-cdl now uses the v2 configurator, built from its catalog configuration
+(PRO SCT4010K, $24,395) and included options (18,000 lb winch with wireless remote, 18 ply super single spare).
+- Product Details: an options spec group with no rows now titles a block. It and the options groups after it sit in
+  one full-width gray box under the spec columns, as Shopify's "INCLUDED" box: #F5F5F5, 20px padding, 4px corners,
+  24px heavy uppercase title, its groups in 3 columns (1 on phones). Settings `specBlock*` in layout.json.
+  Options groups with rows and no title group (the HSE's) keep their own gray box as before.
+- Product Details rows are generated from configs only when a model has more than one (one config: the written rows
+  say it better, e.g. "TIRES: Super single").
+
 ## 1.7 · Single Wheel Deckover: built from catalog configs (2026-12-19)
 /products/stryker-single-wheel-deckover-trailer now uses the v2 configurator (added to layout.json `productPage.buildV2`),
 built from the model's catalog **configurations** (PRO configs: Config #, Length, Axle Package, Platform, payload,

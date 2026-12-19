@@ -52,6 +52,7 @@ export interface ProductPageLayout {
   detailsHeadingSize: number; detailsUnderline: string; detailsGapAbove: number; detailsBoxPadding: number; detailsTextSize: number; detailsTextLine: number;
   specColumns: number; specColumnsBuildWideFrom: number; specColumnsBuildMedium: number; specColumnsFrom: number; specGap: number;
   specOptionsBackground: string; specOptionsPadding: number; specOptionsRadius: number;
+  specBlockBackground: string; specBlockPadding: number; specBlockRadius: number; specBlockGapAbove: number; specBlockTitleSize: number; specBlockColumns: number; specBlockGap: number;
   /** Model handles on the v2 configurator (build-and-price-line in this shell). */
   buildV2: string[]; buildStickyTop: number; buildCardRadius: number; buildCardBorder: string; buildCardShadow: string;
   buildBarBackground: string; buildBarWidth: number; buildBarRadius: number;
@@ -268,6 +269,10 @@ ${up(p.specColumnsBuildWideFrom)} { .pls--build .pls__specs { column-count: ${p.
 .pls__spec-group { margin-bottom: 15px; break-inside: avoid; }
 .pls__spec-group--options dl { background: ${p.specOptionsBackground}; padding: ${px(p.specOptionsPadding)}; border-radius: ${px(p.specOptionsRadius)}; }
 .pls__spec-group h3 { margin: 0 0 8px; font-size: ${px(p.specGroupTitleSize)}; font-weight: 800; text-transform: uppercase; }
+.pls__spec-block { margin-top: ${px(p.specBlockGapAbove)}; padding: ${px(p.specBlockPadding)}; background: ${p.specBlockBackground}; border-radius: ${px(p.specBlockRadius)}; }
+.pls__spec-block > h3 { margin: 0 0 10px; font-size: ${px(p.specBlockTitleSize)}; font-weight: 800; text-transform: uppercase; }
+.pls__spec-block .pls__specs { column-gap: ${px(p.specBlockGap)}; }
+${up(p.specColumnsFrom)} { .pls__spec-block .pls__specs, .pls--build .pls__spec-block .pls__specs { column-count: ${p.specBlockColumns}; } }
 .pls__spec-group dl { margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .pls__spec-group dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; font-size: ${px(p.specRowSize)}; line-height: 16px; font-weight: 600; }
 .pls__spec-group dt { padding-left: 8px; color: ${p.specLabelColor}; text-transform: uppercase; }

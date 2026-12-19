@@ -173,9 +173,33 @@ export function ProductLineSpecs({ dealer, model, formSrc, inventoryHref, after,
 
 /**
  * Spec groups flowing down CSS columns, as the live page lays them out (column-count with
- * break-inside: avoid); an options group sits in a gray box. Column counts are in layout.json.
+ * break-inside: avoid); an options group sits in a gray box. An options group with no rows titles a block:
+ * the options groups after it go in one full-width gray box under the columns (the live "INCLUDED" box).
+ * Column counts are in layout.json.
  */
 function SpecColumns({ groups }: { groups: SpecGroup[] }) {
+  const loose: SpecGroup[] = [];
+  const blocks: { title: string; groups: SpecGroup[] }[] = [];
+  let block: { title: string; groups: SpecGroup[] } | null = null;
+  for (const g of groups) {
+    if (g.options && !g.rows.length) { block = { title: g.title, groups: [] }; blocks.push(block); }
+    else if (g.options && block) block.groups.push(g);
+    else { block = null; loose.push(g); }
+  }
+  return (
+    <>
+      <SpecList groups={loose} />
+      {blocks.map((b, i) => (
+        <div key={b.title + i} className="pls__spec-block">
+          <h3>{b.title}</h3>
+          <SpecList groups={b.groups.map((g) => ({ ...g, options: false }))} />
+        </div>
+      ))}
+    </>
+  );
+}
+
+function SpecList({ groups }: { groups: SpecGroup[] }) {
   return (
     <div className="pls__specs">
       {groups.map((g, j) => (

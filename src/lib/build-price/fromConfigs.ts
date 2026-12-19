@@ -91,11 +91,11 @@ const uniq = <T,>(xs: (T | undefined)[]) => [...new Set(xs.filter((x): x is T =>
 
 /**
  * Product Details rows that come from the configurations, so they follow the catalog configs:
- * LENGTH, WIDTH, AXLE OPTIONS (or AXLES), TIRES, AXLE COUNT. Other rows stay as written.
+ * LENGTH, WIDTH, AXLE OPTIONS (or AXLES), TIRES, AXLE COUNT, when a model has more than one. Other rows stay as written.
  */
 export function withConfigSpecs(model: Model): Model {
   const configs = configsOf(model);
-  if (!configs.length) return model;
+  if (configs.length < 2) return model; // one config: the written rows say it better ("Super single")
   const axle = (c: ModelVariant) =>
     c.axleRatingLbs ? `${c.axleCount ? `(${c.axleCount}) ` : ""}${c.axleRatingLbs / 1000}K${/derated/i.test(c.axlePackage ?? "") ? " derated" : ""}` : undefined;
   const short = (c: ModelVariant) => (c.axleRatingLbs ? `${c.axleRatingLbs / 1000}K` : undefined);
