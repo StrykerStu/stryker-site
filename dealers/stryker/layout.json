@@ -1,0 +1,63 @@
+{
+  "_about": "Layout settings for this site: widths, spacing, columns, text sizes. Sizes are in pixels; 'from' values are screen widths in pixels. Matched to strykertrailers.com on 2026-12-19. Change a value here and every page follows; also listed on /design.",
+  "page": {
+    "maxWidth": 1600,
+    "paddingDesktop": 30,
+    "paddingMobile": 16,
+    "desktopFrom": 1025
+  },
+  "headings": {
+    "pageTitleDesktop": 42,
+    "pageTitleMobile": 28,
+    "mobileUpTo": 749
+  },
+  "collection": {
+    "sidebarFrom": 1025,
+    "sidebarWidth": 260,
+    "sidebarGap": 30,
+    "modelSort": "price-descending",
+    "modelFilters": ["pull", "trailer-type", "brand", "model", "axle-capacity", "length", "ramp-type"],
+    "filtersOpen": ["pull", "trailer-type"],
+    "modelPriceFilter": false
+  },
+  "productGrid": {
+    "columnsWide": 3,
+    "columnsWideFrom": 1251,
+    "columnsMedium": 2,
+    "columnsMediumFrom": 650,
+    "columnsNarrow": 1,
+    "gapAcross": 16,
+    "gapDown": 32
+  },
+  "productCard": {
+    "borderWidth": 1,
+    "borderColor": "#EBEDED",
+    "radiusTop": 16,
+    "radiusBottom": 4,
+    "shadow": "none",
+    "imageRatio": "4 / 3",
+    "paddingTop": 8,
+    "paddingSides": 16,
+    "paddingBottom": 20,
+    "brandSize": 14,
+    "brandColor": "#707070",
+    "titleSize": 18,
+    "titleWeight": 700,
+    "titleLineHeight": 21,
+    "specsGapAbove": 15,
+    "specIconSize": 30,
+    "specIconGap": 8,
+    "specRowGap": 11,
+    "specLabelSize": 13,
+    "specValueSize": 14,
+    "specValueWeight": 600,
+    "priceSize": 18,
+    "priceGapAbove": 16,
+    "buttonGapAbove": 16,
+    "buttonHeight": 53,
+    "buttonFontSize": 16,
+    "buttonWeight": 600,
+    "buttonRadius": 9,
+    "buttonLetterSpacing": 0
+  }
+}

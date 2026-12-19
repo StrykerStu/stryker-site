@@ -1,4 +1,5 @@
 import type { DawnSettings } from "@/lib/theme/dawn";
+import type { LayoutSettings } from "@/lib/theme/layout";
 
 /** A sales lot. `id` is stable and used in URLs and filters. */
 export interface Lot {
@@ -179,6 +180,10 @@ export interface DealerConfig {
    * (badge fills, muted text). CSS custom properties, set on :root.
    */
   brandTokens: Record<string, string>;
+  /** Widths, spacing, columns and text sizes (dealers/<id>/layout.json). */
+  layout: LayoutSettings;
+  /** Icon beside each card spec, by spec label (dealers/<id>/glance-icons.json). */
+  glanceIcons: Record<string, string>;
   /** Which Dawn color scheme each part of the page uses. */
   schemes: {
     page: string;

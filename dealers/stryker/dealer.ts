@@ -1,6 +1,9 @@
 import type { DealerConfig } from "@/lib/dealers/types";
 import type { DawnSettings } from "@/lib/theme/dawn";
 import theme from "./theme.settings.json";
+import layout from "./layout.json";
+import glanceIcons from "./glance-icons.json";
+import type { LayoutSettings } from "@/lib/theme/layout";
 import { collections, facets, modelFacets } from "./collections";
 
 /**
@@ -131,6 +134,8 @@ const stryker: DealerConfig = {
   footerBlurb:
     "At SDG we strive to meet the needs of trailer owners with professionalism, excellent customer service, and offering the best variety of trailers at reasonable prices!",
   theme: theme as unknown as DawnSettings,
+  layout: layout as unknown as LayoutSettings,
+  glanceIcons: Object.fromEntries(Object.entries(glanceIcons).filter(([k]) => !k.startsWith("_"))),
   brandTokens: {
     "--color-text-muted": "#707070",
     "--color-footer-info": "#707070",

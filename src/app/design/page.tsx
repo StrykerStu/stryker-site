@@ -26,6 +26,26 @@ export default async function DesignPage() {
       </header>
 
       <section>
+        <h2>Layout settings</h2>
+        <p>
+          Widths, spacing, columns and text sizes, from <code>dealers/{dealer.id}/layout.json</code>. Sizes in pixels;
+          &ldquo;from&rdquo; values are screen widths.
+        </p>
+        <div className="design__settings">
+          {Object.entries(dealer.layout).filter(([k]) => !k.startsWith("_")).map(([group, values]) => (
+            <table key={group}>
+              <caption>{group}</caption>
+              <tbody>
+                {Object.entries(values as Record<string, unknown>).map(([k, v]) => (
+                  <tr key={k}><th scope="row">{k}</th><td>{Array.isArray(v) ? v.join(", ") : String(v)}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          ))}
+        </div>
+      </section>
+
+      <section>
         <h2>Color schemes</h2>
         <div className="design__schemes">
           {Object.entries(dealer.theme.color_schemes).map(([id, { settings: c }]) => {

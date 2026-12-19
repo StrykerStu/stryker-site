@@ -30,6 +30,8 @@ export function ModelCard({ model, dealer, cta = "See Details", priority = false
           <dl className="unit-card__glances">
             {model.glances.slice(0, 6).map((g) => (
               <div key={g.label} className="glance">
+                {/* eslint-disable-next-line @next/next/no-img-element -- small spec icons */}
+                {dealer.glanceIcons[g.label] && <img src={dealer.glanceIcons[g.label]} alt="" width={30} height={30} className="glance__icon" loading="lazy" />}
                 <dt>{g.label}</dt>
                 <dd>{g.value}</dd>
               </div>

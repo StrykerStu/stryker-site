@@ -891,3 +891,9 @@ img.review__avatar { object-fit: cover; }
   .ipk-bin__price s, .ipk-bin__price small { display: inline; white-space: nowrap; }
 }
 .ipk-bin__price small { display: block; font-weight: 400; font-size: 1.2rem; color: rgba(var(--color-foreground), 0.65); }
+
+.design__settings { display: grid; grid-template-columns: repeat(auto-fill, minmax(28rem, 1fr)); gap: 2.4rem; }
+.design__settings table { border-collapse: collapse; width: 100%; font-size: 1.4rem; }
+.design__settings caption { text-align: left; font-weight: 700; padding-bottom: 0.6rem; }
+.design__settings th, .design__settings td { text-align: left; padding: 0.4rem 0.8rem 0.4rem 0; border-bottom: 1px solid rgba(var(--color-foreground), 0.08); font-weight: 400; }
+.design__settings td { font-family: monospace; }

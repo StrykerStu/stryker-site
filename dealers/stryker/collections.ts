@@ -105,8 +105,10 @@ export const facets: FacetConfig[] = [
  */
 export const modelFacets: ModelFacetConfig[] = [
   { id: "pull", label: "Pull Type", param: "filter.p.m.custom.desc_pull_type", field: "pullType" },
+  { id: "trailer-type", label: "Trailer Type", param: "filter.p.m.custom.collection", field: { glance: "Trailer Type" } },
   { id: "brand", label: "Brand", param: "filter.p.m.custom.desc_brand", field: "brand" },
   { id: "model", label: "Model", param: "filter.p.m.custom.model", field: "model" },
   { id: "axle-capacity", label: "Axle Capacity", param: "filter.p.m.custom.desc_axle_capacity", field: { glance: "Axle Capacity" } },
   { id: "length", label: "Length", param: "filter.p.m.custom.desc_length", field: { glance: "Length" } },
+  { id: "ramp-type", label: "Ramp Type", param: "filter.p.m.custom.desc_ramp_type", field: { glance: "Ramp Type" } },
 ];

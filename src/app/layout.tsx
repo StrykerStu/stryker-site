@@ -3,6 +3,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getDealer } from "@/lib/dealers/current";
 import { dawnToTokens, tokensToCss } from "@/lib/theme/dawn";
+import { layoutCss } from "@/lib/theme/layout";
 import "./globals.css";
 import themeInfo from "../../theme.json";
 
@@ -25,7 +26,7 @@ function fontHref(families: string[]): string {
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const dealer = await getDealer();
   const tokens = dawnToTokens(dealer.theme);
-  const css = tokensToCss(tokens, dealer.brandTokens);
+  const css = tokensToCss(tokens, dealer.brandTokens) + layoutCss(dealer.layout);
 
   return (
     <html lang="en">

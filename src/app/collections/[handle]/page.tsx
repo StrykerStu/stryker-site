@@ -48,8 +48,10 @@ async function load(props: Props) {
     const inventory = invCol ? { title: invCol.title, href: `/collections/${invCol.handle}`, units: (await getUnits(dealer)).filter((u) => matchesCollection(u, invCol)) } : undefined;
     return { kind: "hub", dealer, mc, sections, inventory } as const;
   }
-  const facets = modelFacets(dealer);
-  const base = { path: `/collections/${mc.handle}`, defaultSort: mc.defaultSort };
+  // Layout settings: which filters, in what order, and the default sort for model grids.
+  const set = dealer.layout.collection;
+  const facets = set.modelFilters.flatMap((id) => modelFacets(dealer).filter((f) => f.id === id));
+  const base = { path: `/collections/${mc.handle}`, defaultSort: set.modelSort as ModelCollection["defaultSort"] };
   const q = parseQuery(facets, base, sp);
   // Listings read `price` (lowest variant; 0 = on quote) for sorting and the price filter.
   const models = (await getCollectionModels(dealer, mc)).map((m) => Object.assign(m, { price: modelPrice(m) }));
@@ -96,6 +98,7 @@ export default async function CollectionPage(props: Props) {
   const { dealer, mc, base, facets, q, listing } = data;
   return (
     <ListingView title={mc.title} base={base} facets={facets} q={q} listing={listing} description={mc.description} crossLinks={mc.crossLinks}
+      openFilters={dealer.layout.collection.filtersOpen} priceFilter={dealer.layout.collection.modelPriceFilter}
       cards={listing.items.map((m, i) => <ModelCard key={m.handle} model={m} dealer={dealer} priority={i < 3} />)}
       emptyLink={{ href: "/collections/build-a-trailer", text: "See all models" }} />
   );

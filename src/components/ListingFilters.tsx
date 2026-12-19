@@ -18,6 +18,8 @@ interface Props {
   groups: FilterGroup[];
   pills: { label: string; href: string }[];
   removeAllHref: string;
+  /** Show the price filter. */
+  showPrice?: boolean;
   price: { minParam: string; maxParam: string; min?: number; max?: number; bounds?: { min: number; max: number } };
   sort: { value: string; defaultValue: string; options: { value: string; label: string }[] };
 }
@@ -27,7 +29,7 @@ interface Props {
  * With JavaScript a change applies at once (no reload of the page shell); without it, "Apply" submits.
  * On phones the sidebar opens from a "Filter and sort" button.
  */
-export function ListingFilters({ action, groups, pills, removeAllHref, price, sort }: Props) {
+export function ListingFilters({ action, groups, pills, removeAllHref, price, sort, showPrice = true }: Props) {
   const router = useRouter();
   const form = useRef<HTMLFormElement>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -127,7 +129,7 @@ export function ListingFilters({ action, groups, pills, removeAllHref, price, so
           </details>
         ))}
 
-        <details className="facet" open={price.min != null || price.max != null}>
+        {showPrice && <details className="facet" open={price.min != null || price.max != null}>
           <summary className="facet__summary">
             <span>Price</span>
             <span className="facet__icon" aria-hidden="true" />
@@ -160,7 +162,7 @@ export function ListingFilters({ action, groups, pills, removeAllHref, price, so
               />
             </label>
           </div>
-        </details>
+        </details>}
 
         <noscript>
           <button type="submit" className="button">

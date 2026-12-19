@@ -23,10 +23,14 @@ interface Props<T> {
   crossLinks?: { text: string; href: string; current: boolean }[];
   description?: string;
   emptyLink: { href: string; text: string };
+  /** Filter ids open by default; without it, the first three are. */
+  openFilters?: string[];
+  /** Show the price filter (default yes). */
+  priceFilter?: boolean;
 }
 
 /** A filtered, sorted, paged listing: shared by inventory and model collections. */
-export function ListingView<T>({ title, base, facets, q, listing, cards, crossLinks, description, emptyLink }: Props<T>) {
+export function ListingView<T>({ title, base, facets, q, listing, cards, crossLinks, description, emptyLink, openFilters, priceFilter = true }: Props<T>) {
   const href = (change: Parameters<typeof listingHref>[3]) => listingHref(facets, base, q, change);
   const visible = listing.facets.filter((f) => f.values.length > 1 || f.activeCount > 0);
   const groups: FilterGroup[] = visible.map((f, i) => ({
@@ -35,7 +39,7 @@ export function ListingView<T>({ title, base, facets, q, listing, cards, crossLi
     param: f.config.param,
     values: f.values,
     activeCount: f.activeCount,
-    open: f.activeCount > 0 || i < OPEN_BY_DEFAULT,
+    open: f.activeCount > 0 || (openFilters ? openFilters.includes(f.config.id) : i < OPEN_BY_DEFAULT),
   }));
   const pills = listing.facets.flatMap((f) =>
     f.values.filter((v) => v.active).map((v) => ({ label: `${f.config.label}: ${v.value}`, href: href({ toggle: { facet: f.config.id, value: v.value } }) })),
@@ -70,6 +74,7 @@ export function ListingView<T>({ title, base, facets, q, listing, cards, crossLi
             groups={groups}
             pills={pills}
             removeAllHref={href({ clearFacets: true })}
+            showPrice={priceFilter}
             price={{ minParam: PRICE_MIN_PARAM, maxParam: PRICE_MAX_PARAM, min: q.priceMin, max: q.priceMax, bounds: listing.priceBounds }}
             sort={{ value: q.sort, defaultValue: base.defaultSort, options: SORT_OPTIONS }}
           />
