@@ -28,6 +28,8 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
   if (!configs.length) return undefined;
   const platforms = new Set(configs.map((c) => c.platform).filter(Boolean));
   const multiPlatform = platforms.size > 1;
+  // Roll off bases carry their lift ("Scissor Lift", "Telescopic Lift") where other models carry a platform.
+  const platformLabel = [...platforms].every((p) => /\blift$/i.test(p!)) ? "LIFT" : "PLATFORM";
 
   const variants: BPVariant[] = configs.map((c) => ({
     sku: c.configCode,
@@ -64,7 +66,7 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     const rows: [string, string, string | undefined][] = [
       ["DECK", "LENGTH", `${c.length}'`],
       ["DECK", "WIDTH", c.widthIn ? `${c.widthIn}"` : undefined],
-      ["DECK", "PLATFORM", c.platform],
+      ["DECK", platformLabel, c.platform],
       ["RUNNING GEAR", "AXLE PACKAGE", c.axlePackage],
       ["WEIGHT RATINGS", "GVWR", c.gvwrLbs ? lbs(c.gvwrLbs) : undefined],
       ["WEIGHT RATINGS", "PAYLOAD", c.payloadLbs ? lbs(c.payloadLbs) : undefined],

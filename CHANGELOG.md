@@ -4,6 +4,15 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.15 · Gooseneck Roll Off Base page from catalog (2026-12-19)
+New /products/stryker-gooseneck-roll-off-base (it was a hidden part of the Roll Off Package) on the v2 configurator from
+its PRO configs: 14′ SR1-14GN7K, 16′ SR1-16GN7K, SR1-16GN8KT and SR1-16GN10KT. The 17,500 lb Winch with Wireless
+Remote is included ($1,000 value).
+- The 20′ SR1-20GN10KT is in the catalog as an inactive config (none received yet, no photos): it is kept for the
+  package builder and not shown.
+- Config cards name the lift: "Scissor Lift · (2) 7K Axles", "Telescopic Lift · (2) 8K Axles"; the summary row reads
+  "Lift" when the platforms are lifts.
+
 ## 1.14 · SCT Container Tilt - CDL from catalog (2026-12-19)
 /products/stryker-container-tilt-trailer now uses the v2 configurator from its catalog config (PRO SCT4012K, $25,995,
 MSRP $30,995) in place of the Shopify price file, as the Non-CDL does: 18,000 lb Winch with Wireless Remote ($1,000

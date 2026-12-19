@@ -258,7 +258,8 @@
       "stryker-gooseneck-full-width-mesh-deck-multi-car-hauler",
       "stryker-50-wedge-car-hauler",
       "stryker-50-fifth-wheel-low-profile-wedge",
-      "stryker-container-tilt-trailer"
+      "stryker-container-tilt-trailer",
+      "stryker-gooseneck-roll-off-base"
     ],
     "buildStickyTop": 110,
     "buildCardRadius": 12,
