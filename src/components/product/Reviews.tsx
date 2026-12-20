@@ -2,7 +2,7 @@ import Image from "next/image";
 import type { ProductPageConfig } from "@/lib/dealers/types";
 
 /** Testimonials band shown on every product page. */
-export function Reviews({ reviews, link }: { reviews: ProductPageConfig["reviews"]; link?: { href: string; label: string } }) {
+export function Reviews({ reviews, link }: { reviews: ProductPageConfig["reviews"]; link?: { href: string; label: string; primary?: boolean } }) {
   if (reviews.items.length === 0) return null;
   return (
     <section className="reviews">
@@ -22,7 +22,7 @@ export function Reviews({ reviews, link }: { reviews: ProductPageConfig["reviews
             </li>
           ))}
         </ul>
-        {link && <p className="reviews__link"><a href={link.href} target="_blank" rel="noopener" className="button button--secondary">{link.label}</a></p>}
+        {link && <p className="reviews__link"><a href={link.href} target="_blank" rel="noopener" className={`button ${link.primary ? "button--primary reviews__write" : "button--secondary"}`}>{link.label}</a></p>}
       </div>
     </section>
   );

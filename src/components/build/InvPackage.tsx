@@ -124,7 +124,7 @@ export function InvPackage({ data, heading, subheading, form, disclaimer, after,
     const k = pick[g.key] ?? 0, save = msrp(g) - g.price;
     return (
       <li key={g.key} className={`ipk-bin${k ? " is-on" : ""}`}>
-        {g.image ? <Image src={g.image} alt="" width={96} height={72} sizes="96px" /> : <span className="ipk-bin__ph" aria-hidden="true" />}
+        {g.image ? <Image src={g.image} alt="" width={320} height={240} sizes="160px" /> : <span className="ipk-bin__ph" aria-hidden="true" />}
         <div className="ipk-bin__text">
           <strong>{binName(g)}</strong>
           {g.upgrades && <span className="ipk-bin__up">{g.upgrades}</span>}

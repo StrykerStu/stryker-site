@@ -30,7 +30,7 @@ import bpStrSr1Gn from "../../../data/sample/stryker/build-price/str-sr1-gn.json
 import strykerPackageParts from "../../../data/sample/stryker/package-parts.json";
 import defaultPolicies from "../../../data/sample/default/policies.json";
 import trailMaxxWestPolicies from "../../../data/sample/trailmaxx-west/policies.json";
-import { catalogBuildPrice, catalogCollections, catalogEnabled, catalogModels, catalogPackageParts } from "./catalog";
+import { catalogBuildPrice, catalogCollections, catalogEnabled, catalogModels, catalogPackageParts, catalogUnitFeatures } from "./catalog";
 
 const SAMPLE_UNITS: Record<string, Unit[]> = {
   stryker: (strykerUnits as Unit[]).map((u) => ({ ...u, title: scrubCopy(u.title), upgrades: scrubCopy(u.upgrades), description: scrubCopy(u.description), specs: scrubCopy(u.specs), glances: scrubCopy(u.glances) })),
@@ -198,6 +198,26 @@ export async function getModelUnits(dealer: DealerConfig, model: Model): Promise
     (u) => u.model?.split(/\s+/)[0]?.toLowerCase() === code &&
       (!model.pullType || !u.pullType || u.pullType === model.pullType),
   );
+}
+
+/** Feature cards and video for an inventory unit's model code, from the catalog's content groups (live inventory pages show them). */
+export async function getUnitFeatures(unit: Unit) {
+  if (!catalogEnabled || !unit.model) return undefined;
+  return catalogUnitFeatures(unit.model, unit.pullType);
+}
+
+/** Inventory units most like this one, as the live "You might also like": same model and length, then same model,
+ * then same type and length, then same type. */
+export function relatedUnits(unit: Unit, all: Unit[], n = 4): Unit[] {
+  const code = (u: Unit) => u.model?.toUpperCase().replace(/[-\s]+/g, " ").trim();
+  const score = (u: Unit) =>
+    (code(u) && code(u) === code(unit) ? 4 : 0) + (u.category === unit.category ? 2 : 0) + (u.lengthFt && u.lengthFt === unit.lengthFt ? 1 : 0);
+  return all
+    .filter((u) => u.handle !== unit.handle && u.category === unit.category)
+    .map((u) => ({ u, s: score(u) }))
+    .sort((a, b) => b.s - a.s)
+    .slice(0, n)
+    .map((x) => x.u);
 }
 
 /** Match a unit's `location` (e.g. "Alabama", "Eloy, AZ") to one of the dealer's lots. */

@@ -6,11 +6,11 @@ import { InvPackage } from "@/components/build/InvPackage";
 import { Gallery } from "@/components/Gallery";
 import { LeadForm } from "@/components/LeadForm";
 import { UnitCard } from "@/components/UnitCard";
-import { ModelProduct, modelPriceRange } from "@/components/product/ModelProduct";
+import { ModelCards, ModelProduct, ModelVideo, modelPriceRange, reviewLink } from "@/components/product/ModelProduct";
 import { Pqr } from "@/components/product/Pqr";
 import { Reviews } from "@/components/product/Reviews";
 import { configsFile, withCatalogColors, withConfigSpecs } from "@/lib/build-price/fromConfigs";
-import { findLot, getBuildPrice, getModel, getUnit, getUnits, type Model, type Unit } from "@/lib/data";
+import { findLot, getBuildPrice, getModel, getUnit, getUnitFeatures, getUnits, relatedUnits, type Model, type Unit } from "@/lib/data";
 import { inventoryCollectionFor } from "@/lib/listing";
 import { getDealer } from "@/lib/dealers/current";
 import type { DealerConfig } from "@/lib/dealers/types";
@@ -158,10 +158,9 @@ export default async function ProductPage({ params, searchParams }: Props) {
 
   const allUnits = await getUnits(dealer);
   const pkg = unit.template === "inventory-rolloff" && dealer.rollOff ? rollOffPackage(dealer.rollOff, unit, allUnits) : null;
-  const related = allUnits
-    .filter((u) => u.handle !== unit.handle)
-    .sort((a, b) => Number(b.category === unit.category) - Number(a.category === unit.category))
-    .slice(0, 3);
+  const related = relatedUnits(unit, allUnits);
+  // The model's Featured Video and Product Features, as the live inventory pages show them.
+  const features = await getUnitFeatures(unit);
 
   const priceCard = (
     <div className="pdp-card pdp-price">
@@ -292,6 +291,14 @@ export default async function ProductPage({ params, searchParams }: Props) {
         </div>
         )}
 
+        {features?.video && (
+          <section className="pdp-video" aria-labelledby="pdp-video-h">
+            <h2 id="pdp-video-h">Featured Video</h2>
+            <ModelVideo url={features.video} title={unit.title} />
+          </section>
+        )}
+        {features && <ModelCards cards={features.cards} brand={unit.brand} heading="Product Features" />}
+
         {unit.description && (
           <section className="pdp-description">
             <h2>Description</h2>
@@ -300,12 +307,12 @@ export default async function ProductPage({ params, searchParams }: Props) {
         )}
       </div>
 
-      <Reviews reviews={reviews} />
+      <Reviews reviews={reviews} link={reviewLink(dealer)} />
 
       {related.length > 0 && (
         <section className="page-width related">
-          <h2>You may also like</h2>
-          <ul className="unit-grid">
+          <h2>You might also like</h2>
+          <ul className="unit-grid related__grid">
             {related.map((u) => <li key={u.handle}><UnitCard unit={u} dealer={dealer} /></li>)}
           </ul>
         </section>

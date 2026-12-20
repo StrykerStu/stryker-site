@@ -66,7 +66,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
         <ProductLineSpecs dealer={dealer} model={model} formSrc={formSrc}
           inventoryHref={collection ? `/collections/${collection.handle}` : undefined} />
         {inventory}
-        <Reviews reviews={reviews} />
+        <Reviews reviews={reviews} link={reviewLink(dealer)} />
       </>
     );
   }
@@ -91,7 +91,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
             />
           } />
         {inventory}
-        <Reviews reviews={reviews} />
+        <Reviews reviews={reviews} link={reviewLink(dealer)} />
       </>
     );
   }
@@ -170,7 +170,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
         )}
 
         <ModelVideo url={model.video} title={model.title} />
-        <ModelCards model={model} />
+        <ModelCards cards={model.cards ?? []} brand={model.brand} brandLogo={model.brandLogo} />
 
         {specs.length > 0 && (
           <section className="model-specs" aria-labelledby="model-specs">
@@ -192,7 +192,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
 
       {inventory}
 
-      <Reviews reviews={reviews} />
+      <Reviews reviews={reviews} link={reviewLink(dealer)} />
     </>
   );
 }
@@ -213,13 +213,20 @@ function SpecGroupView({ group }: { group: Model["details"][number] }) {
   );
 }
 
+/** The live "Write A Review" button under the testimonials, when the dealer has a review link. */
+export function reviewLink(dealer: DealerConfig) {
+  const t = dealer.home.testimonials;
+  // Product pages show it as the live red WRITE A REVIEW button.
+  return t.reviewUrl ? { href: t.reviewUrl, label: "Write A Review", primary: true } : undefined;
+}
+
 /** YouTube id from a watch, youtu.be, shorts or embed link. */
 function youtubeId(url: string): string | undefined {
   const m = url.match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{11})/);
   return m?.[1];
 }
 
-function ModelVideo({ url, title }: { url?: string; title: string }) {
+export function ModelVideo({ url, title }: { url?: string; title: string }) {
   const id = url && youtubeId(url);
   if (!id) return null;
   return (
@@ -231,12 +238,11 @@ function ModelVideo({ url, title }: { url?: string; title: string }) {
 }
 
 /** Feature cards from the catalog. A card without a photo shows the brand logo, or the brand name. */
-function ModelCards({ model }: { model: Model }) {
-  const cards = model.cards ?? [];
+export function ModelCards({ cards, brand, brandLogo, heading = "Features" }: { cards: NonNullable<Model["cards"]>; brand?: string; brandLogo?: string; heading?: string }) {
   if (!cards.length) return null;
   return (
     <section className="model-cards" aria-labelledby="model-cards">
-      <h2 id="model-cards">Features</h2>
+      <h2 id="model-cards">{heading}</h2>
       <ul className="model-cards__grid">
         {cards.map((c, i) => (
           <li key={c.title + i} className="model-card">
@@ -244,11 +250,11 @@ function ModelCards({ model }: { model: Model }) {
               {c.image ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={c.image.url} alt={c.image.alt ?? c.title} width={c.image.width} height={c.image.height} loading="lazy" />
-              ) : model.brandLogo ? (
+              ) : brandLogo ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img className="model-card__logo" src={model.brandLogo} alt={model.brand ?? ""} loading="lazy" />
+                <img className="model-card__logo" src={brandLogo} alt={brand ?? ""} loading="lazy" />
               ) : (
-                <span className="model-card__brand">{model.brand}</span>
+                <span className="model-card__brand">{brand}</span>
               )}
             </div>
             <div className="model-card__body">

@@ -131,10 +131,34 @@ function toModel(m: ModelRow, groups: GroupRow[]): Model {
 export const catalogModels = cache(async (): Promise<Model[]> => {
   const [models, groups] = await Promise.all([
     rest<ModelRow[]>(`models?select=${MODEL_SELECT}&status=eq.active&order=handle`),
-    rest<GroupRow[]>("feature_groups?select=label,model_codes,video_url,feature_group_items(sort,features(title,description,media_url,media_type,media_width,media_height,media_alt))&order=label"),
+    catalogFeatureGroups(),
   ]);
   return models.map((m) => toModel(m, groups));
 });
+
+/** Feature content groups (cards and a video per model code). */
+const catalogFeatureGroups = cache(async (): Promise<GroupRow[]> =>
+  rest<GroupRow[]>("feature_groups?select=label,model_codes,video_url,feature_group_items(sort,features(title,description,media_url,media_type,media_width,media_height,media_alt))&order=label"));
+
+const codeKey = (c: string) => c.toUpperCase().replace(/[-\s]+/g, " ").trim();
+
+/**
+ * Feature cards and video for an inventory unit, from the content group that lists its model code ("HRD", "LPT BP"),
+ * as the live inventory pages show them. A code without its pull ("HZ7") also tries "HZ7 GN" / "HZ7 BP" from the pull type.
+ */
+export async function catalogUnitFeatures(model: string, pullType?: string): Promise<{ cards: ModelCard[]; video?: string } | undefined> {
+  const pull = /gooseneck/i.test(pullType ?? "") ? "GN" : /bumper/i.test(pullType ?? "") ? "BP" : /pintle/i.test(pullType ?? "") ? "PH" : "";
+  const want = [codeKey(model), pull && !new RegExp(`\\b${pull}$`).test(codeKey(model)) ? `${codeKey(model)} ${pull}` : ""].filter(Boolean);
+  const groups = await catalogFeatureGroups();
+  for (const w of want) {
+    const g = groups.find((x) => x.model_codes?.some((c) => codeKey(c) === w));
+    if (g) {
+      const cards = g.feature_group_items.slice().sort(bySort).flatMap((x) => (x.features ? [toCard(x.features)] : []));
+      return { cards, video: g.video_url ?? undefined };
+    }
+  }
+  return undefined;
+}
 
 export const catalogCollections = cache(async (): Promise<ModelCollection[]> =>
   (await rest<{ data: ModelCollection }[]>("model_collections?select=data")).map((r) => r.data));

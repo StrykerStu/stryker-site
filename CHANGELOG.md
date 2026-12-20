@@ -4,6 +4,19 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.33 · Inventory pages match live (2026-12-20)
+Compared with the live roll off base (strykerb-854) and roll off bin (101130) inventory pages (owner):
+- Gallery: the main photo takes half the width with up to four thumbnails in a 2×2 grid beside it, as on live. With
+  two or three photos the thumbnails show (two photos used to show only the main photo, full width).
+- Roll off package builder: bin rows show a larger, uncropped bin photo (with its floor badge), a ✓ before the bin's
+  details, and the − 0 + buttons on the price line.
+- "You might also like" (was "You may also like"): four units of the same model and length first, then the same
+  model, then the same type, in place of any unit of the same type.
+- Inventory pages show the model's Featured Video and Product Features from the catalog's feature groups (matched by
+  model code, e.g. "HRD", "LPT BP"), as live does on every unit whose model has them.
+- Product pages (models and units) show the red WRITE A REVIEW button under the testimonials.
+- /collections/<collection>/products/<handle> serves the product page, as Shopify does (canonical stays /products/…).
+
 ## 1.32 · Dump side wall height in its own row (2026-12-20)
 Dump trailers pick the axle setup and the side wall height in separate rows under the length: "Axle Setup for 16′"
 with one card per axle package, then "Side Wall Height for 16′" with 2', 3' and 4' Sides (owner). Each card shows the
