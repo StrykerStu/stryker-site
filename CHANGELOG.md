@@ -4,6 +4,13 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.37 · Build-to-order roll off links redirect (2026-12-20)
+- The three Shopify roll off builder products (stryker-bumper-pull-roll-off-trailer-build-to-order,
+  stryker-gooseneck-roll-off-trailer-build-to-order and stryker-roll-off-bin-build-to-order) now redirect
+  permanently to /collections/roll-off-builds, including under any /collections/…/products/ path (owner).
+- Confirmed by the owner: category tiles with no models stay hidden on the home page (1.30), and the Upgrades
+  section stays on roll off base pages.
+
 ## 1.36 · Roll off package card styled as live (2026-12-20)
 
 - The Your Package card on roll off base inventory pages now matches the live store: a white card with a light border and soft shadow, a red uppercase YOUR PACKAGE eyebrow, a bold title and light gray chips.

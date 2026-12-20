@@ -14,6 +14,15 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [{ source: "/collections/:collection/products/:handle", destination: "/products/:handle" }];
   },
+  // Shopify's internal roll off builder products (the base trailers and the bin) were never meant to be shopped on
+  // their own; their old links go to the roll off builds collection (owner, 1.37).
+  async redirects() {
+    const h = "stryker-(?:bumper-pull-roll-off-trailer|gooseneck-roll-off-trailer|roll-off-bin)-build-to-order";
+    return [
+      { source: `/products/:handle(${h})`, destination: "/collections/roll-off-builds", permanent: true },
+      { source: `/collections/:collection/products/:handle(${h})`, destination: "/collections/roll-off-builds", permanent: true },
+    ];
+  },
   // Preview deployments must not be indexed; production sets SITE_INDEXABLE=1 at cut-over.
   async headers() {
     return process.env.SITE_INDEXABLE === "1" ? [] : [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
