@@ -4,6 +4,13 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.32 · Dump side wall height in its own row (2026-12-20)
+Dump trailers pick the axle setup and the side wall height in separate rows under the length: "Axle Setup for 16′"
+with one card per axle package, then "Side Wall Height for 16′" with 2', 3' and 4' Sides (owner). Each card shows the
+price of that build with the other row's current pick; when a pick only comes with a different choice (8K axles come
+with 4' sides), the card says so ("with 4' Sides"). The side height carries over when the length changes, and the
+build label reads "16′ 4' Sides (2) 7K". Only models whose sizes differ by side height get the second row.
+
 ## 1.31 · Lone photo beside the build; small jump icons (2026-12-20)
 - Model and inventory pages with one photo (or none) put it in the main column, so Your build (or the price card and
   form) sits beside it on desktop instead of below a full-width photo (owner). Two or more photos keep the full-width

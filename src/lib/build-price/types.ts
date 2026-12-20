@@ -8,6 +8,8 @@ export interface BPVariant {
   gvwr?: string;
   axleLabel?: string;
   axleNote?: string;
+  /** A second choice beside the axles, e.g. a dump's side height ("2' Sides"); its row is `platformLabel`. */
+  platform?: string;
   /** Capacity band; options with the same `col` (or -1) apply. */
   col: number;
   name?: string;
@@ -57,6 +59,8 @@ export interface BuildPriceFile {
   colorNote?: string;
   noColor?: boolean;
   variantLabel?: string;
+  /** Heading of the row that picks `platform` when it is chosen apart from the axles ("Side Wall Height"). */
+  platformLabel?: string;
   /** Replaces "List price" where the page shows a selling price. */
   priceWord?: string;
   compact?: boolean;
@@ -73,6 +77,6 @@ export interface BuildPriceFile {
 /** Whitelist for exporters. */
 export const BUILD_PRICE_FIELDS = [
   "model", "code", "pull", "name", "title", "category", "brand", "priceBook", "variants", "options", "standard",
-  "palette", "premiumMsrp", "colors", "colorNote", "noColor", "variantLabel", "priceWord", "compact",
+  "palette", "premiumMsrp", "colors", "colorNote", "noColor", "variantLabel", "platformLabel", "priceWord", "compact",
   "step1Heading", "step1Help", "defaultSku", "setHelp", "quoteBase", "noun", "flatOptions",
 ] as const satisfies readonly (keyof BuildPriceFile)[];

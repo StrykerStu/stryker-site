@@ -120,7 +120,22 @@ export function PartSteps({
               <p className="bp-sub">{steps.axles.label}</p>
               <div className="bp-lengths" role="radiogroup" aria-label={steps.axles.label}>
                 {steps.axles.items.map((a) => (
-                  <button key={a.sku} type="button" role="radio" aria-checked={a.active} className={`bp-card${a.active ? " is-on" : ""}`}
+                  <button key={a.key} type="button" role="radio" aria-checked={a.active} className={`bp-card${a.active ? " is-on" : ""}`}
+                    onClick={() => update((P, s) => pickVariant(P, s, a.sku))}>
+                    <span className="bp-card__title bp-card__title--small">{a.label}</span>
+                    {a.note && <span className="bp-card__sub">{a.note}</span>}
+                    <span className="bp-card__price">{usd(a.price)}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+          {steps.platforms && (
+            <div className="bp-axles">
+              <p className="bp-sub">{steps.platforms.label}</p>
+              <div className="bp-lengths" role="radiogroup" aria-label={steps.platforms.label}>
+                {steps.platforms.items.map((a) => (
+                  <button key={a.key} type="button" role="radio" aria-checked={a.active} className={`bp-card${a.active ? " is-on" : ""}`}
                     onClick={() => update((P, s) => pickVariant(P, s, a.sku))}>
                     <span className="bp-card__title bp-card__title--small">{a.label}</span>
                     {a.note && <span className="bp-card__sub">{a.note}</span>}

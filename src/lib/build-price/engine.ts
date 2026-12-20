@@ -292,7 +292,7 @@ export function pickLength(P: Prepared, s: BuildState, L: number): BuildState {
   if (!same.length) return s;
   const cur = variantOf(P, s);
   const key = (l?: string) => (l || "").split(" · ")[0];
-  const v = same.find((x) => x.axleLabel === cur.axleLabel) || same.find((x) => key(x.axleLabel) === key(cur.axleLabel)) || same[0];
+  const v = same.find((x) => x.axleLabel === cur.axleLabel && x.platform === cur.platform) || same.find((x) => x.axleLabel === cur.axleLabel) || same.find((x) => key(x.axleLabel) === key(cur.axleLabel)) || same[0];
   return pickVariant(P, s, v.sku);
 }
 
@@ -324,7 +324,7 @@ export function totals(P: Prepared, s: BuildState) {
 export function modelLabel(P: Prepared, s: BuildState): string {
   const v = variantOf(P, s);
   const multi = P.variants.filter((x) => x.length === v.length).length > 1;
-  return `${v.length}′${multi && v.axleLabel ? ` ${v.axleLabel}` : ""}`;
+  return `${v.length}′${multi && v.platform ? ` ${v.platform}` : ""}${multi && v.axleLabel ? ` ${v.axleLabel}` : ""}`;
 }
 export function optText(P: Prepared, s: BuildState): string {
   const t = totals(P, s);
@@ -379,10 +379,32 @@ export function lengthChoices(P: Prepared, s: BuildState) {
     };
   });
   const sameLength = P.variants.filter((x) => x.length === v.length);
+  // Variants that also differ by platform (a dump's side height) get two rows: the axle setup, then the platform.
+  // Each card keeps the other row's current pick where that build exists.
+  if (sameLength.some((x) => x.platform)) {
+    // When this pick only comes with a different choice in the other row, the card says so ("with (2) 7K").
+    const card = (k: string, match: (x: BPVariant) => boolean, other: (x: BPVariant) => boolean, label: string, on: boolean, otherLabel: (x: BPVariant) => string | undefined) => {
+      const kept = sameLength.find((y) => match(y) && other(y));
+      const x = kept ?? sameLength.find(match)!;
+      return { sku: x.sku, label, note: kept ? undefined : otherLabel(x) && `with ${otherLabel(x)}`, price: x.price, active: on, key: k };
+    };
+    const axleKeys = [...new Set(sameLength.map((x) => x.axleLabel || "Standard"))];
+    const platKeys = [...new Set(sameLength.map((x) => x.platform || ""))].filter(Boolean)
+      .sort((a, b) => (parseFloat(a) || 0) - (parseFloat(b) || 0));
+    const axles = {
+      label: `${P.D.variantLabel || "Axle Setup"} for ${v.length}′`,
+      items: axleKeys.map((k) => card(k, (x) => (x.axleLabel || "Standard") === k, (x) => x.platform === v.platform, k, (v.axleLabel || "Standard") === k, (x) => x.platform)),
+    };
+    const platforms = platKeys.length > 0 ? {
+      label: `${P.D.platformLabel || "Platform"} for ${v.length}′`,
+      items: platKeys.map((k) => card(k, (x) => x.platform === k, (x) => x.axleLabel === v.axleLabel, k, v.platform === k, (x) => x.axleLabel)),
+    } : null;
+    return { showLengths, lengths, axles, platforms };
+  }
   const axles = multi && sameLength.length > 1
-    ? { label: `${P.D.variantLabel || "Axle & GVWR"} for ${v.length}′`, items: sameLength.map((x) => ({ sku: x.sku, label: x.axleLabel || x.gvwr || "Standard", note: x.axleNote, price: x.price, active: x === v })) }
+    ? { label: `${P.D.variantLabel || "Axle & GVWR"} for ${v.length}′`, items: sameLength.map((x) => ({ sku: x.sku, label: x.axleLabel || x.gvwr || "Standard", note: x.axleNote, price: x.price, active: x === v, key: x.sku })) }
     : null;
-  return { showLengths, lengths, axles };
+  return { showLengths, lengths, axles, platforms: null };
 }
 
 /** Axle & suspension packages offered under step 1 (a short list), as on the live Build & Price Line page. */

@@ -32,6 +32,8 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
   // where other models carry a platform.
   const platformLabel = [...platforms].every((p) => /\blift$/i.test(p!)) ? "LIFT"
     : [...platforms].every((p) => /\bsides$/i.test(p!)) ? "SIDE HEIGHT" : "PLATFORM";
+  // A dump's side height is its own row of cards beside the axle setup, never folded into the axle card (owner).
+  const splitPlatform = multiPlatform && platformLabel === "SIDE HEIGHT";
 
   // Models without axles (roll off bins): the size card shows capacity in place of an axle package.
   const noAxles = configs.every((c) => !c.axlePackage && !c.axleCount);
@@ -45,13 +47,14 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     // "(2) 7K Axles, 14 ply tires": the axles on the card's first line, tires and payload under them.
     axleLabel: noAxles
       ? yards(c) || c.title
-      : [multiPlatform ? c.platform : "", (c.axlePackage || c.title).split(",")[0].trim()].filter(Boolean).join(" · "),
+      : [multiPlatform && !splitPlatform ? c.platform : "", (c.axlePackage || c.title).split(",")[0].trim()].filter(Boolean).join(" · "),
     axleNote: noAxles
       ? (c.widthIn ? `${c.widthIn}" wide` : undefined)
       : [(c.axlePackage ?? "").split(",").slice(1).join(",").trim(), c.payloadLbs ? `${lbs(c.payloadLbs)} payload` : ""].filter(Boolean).join(" · ") || undefined,
     gvwr: c.gvwrLbs ? lbs(c.gvwrLbs) : undefined,
     axleCount: c.axleCount,
     axleRating: c.axleRatingLbs ? c.axleRatingLbs / 1000 : undefined,
+    platform: splitPlatform ? c.platform : undefined,
     price: c.price,
   }));
 
@@ -99,7 +102,8 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
     options,
     standard,
     palette,
-    variantLabel: noAxles ? "Size" : "Axle Package",
+    variantLabel: noAxles ? "Size" : splitPlatform ? "Axle Setup" : "Axle Package",
+    platformLabel: splitPlatform ? "Side Wall Height" : undefined,
     // A bin: one card per length, its capacity under it.
     ...(noAxles && { noun: "bin" }),
     // A tanker: "Configure your tanker", "Choose your size, color and options".
