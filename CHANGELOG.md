@@ -4,6 +4,13 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.38 · Photo viewer arrows and close (2026-12-20)
+- The full-screen photo viewer on model and inventory pages shows its controls again: a round X at the top right
+  and round left/right arrows on each side of the photo (owner). A gallery thumbnail style was reaching into the
+  viewer, which hid the buttons (they showed as thin white bars) and cropped the photo to 4:3.
+- Photos in the viewer show whole again, at their own shape.
+- On phones the arrows sit over the photo's edges on a darker circle; swipe, arrow keys and Esc still work.
+
 ## 1.37 · Build-to-order roll off links redirect (2026-12-20)
 - The three Shopify roll off builder products (stryker-bumper-pull-roll-off-trailer-build-to-order,
   stryker-gooseneck-roll-off-trailer-build-to-order and stryker-roll-off-bin-build-to-order) now redirect
