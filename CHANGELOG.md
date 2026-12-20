@@ -4,6 +4,10 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.34 · Main photo box locked to 4:3 (2026-12-20)
+The gallery's main photo box keeps a 4:3 shape whatever the thumbnails beside it do (owner saw it stretch to nearly
+square beside three stacked thumbnails before 1.33).
+
 ## 1.33 · Inventory pages match live (2026-12-20)
 Compared with the live roll off base (strykerb-854) and roll off bin (101130) inventory pages (owner):
 - Gallery: the main photo takes half the width with up to four thumbnails in a 2×2 grid beside it, as on live. With
