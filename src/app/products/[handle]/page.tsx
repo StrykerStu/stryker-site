@@ -162,17 +162,20 @@ export default async function ProductPage({ params, searchParams }: Props) {
   // The model's Featured Video and Product Features, as the live inventory pages show them.
   const features = await getUnitFeatures(unit);
 
+  // Bins carry their serial in the title ("… - #SR2-1155"); live shows it as the VIN until the feed sends one (1.40).
+  const vinShown = unit.vin ?? (/\bbin\b/i.test(unit.title) ? unit.title.match(/#([A-Z0-9][A-Z0-9-]{2,})/i)?.[1] : undefined);
+
   const priceCard = (
     <div className="pdp-card pdp-price">
       {showSavings && (
         <>
           <div className="pdp-price__row">
-            <span>{labels.msrp}</span>
+            <span className="pdp-price__k pdp-price__k--msrp">{labels.msrp}</span>
             <s className="pdp-price__msrp">{money(unit.compareAtPrice!)}</s>
           </div>
           <div className="pdp-price__row">
-            <span>{labels.savings}</span>
-            <span>{money(unit.compareAtPrice! - unit.price)}</span>
+            <span className="pdp-price__k">{labels.savings}</span>
+            <span className="pdp-price__save">{money(unit.compareAtPrice! - unit.price)}</span>
           </div>
         </>
       )}
@@ -262,10 +265,10 @@ export default async function ProductPage({ params, searchParams }: Props) {
             {solo && gallery}
             {statusLineView}
 
-            {(unit.stockNumber || unit.vin) && (
+            {(unit.stockNumber || vinShown) && (
               <div className="pdp-pills">
                 {unit.stockNumber && <span className="pdp-pill">Stock Number: <strong>{unit.stockNumber}</strong></span>}
-                {unit.vin && <span className="pdp-pill">VIN: <strong>{unit.vin}</strong></span>}
+                {vinShown && <span className="pdp-pill">VIN: <strong>{vinShown}</strong></span>}
               </div>
             )}
 

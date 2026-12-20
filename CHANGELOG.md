@@ -4,6 +4,15 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.40 · Product pages measured against live (2026-12-20)
+Compared with live bin 101130 at 1440 wide (owner, items 1 to 5):
+- Product pages use live's 1280px column for the breadcrumb, title, details, price, form, features, reviews and
+  related units; the photos keep the full page width, as live.
+- Bins show a VIN pill from the serial in their title (#SR2-1155) when the feed has no VIN, as live.
+- Photos (N) is live's larger button: 24px text, 16px × 32px padding, 24px in from the photo's corner.
+- Gallery thumbnails are white cards with live's 1px border and 8px corners, showing the whole photo.
+- Price card: MSRP bold 16px and Savings semibold in live's gray; the saving amount in the text color at 16px.
+
 ## 1.39 · Roll off upgrades in the base trailer box (2026-12-20)
 On roll off base inventory pages (owner):
 - The spec tiles under the package builder are removed, as live.

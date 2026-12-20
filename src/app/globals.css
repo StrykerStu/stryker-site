@@ -1112,3 +1112,20 @@ img.review__avatar { object-fit: cover; }
 .ipk-ups { margin-top: 1rem; }
 .ipk-ups__title { margin: 0 0 0.4rem; font-size: 1.2rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(var(--color-foreground), 0.7); }
 .ipk-ups ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+
+/* 1.40: product pages measured against live (bin 101130 at 1440 wide). */
+/* Text, price and form sit in live's 1280px column; the photos keep the full page width, as live. */
+.pdp > :not(.gallery) { max-width: 128rem; margin-left: auto; margin-right: auto; }
+/* Photos (N): live's larger button. */
+@media (min-width: 750px) {
+  .gallery__count { left: 2.4rem; bottom: 2.4rem; padding: 1.6rem 3.2rem; border-radius: 4px; font-size: 2.4rem; line-height: 1.5; }
+}
+/* The thumbnails are white bordered cards like the main photo, showing the whole photo. */
+.gallery__thumb { border: 1px solid #d3d6da !important; border-radius: 8px !important; background: #fff !important; }
+.gallery__thumb img { object-fit: contain; background: #fff; }
+.gallery__main { border-radius: 8px !important; }
+/* Price card labels as live: MSRP bold, Savings semibold, the saving in the text color. */
+.pdp-price__k { color: #707070; font-weight: 600; font-size: 1.4rem; }
+.pdp-price__k--msrp { font-size: 1.6rem; font-weight: 700; }
+.pdp-price__save { font-size: 1.6rem; color: rgb(var(--color-foreground)); }
+.pdp ~ .reviews > .page-width > *, .pdp ~ .related > * { max-width: 128rem; margin-left: auto; margin-right: auto; }
