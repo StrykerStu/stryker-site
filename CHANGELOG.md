@@ -4,6 +4,15 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.30 · Category tiles with outline art (2026-12-20)
+The red outline category drawings from strykertrailers.com are copied into the catalog's storage
+(`catalog/category-art/<handle>.png`, 800×600, transparent), and the catalog's model collections point at the copies
+instead of Stryker's Shopify CDN, so other dealers don't hotlink Stryker's store. 42 drawings; 24 are on collections
+the catalog has now, the rest wait for theirs (payload classes, aluminum, pintle, step deck, semi, single car, truck beds…).
+- The home page leaves out a category tile with none of the dealer's models instead of showing "0 models".
+- Trail Maxx (west.trailerdealer.com) home shows its 8 category grids. The default starter lists the common grids,
+  which appear as soon as a dealer has models in them.
+
 ## 1.29 · Dump side height in the configurator (2026-12-20)
 Trail Maxx dump sizes carry their side height ("2' Sides", "3' Sides", "4' Sides") in the size's platform, so each
 axle card reads "2' Sides · (2) 7K" instead of three identical "(2) 7K" cards (owner). The build summary labels it

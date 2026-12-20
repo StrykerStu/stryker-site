@@ -80,7 +80,11 @@ const defaultDealer: DealerConfig = {
       poster: { src: "/dealers/default/hero.jpg", width: 1920, height: 1080 },
       buttons: [{ label: "Shop Trailers", href: "/collections/shop-trailers" }],
     },
-    categories: { title: "Trailer Categories", handles: [] },
+    // Catalog category grids with the shared outline art; a tile shows once the dealer has a model in it.
+    categories: {
+      title: "Trailer Categories",
+      handles: ["deckover-trailers", "hotshot-deckover-trailers", "build-a-dump-trailer", "equipment-trailers-models", "multi-car-haulers", "roll-off", "utility-trailers", "horse-trailers", "livestock"],
+    },
     featuredHeading: "Featured Inventory",
     testimonials: { heading: "Testimonials", subheading: "", items: [] },
   },

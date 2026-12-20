@@ -81,7 +81,10 @@ const trailMaxxWest: DealerConfig = {
       poster: { src: "/dealers/trailmaxx-west/hero.jpg", width: 1920, height: 1080 },
       buttons: [{ label: "Browse Models", href: "/collections/build-a-trailer" }, { label: "Shop Inventory", href: "/collections/shop-trailers" }],
     },
-    categories: { title: "Trailer Categories", handles: [] },
+    categories: {
+      title: "Trailer Categories",
+      handles: ["hotshot-deckover-trailers", "multi-car-haulers", "bumper-pull-dump-models", "gooseneck-dump-models", "deckover-tilt-trailers", "container-tilt-deckover-trailers", "low-profile-equipment-trailers", "dual-wheel-deckover-trailers"],
+    },
     featuredHeading: "Featured Inventory",
     testimonials: { heading: "Testimonials", subheading: "", items: [] },
   },

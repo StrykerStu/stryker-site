@@ -34,11 +34,11 @@ export default async function Home() {
   const dealer = await getDealer();
   const { hero, categories, featuredHeading, testimonials } = dealer.home;
 
-  // Categories that are not built here yet are left out rather than linking to a missing page.
+  // Categories that are not built here yet, or hold none of this dealer's models, are left out.
   const tiles = (await Promise.all(categories.handles.map(async (h) => {
     const col = await getModelCollection(dealer, h);
     return col ? { col, count: (await listingModels(dealer, col)).length } : undefined;
-  }))).filter((t) => !!t);
+  }))).filter((t): t is NonNullable<typeof t> => !!t && t.count > 0);
 
   // Live features a hand-picked list; those units have sold, so the newest units stand in.
   const featured = (await getUnits(dealer))
