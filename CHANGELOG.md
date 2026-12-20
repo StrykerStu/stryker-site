@@ -4,6 +4,11 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.41 · No Photos button over the photo (2026-12-20)
+- The "Photos (N)" button over the main product photo is removed (owner). It covered the start of the red title
+  banner on 48 of 214 first photos (9 models and 39 inventory units). Clicking the main photo or a thumbnail
+  still opens the full-screen viewer.
+
 ## 1.40 · Product pages measured against live (2026-12-20)
 Compared with live bin 101130 at 1440 wide (owner, items 1 to 5):
 - Product pages use live's 1280px column for the breadcrumb, title, details, price, form, features, reviews and

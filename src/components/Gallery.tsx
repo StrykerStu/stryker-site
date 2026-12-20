@@ -6,7 +6,7 @@ import type { UnitImage } from "@/lib/data/types";
 
 /**
  * Product gallery after the live page: one large photo and four thumbnails,
- * a "Photos (N)" button, and a full-screen viewer (native <dialog>) with
+ * and a full-screen viewer (native <dialog>) with
  * arrows, keyboard and swipe.
  */
 export function Gallery({ images, title }: { images: UnitImage[]; title: string }) {
@@ -44,7 +44,6 @@ export function Gallery({ images, title }: { images: UnitImage[]; title: string 
       <button type="button" className="gallery__main" onClick={() => open(0)} aria-label={`Open photo 1 of ${count}`}>
         <Image src={main.url} alt={main.alt ?? title} width={main.width} height={main.height}
           sizes="(min-width: 990px) 48vw, 100vw" priority />
-        <span className="gallery__count">Photos ({count})</span>
       </button>
       {thumbs.map((img, i) => (
         <button key={img.url} type="button" className="gallery__thumb" onClick={() => open(i + 1)}

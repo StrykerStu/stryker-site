@@ -327,11 +327,6 @@ img { max-width: 100%; height: auto; display: block; }
 .gallery__main img { height: 100%; }
 .gallery__main img { object-fit: contain; background: #fff; }
 .gallery__thumb { display: none !important; }
-.gallery__count {
-  position: absolute; left: 1.6rem; bottom: 1.6rem;
-  padding: 1rem 2rem; border-radius: 6px;
-  background: #00040c; color: #fff; font-weight: 700; font-size: 1.6rem; text-transform: uppercase;
-}
 .gallery--empty { aspect-ratio: 4 / 3; display: grid; place-items: center; background: #f3f3f3; border-radius: var(--media-radius); }
 @media (min-width: 750px) {
   /* As live: the main photo takes half the width, with up to four thumbnails in a 2×2 grid beside it; fewer
@@ -1116,10 +1111,6 @@ img.review__avatar { object-fit: cover; }
 /* 1.40: product pages measured against live (bin 101130 at 1440 wide). */
 /* Text, price and form sit in live's 1280px column; the photos keep the full page width, as live. */
 .pdp > :not(.gallery) { max-width: 128rem; margin-left: auto; margin-right: auto; }
-/* Photos (N): live's larger button. */
-@media (min-width: 750px) {
-  .gallery__count { left: 2.4rem; bottom: 2.4rem; padding: 1.6rem 3.2rem; border-radius: 4px; font-size: 2.4rem; line-height: 1.5; }
-}
 /* The thumbnails are white bordered cards like the main photo, showing the whole photo. */
 .gallery__thumb { border: 1px solid #d3d6da !important; border-radius: 8px !important; background: #fff !important; }
 .gallery__thumb img { object-fit: contain; background: #fff; }
