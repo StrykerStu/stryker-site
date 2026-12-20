@@ -16,6 +16,8 @@ interface Props {
   disclaimer?: string;
   /** Under the steps (specs, upgrades, Price. Qualify. Reserve.). */
   after?: ReactNode;
+  /** Shown at the top of the main column, e.g. a lone photo beside the summary. */
+  before?: ReactNode;
 }
 
 interface Group extends RollOffBin { key: string; units: RollOffBin[] }
@@ -30,7 +32,7 @@ const msrp = (p: { price: number; compareAtPrice?: number }) => (p.compareAtPric
  * (length, walls, color, upgrades, status, price). 14′ bins on a 16′ trailer each add a 2′ extension. A bundle opens
  * with its bins picked, and while every one of them is still picked the package sells at the bundle's price.
  */
-export function InvPackage({ data, heading, subheading, form, disclaimer, after }: Props) {
+export function InvPackage({ data, heading, subheading, form, disclaimer, after, before }: Props) {
   const { trailer: T, extension: X, maxBins } = data;
   const needsExt = (g: { length: number }) => !!X && g.length !== T.length;
 
@@ -147,6 +149,7 @@ export function InvPackage({ data, heading, subheading, form, disclaimer, after 
   return (
     <div className="bp ipk">
       <div className="bp__main">
+        {before}
         <div className="bpk__intro">
           <h2 className="bp__heading">{heading}</h2>
           <p>{subheading}</p>

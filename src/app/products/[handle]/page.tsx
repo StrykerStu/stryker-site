@@ -223,6 +223,10 @@ export default async function ProductPage({ params, searchParams }: Props) {
     </p>
   );
 
+  // A lone photo sits in the main column beside the price and form instead of spanning the page (owner).
+  const solo = unit.images.length <= 1;
+  const gallery = <Gallery images={unit.images} title={unit.title} />;
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(dealer, unit)) }} />
@@ -238,7 +242,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
           <h1 className="pdp__title">{unit.title}</h1>
         </header>
 
-        <Gallery images={unit.images} title={unit.title} />
+        {!solo && gallery}
 
         {pkg && dealer.rollOff ? (
           <>
@@ -250,11 +254,13 @@ export default async function ProductPage({ params, searchParams }: Props) {
               form={{ src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title }}
               disclaimer={labels.packageNote}
               after={<div className="ipk-details">{details}</div>}
+              before={solo ? gallery : undefined}
             />
           </>
         ) : (
         <div className="pdp__grid">
           <div className="pdp__info">
+            {solo && gallery}
             {statusLineView}
 
             {(unit.stockNumber || unit.vin) && (

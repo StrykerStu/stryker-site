@@ -130,8 +130,9 @@ function Hub({ dealer, mc, sections, inventory }: {
       <ul className="hub-tiles">
         {shown.map((s) => (
           <li key={s.handle} className="hub-tile">
-            <Link href={`/collections/${s.handle}`}>
-              {s.collection?.image && <Image src={s.collection.image.url} alt="" width={s.collection.image.width} height={s.collection.image.height} sizes="(min-width: 750px) 20vw, 50vw" />}
+            {/* Jump to the section below when it has models; otherwise open the category page. */}
+            <Link href={s.models.length > 0 ? `#${s.handle}` : `/collections/${s.handle}`}>
+              {s.collection?.image && <Image src={s.collection.image.url} alt="" width={s.collection.image.width} height={s.collection.image.height} sizes="130px" />}
               <span className="hub-tile__title">{s.title}</span>
               <span className="hub-tile__count">{s.models.length} {s.models.length === 1 ? "result" : "results"}</span>
             </Link>

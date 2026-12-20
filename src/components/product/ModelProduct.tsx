@@ -96,6 +96,10 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
     );
   }
 
+  // A lone photo sits in the main column beside the build summary instead of spanning the page (owner).
+  const solo = model.images.length <= 1;
+  const gallery = <Gallery images={model.images} title={model.title} />;
+
   return (
     <>
       <div className="page-width pdp">
@@ -112,7 +116,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
           <h1 className="pdp__title">{model.title}</h1>
         </header>
 
-        <Gallery images={model.images} title={model.title} />
+        {!solo && gallery}
 
         {model.package && pkg && pkg.trailers.length > 0 ? (
           <PackageBuilder
@@ -129,6 +133,7 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
             initialLength={length}
             disclaimer={dealer.productPage.labels.packageNote}
             after={pqr && <Pqr pqr={pqr} />}
+            before={solo ? gallery : undefined}
           />
         ) : file ? (
           <BuildAndPrice
@@ -139,10 +144,12 @@ export async function ModelProduct({ dealer, model, file, variant, hitch, length
             form={quoteForm}
             initialSku={initialSku}
             after={pqr && <Pqr pqr={pqr} />}
+            before={solo ? gallery : undefined}
           />
         ) : (
           <div className="pdp__grid">
             <div className="pdp__info">
+              {solo && gallery}
               {range && (
                 <div className="pdp-card pdp-price">
                   <div className="pdp-price__row pdp-price__total">

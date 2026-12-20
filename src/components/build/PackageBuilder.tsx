@@ -29,6 +29,8 @@ interface Props {
   initialHitch?: string;
   initialLength?: number;
   after?: ReactNode;
+  /** Shown at the top of the main column, e.g. a lone photo beside the summary. */
+  before?: ReactNode;
   disclaimer?: string;
   /** Color picked at start for the trailer and bins when offered (layout.json productPage.buildDefaultColor). */
   defaultColor?: string;
@@ -42,7 +44,7 @@ interface State { hitch: number; t: BuildState[]; b: BuildState | null; bins: nu
  * trailer's deck length), their color and options. Each part keeps its own price file and site prices;
  * the package total and the build text for the quote form cover the trailer plus every bin.
  */
-export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, binNote, productTitle, form, initialHitch, initialLength, after, disclaimer, defaultColor }: Props) {
+export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, binNote, productTitle, form, initialHitch, initialLength, after, before, disclaimer, defaultColor }: Props) {
   const PB = useMemo(() => (bin ? prepare(bin.file, bin.part.variants) : null), [bin]);
   const PT = useMemo(() => {
     const binLens = PB ? new Set(PB.variants.map((v) => v.length)) : null;
@@ -126,6 +128,7 @@ export function PackageBuilder({ heading, subheading, trailers, bin, maxBins, bi
   return (
     <div className="bp bp--v2 bpk">
       <div className="bp__main">
+        {before}
         <div className="bpk__intro">
           <h2 className="bp__heading">{heading}</h2>
           <p>{subheading}</p>

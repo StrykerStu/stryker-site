@@ -18,6 +18,8 @@ interface Props {
   initialSku?: string;
   /** Shown under the configurator steps (e.g. the "Price. Qualify. Reserve." block). */
   after?: ReactNode;
+  /** Shown at the top of the main column, e.g. a lone photo beside the summary. */
+  before?: ReactNode;
   /** v2 layout and words (live build-and-price-line template). */
   v2?: DealerConfig["productPage"]["buildV2"];
   /** Color picked at start when the model offers it (layout.json productPage.buildDefaultColor). */
@@ -29,7 +31,7 @@ interface Props {
  * (assets/build-price.js): pick a length (and axle package), a color and options;
  * the "Your build" card totals list prices and the quote form receives the build as text.
  */
-export function BuildAndPrice({ file, shopVariants, productTitle, form, initialSku, after, v2, defaultColor }: Props) {
+export function BuildAndPrice({ file, shopVariants, productTitle, form, initialSku, after, before, v2, defaultColor }: Props) {
   const P = useMemo(() => prepare(file, shopVariants), [file, shopVariants]);
   const [s, setS] = useState<BuildState>(() => initialState(P, initialSku, defaultColor));
 
@@ -85,6 +87,7 @@ export function BuildAndPrice({ file, shopVariants, productTitle, form, initialS
     return (
       <div className="bp bp--v2">
         <div className="bp__main">
+          {before}
           <div className="bp-intro">
             {/* A file with its own noun ("bin") swaps it in: "Configure your bin", "Choose your size…". */}
             <h2 className="bp__heading">{file.noun ? v2.heading.replace(/\btrailer\b/i, file.noun) : v2.heading}</h2>
@@ -181,6 +184,7 @@ export function BuildAndPrice({ file, shopVariants, productTitle, form, initialS
   return (
     <div className="bp">
       <div className="bp__main">
+        {before}
         <h2 className="bp__heading">Configure your {file.noun || "trailer"}</h2>
 
         <PartSteps P={P} s={s} update={update} id="bp" />

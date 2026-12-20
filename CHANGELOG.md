@@ -4,6 +4,14 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.31 · Lone photo beside the build; small jump icons (2026-12-20)
+- Model and inventory pages with one photo (or none) put it in the main column, so Your build (or the price card and
+  form) sits beside it on desktop instead of below a full-width photo (owner). Two or more photos keep the full-width
+  gallery. Phones are unchanged.
+- Model listing pages (hubs, no left column): the category icons are jump links to their sections below, about a third
+  the width of a model card, in centered rows. A short last row of model cards is centered, as on live (owner).
+  Brand pages use the same icons.
+
 ## 1.30 · Category tiles with outline art (2026-12-20)
 The red outline category drawings from strykertrailers.com are copied into the catalog's storage
 (`catalog/category-art/<handle>.png`, 800×600, transparent), and the catalog's model collections point at the copies

@@ -778,17 +778,29 @@ a.pagination__item:hover { background: rgba(var(--color-foreground), 0.06); }
 .cross-links a[aria-current="page"] { background: #0b84ee; color: #fff; }
 .hub { padding-bottom: 6rem; }
 .hub__title { text-align: center; }
-.hub-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; list-style: none; margin: 2.4rem 0 4rem; padding: 0; }
-@media (min-width: 750px) { .hub-tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+/* Category icons are jump links to the sections below: small (about a third of a model card), centered rows (1.31). */
+.hub-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.6rem 2.4rem; list-style: none; margin: 2.4rem 0 3.2rem; padding: 0; }
+.hub-tile { width: 11rem; }
+@media (min-width: 750px) { .hub-tile { width: 13rem; } }
 .hub-tile a { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.4rem; text-decoration: none; color: inherit; }
-.hub-tile img { width: 100%; height: auto; }
-.hub-tile__title { font-weight: 700; font-size: 1.4rem; }
+.hub-tile img { width: 100%; height: auto; transition: transform 0.15s ease; }
+.hub-tile a:hover img { transform: translateY(-2px); }
+.hub-tile a:hover .hub-tile__title { text-decoration: underline; }
+.hub-tile__title { font-weight: 700; font-size: 1.3rem; line-height: 1.25; }
 .hub-tile__count { font-size: 1.2rem; color: var(--color-text-muted); }
 .hub-section { margin-top: 4.8rem; }
 .hub-section__title { text-align: center; text-transform: uppercase; }
 .hub-section__title small { font-size: 1.4rem; font-weight: 500; color: var(--color-text-muted); margin-left: 0.6rem; }
-.hub-section .unit-grid { justify-content: center; }
-@media (min-width: 990px) { .hub-section .unit-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.hub-section { scroll-margin-top: 12rem; }
+html:has(.hub-tiles) { scroll-behavior: smooth; }
+/* Without a left column, a short last row of cards is centered, as on live (1.31). */
+@media (min-width: 750px) {
+  .hub-section .unit-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+  .hub-section .unit-grid > li { width: calc((100% - var(--grid-desktop-horizontal-spacing)) / 2); }
+}
+@media (min-width: 990px) {
+  .hub-section .unit-grid > li { width: calc((100% - 3 * var(--grid-desktop-horizontal-spacing)) / 4); }
+}
 .hub-section__more { text-align: center; margin-top: 2rem; }
 .hub .collection__head { justify-content: center; }
 .hub-block { margin-top: 6.4rem; }
@@ -1038,3 +1050,7 @@ img.review__avatar { object-fit: cover; }
 .design__settings caption { text-align: left; font-weight: 700; padding-bottom: 0.6rem; }
 .design__settings th, .design__settings td { text-align: left; padding: 0.4rem 0.8rem 0.4rem 0; border-bottom: 1px solid rgba(var(--color-foreground), 0.08); font-weight: 400; }
 .design__settings td { font-family: monospace; }
+
+/* A lone photo in the main column, beside the build summary or price card (1.31). */
+.bp__main > .gallery { margin-bottom: 2.4rem; }
+.bp--v2 .bp__main > .gallery { margin-bottom: 28px; }

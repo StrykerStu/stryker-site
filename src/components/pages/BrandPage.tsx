@@ -33,7 +33,7 @@ export function BrandPage({ dealer, title, sections }: { dealer: DealerConfig; t
               <li key={s.anchor} className="hub-tile">
                 <a href={`#${s.anchor}`}>
                   {s.collection.image && (
-                    <Image src={s.collection.image.url} alt="" width={s.collection.image.width} height={s.collection.image.height} sizes="(min-width: 990px) 20vw, 45vw" />
+                    <Image src={s.collection.image.url} alt="" width={s.collection.image.width} height={s.collection.image.height} sizes="130px" />
                   )}
                   <span className="hub-tile__title">{s.title}</span>
                   <span className="hub-tile__count">{s.models.length} {s.models.length === 1 ? "result" : "results"}</span>
