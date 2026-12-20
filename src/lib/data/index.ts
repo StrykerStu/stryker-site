@@ -90,12 +90,18 @@ export async function getUnit(dealer: DealerConfig, handle: string): Promise<Uni
   return (await getUnits(dealer, { includeSold: true })).find((u) => u.handle === handle);
 }
 
-/** The dealer's models: the catalog (or sample models), kept to the dealer's `catalogBrands` when set. */
+/** The dealer's models: the catalog (or sample models), kept to `catalogBrands` and `brandModels` when set. */
 export async function getModels(dealer: DealerConfig): Promise<Model[]> {
-  const all = catalogEnabled ? await catalogModels() : SAMPLE_MODELS[dealer.id] ?? [];
-  if (!dealer.catalogBrands) return all;
-  const brands = new Set(dealer.catalogBrands.map((b) => b.toLowerCase()));
-  return all.filter((m) => !!m.brand && brands.has(m.brand.toLowerCase()));
+  let all = catalogEnabled ? await catalogModels() : SAMPLE_MODELS[dealer.id] ?? [];
+  if (dealer.catalogBrands) {
+    const brands = new Set(dealer.catalogBrands.map((b) => b.toLowerCase()));
+    all = all.filter((m) => !!m.brand && brands.has(m.brand.toLowerCase()));
+  }
+  if (dealer.brandModels) {
+    const only = new Map(Object.entries(dealer.brandModels).map(([b, hs]) => [b.toLowerCase(), new Set(hs)]));
+    all = all.filter((m) => { const keep = only.get(m.brand?.toLowerCase() ?? ""); return !keep || keep.has(m.handle); });
+  }
+  return all;
 }
 
 /** Model listings this dealer can show: with `catalogBrands` set, only those holding at least one of its models. */
@@ -104,7 +110,7 @@ async function dealerCollections(dealer: DealerConfig): Promise<ModelCollection[
   const rename = <T extends { handle: string; title: string }>(c: T): T => (titles[c.handle] ? { ...c, title: titles[c.handle] } : c);
   const all = ((catalogEnabled ? await catalogCollections() : SAMPLE_MODEL_COLLECTIONS[dealer.id]) ?? [])
     .map((c) => ({ ...rename(c), children: c.children?.map(rename) }));
-  if (!dealer.catalogBrands) return all;
+  if (!dealer.catalogBrands && !dealer.brandModels) return all;
   const mine = new Set((await getModels(dealer)).map((m) => m.handle));
   const byHandle = new Map(all.map((c) => [c.handle, c]));
   const has = (c: ModelCollection, depth = 0): boolean =>

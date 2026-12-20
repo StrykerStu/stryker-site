@@ -161,6 +161,14 @@ const stryker: DealerConfig = {
   facets,
   modelFacets,
   // Live metaobjects `brands_with_image` (logo and brand page).
+  // Trail Maxx on this site: only these three, even as more Trail Maxx models go live (owner, 20 December 2026).
+  brandModels: {
+    "Trail Maxx": [
+      "trail-maxx-gooseneck-hotshot-deckover-trailer",
+      "trail-maxx-36-mesh-bumper-pull-multi-car-hauler",
+      "trail-maxx-gooseneck-mesh-deck-multi-car-hauler",
+    ],
+  },
   brands: [
     { name: "Ascend", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/ascend-logo.svg?v=1746723621", width: 579, height: 432 }, href: "/pages/ascend" },
     { name: "Buckeye", logo: { src: "https://cdn.shopify.com/s/files/1/0680/5150/1345/files/idg_QDcnhC_logos.png?v=1746723706", width: 2118, height: 691 }, href: "/pages/buckeye" },

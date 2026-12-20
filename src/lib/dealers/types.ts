@@ -220,6 +220,11 @@ export interface DealerConfig {
    * no catalog models (the default starter).
    */
   catalogBrands?: string[];
+  /**
+   * Only these models (catalog handles) for the brands named here; brands not named show all their models.
+   * Stryker: { "Trail Maxx": [hotshot, BP and GN car haulers] } (owner, 20 December 2026).
+   */
+  brandModels?: Record<string, string[]>;
   /** Logos shown under model hubs, for brands found on the hub's models. */
   brands: BrandLogo[];
   /** Blocks under model hubs (live `collection.bold-grid` template). */

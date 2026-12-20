@@ -4,6 +4,11 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.28 · Stryker shows three Trail Maxx models (2026-12-20)
+Dealers can limit a brand to named models (`brandModels`). The Stryker site shows only the Trail Maxx 40' gooseneck
+hotshot and the BP and GN mesh car haulers (owner), so new Trail Maxx models only appear on west.trailerdealer.com.
+Other brands are unchanged.
+
 ## 1.27 · Trail Maxx dealer (2026-12-19)
 A Trail Maxx dealer site at west.trailerdealer.com (`dealers/trailmaxx-west`, owner), copied from the default starter.
 Live without a password and not indexable (`SITE_INDEXABLE` stays unset).
