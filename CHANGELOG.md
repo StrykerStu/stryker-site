@@ -4,7 +4,7 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
-## 1.36 · Roll off package card styled as live
+## 1.36 · Roll off package card styled as live (2026-12-20)
 
 - The Your Package card on roll off base inventory pages now matches the live store: a white card with a light border and soft shadow, a red uppercase YOUR PACKAGE eyebrow, a bold title and light gray chips.
 - Standard Price and You Save sit in their own bordered box above the Sale Price, which is set between two thin rules.
