@@ -1107,3 +1107,8 @@ img.review__avatar { object-fit: cover; }
 .ipk .bp-summary .bp-added__price { font-weight: 700; }
 .ipk .bp-summary .ipk-sub { font-size: 1.15rem; color: #6b7288; }
 .ipk .bp-summary__note { margin-top: 10px; font-size: 1.2rem; color: #6b7288; }
+
+/* 1.39: the base trailer's upgrades sit in its box on roll off pages (owner). */
+.ipk-ups { margin-top: 1rem; }
+.ipk-ups__title { margin: 0 0 0.4rem; font-size: 1.2rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(var(--color-foreground), 0.7); }
+.ipk-ups ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }

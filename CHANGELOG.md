@@ -4,6 +4,13 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.39 · Roll off upgrades in the base trailer box (2026-12-20)
+On roll off base inventory pages (owner):
+- The spec tiles under the package builder are removed, as live.
+- The unit's upgrades now sit in the Your base trailer box under the stock line, as a checked list headed UPGRADES,
+  instead of a separate Upgrades section below the builder.
+- Other inventory pages keep their spec tiles and Upgrades section.
+
 ## 1.38 · Photo viewer arrows and close (2026-12-20)
 - The full-screen photo viewer on model and inventory pages shows its controls again: a round X at the top right
   and round left/right arrows on each side of the photo (owner). A gallery thumbnail style was reaching into the

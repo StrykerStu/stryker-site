@@ -166,6 +166,12 @@ export function InvPackage({ data, heading, subheading, form, disclaimer, after,
                 {inStock(T.status) ? <>In Stock at <b>{T.location}</b></> : T.status}
                 {T.stock && <> · Stock #: <b>{T.stock}</b></>}
               </p>
+              {T.upgrades && T.upgrades.length > 0 && (
+                <div className="ipk-ups">
+                  <p className="ipk-ups__title">Upgrades</p>
+                  <ul>{T.upgrades.map((u) => <li key={u} className="ipk-bin__up">{u}</li>)}</ul>
+                </div>
+              )}
             </div>
           </div>
           {T.compareAtPrice && T.compareAtPrice > T.price && (

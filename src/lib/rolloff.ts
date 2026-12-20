@@ -23,7 +23,7 @@ export interface RollOffBin {
 export interface RollOffPackageData {
   trailer: {
     title: string; sku?: string; price: number; compareAtPrice?: number; length: number; location: string;
-    status: string; stock?: string; spec: string; axle: number; brand: string; image?: { url: string; width: number; height: number };
+    status: string; stock?: string; spec: string; axle: number; brand: string; upgrades?: string[]; image?: { url: string; width: number; height: number };
   };
   bins: RollOffBin[];
   extension?: RollOffConfig["extension"];
@@ -88,6 +88,8 @@ export function rollOffPackage(cfg: RollOffConfig, unit: Unit, all: Unit[]): Rol
       compareAtPrice: unit.bundle ? undefined : unit.compareAtPrice,
       length, location: unit.location, status: unit.status, stock: unit.stockNumber,
       spec: specText, axle, brand: label(brand),
+      // The unit's upgrades, shown in the Base Trailer box (owner, 1.39).
+      upgrades: unit.upgrades?.split(",").map((s) => s.trim()).filter(Boolean),
       image: base && { url: base.url, width: base.width, height: base.height },
     },
     bins,

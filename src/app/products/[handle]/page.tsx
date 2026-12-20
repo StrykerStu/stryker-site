@@ -252,7 +252,7 @@ export default async function ProductPage({ params, searchParams }: Props) {
               subheading={dealer.rollOff.subheading}
               form={{ src: formSrc, origin: dealer.leadForm.origin, title: dealer.leadForm.title }}
               disclaimer={labels.packageNote}
-              after={<div className="ipk-details">{details}</div>}
+              after={pqr ? <div className="ipk-details"><Pqr pqr={pqr} /></div> : undefined}
               before={solo ? gallery : undefined}
             />
           </>
