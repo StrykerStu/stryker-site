@@ -4,6 +4,11 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.29 · Dump side height in the configurator (2026-12-20)
+Trail Maxx dump sizes carry their side height ("2' Sides", "3' Sides", "4' Sides") in the size's platform, so each
+axle card reads "2' Sides · (2) 7K" instead of three identical "(2) 7K" cards (owner). The build summary labels it
+SIDE HEIGHT, as it already says LIFT for roll off bases.
+
 ## 1.28 · Stryker shows three Trail Maxx models (2026-12-20)
 Dealers can limit a brand to named models (`brandModels`). The Stryker site shows only the Trail Maxx 40' gooseneck
 hotshot and the BP and GN mesh car haulers (owner), so new Trail Maxx models only appear on west.trailerdealer.com.

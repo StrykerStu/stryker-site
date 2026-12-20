@@ -28,8 +28,10 @@ export function configsFile(model: Model, palette: [string, string][]): BuildPri
   if (!configs.length) return undefined;
   const platforms = new Set(configs.map((c) => c.platform).filter(Boolean));
   const multiPlatform = platforms.size > 1;
-  // Roll off bases carry their lift ("Scissor Lift", "Telescopic Lift") where other models carry a platform.
-  const platformLabel = [...platforms].every((p) => /\blift$/i.test(p!)) ? "LIFT" : "PLATFORM";
+  // Roll off bases carry their lift ("Scissor Lift", "Telescopic Lift") and dumps their side height ("2' Sides")
+  // where other models carry a platform.
+  const platformLabel = [...platforms].every((p) => /\blift$/i.test(p!)) ? "LIFT"
+    : [...platforms].every((p) => /\bsides$/i.test(p!)) ? "SIDE HEIGHT" : "PLATFORM";
 
   // Models without axles (roll off bins): the size card shows capacity in place of an axle package.
   const noAxles = configs.every((c) => !c.axlePackage && !c.axleCount);
