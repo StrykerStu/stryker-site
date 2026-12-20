@@ -1073,3 +1073,27 @@ img.review__avatar { object-fit: cover; }
   .ipk-bin > img, .ipk-bin__ph { width: 16rem; height: 12rem; }
 }
 .ipk .bpk-save { max-width: none; }
+
+/* Roll off inventory package summary card, as live (bp-sum2): white card, red eyebrow, bold title, boxed savings,
+   then the sale price between rules (1.36). */
+.ipk .bp-summary { background: #fff; border: 1px solid #e4e6eb; border-radius: 12px; padding: 18px 20px 16px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 4px 16px rgba(16, 24, 40, 0.06); color: #00040c; }
+.ipk .bp-summary__heading { margin: 0; font-family: var(--font-body-family); font-size: 1.1rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: rgb(var(--color-base-accent-1)); }
+.ipk .bp-summary__title { margin: 4px 0 10px; font-size: 1.7rem; font-weight: 700; line-height: 1.3; color: #00040c; }
+.ipk .bp-chips { gap: 6px; margin: 0 0 12px; }
+.ipk .bp-chip { padding: 4px 10px; border-color: #e4e6eb; background: #f7f8fa; color: #3a3f48; font-size: 1.25rem; line-height: 1.4; }
+.ipk .bp-chip--add { background: #fff; color: rgb(var(--color-base-accent-1)); }
+.ipk .bpk-save--sum { max-width: none; margin: 0 0 4px; padding: 10px 16px; border: 1px solid #e4e6eb; border-radius: 8px; font-size: 1.45rem; }
+.ipk .bpk-save--sum .is-save, .ipk .bpk-save--sum .is-save span, .ipk .bpk-save--sum .is-save b { color: rgb(var(--color-base-accent-1)); font-weight: 700; }
+.ipk .bpk-save--sum s { color: #6b7288; }
+.ipk .bp-summary .bp-total { margin-top: 12px; padding: 14px 0; gap: 2px; border-top: 1px solid #e4e6eb; border-bottom: 1px solid #e4e6eb; }
+.ipk .bp-summary .bp-total__label { font-size: 1.3rem; font-weight: 600; color: #3a3f48; }
+.ipk .bp-summary .bp-total__value { font-size: 3.8rem; font-weight: 700; letter-spacing: 0.13rem; line-height: 1.05; }
+.ipk .bp-summary .bp-total__split { font-size: 1.25rem; color: #6b7288; }
+.ipk .bp-summary .bp-added { padding-top: 14px; }
+.ipk .bp-summary .bp-added__title { font-size: 1.2rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #3a3f48; }
+.ipk .bp-summary .bp-added ul { font-size: 1.35rem; }
+.ipk .bp-summary .bp-added__price { font-weight: 700; }
+.ipk .bp-summary .ipk-sub { font-size: 1.15rem; color: #6b7288; }
+.ipk .bp-summary__note { margin-top: 10px; font-size: 1.2rem; color: #6b7288; }

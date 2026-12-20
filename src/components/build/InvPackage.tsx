@@ -220,13 +220,13 @@ export function InvPackage({ data, heading, subheading, form, disclaimer, after,
               ? <span className="bp-chip">{binsWord(count)}</span>
               : <button type="button" className="bp-chip bp-chip--add" onClick={() => scrollTo("ipk-bins")}>+ Add bins</button>}
           </p>
+          {std > total && (
+            <div className="bpk-save bpk-save--sum">
+              <div><span>Standard Price</span><s>{usd(std)}</s></div>
+              <div className="is-save"><span>You Save</span><b>{usd(std - total)}</b></div>
+            </div>
+          )}
           <div className="bp-total" ref={totalRef}>
-            {std > total && (
-              <div className="bpk-save bpk-save--sum">
-                <div><span>Standard Price</span><s>{usd(std)}</s></div>
-                <div className="is-save"><span>You Save</span><b>{usd(std - total)}</b></div>
-              </div>
-            )}
             <span className="bp-total__label">{std > total ? "Sale Price" : "Package price"}</span>
             <span className="bp-total__value">{usd(total)}</span>
             <small className="bp-total__split">

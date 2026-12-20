@@ -4,6 +4,13 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.36 · Roll off package card styled as live
+
+- The Your Package card on roll off base inventory pages now matches the live store: a white card with a light border and soft shadow, a red uppercase YOUR PACKAGE eyebrow, a bold title and light gray chips.
+- Standard Price and You Save sit in their own bordered box above the Sale Price, which is set between two thin rules.
+- IN YOUR PACKAGE is uppercase, with smaller gray detail lines and fine print.
+- The + Add bins chip stays where the live store shows a "0 bins" chip.
+
 ## 1.35 · Roll off package builder sized as live (2026-12-20)
 On roll off base inventory pages (owner, measured against live strykerb-854):
 - The Your package summary is a fixed 380px column, as live, instead of about 40% of the page (522px at 1440 wide).
