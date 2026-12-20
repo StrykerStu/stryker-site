@@ -4,6 +4,13 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.35 · Roll off package builder sized as live (2026-12-20)
+On roll off base inventory pages (owner, measured against live strykerb-854):
+- The Your package summary is a fixed 380px column, as live, instead of about 40% of the page (522px at 1440 wide).
+- The base trailer photo is 320×240 (was 140×105) and each bin photo 240×180 (was 160×120), as live. Between tablet
+  and laptop widths they step down to 220px and 160px so the bin details keep room.
+- The base trailer's Standard / You Save / Sale Price box spans the column, as live.
+
 ## 1.34 · Main photo box locked to 4:3 (2026-12-20)
 The gallery's main photo box keeps a 4:3 shape whatever the thumbnails beside it do (owner saw it stretch to nearly
 square beside three stacked thumbnails before 1.33).

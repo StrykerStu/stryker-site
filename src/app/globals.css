@@ -1016,15 +1016,15 @@ img.review__avatar { object-fit: cover; }
 .bp-summary__note { margin: 1.2rem 0 0; font-size: 1.2rem; color: rgba(var(--color-foreground), 0.65); }
 
 /* Inventory roll off package (template inventory-rolloff) */
-.ipk-trailer { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
-.ipk-trailer img { width: 100%; height: auto; border-radius: 6px; display: block; }
+.ipk-trailer { display: grid; grid-template-columns: minmax(0, 32rem) minmax(0, 1fr); gap: 2.4rem; align-items: center; }
+.ipk-trailer img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; border: 1px solid rgba(var(--color-foreground), 0.12); border-radius: 6px; display: block; }
 .ipk-trailer strong { font-size: 1.6rem; }
 .ipk-meta { margin: 0.4rem 0 0; font-size: 1.4rem; color: rgba(var(--color-foreground), 0.75); }
 .ipk-toggle { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 1.4rem; cursor: pointer; }
 .ipk-bins { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.8rem; }
-.ipk-bin { display: grid; grid-template-columns: 16rem minmax(0, 1fr) auto auto; grid-template-areas: "ph text price qty"; gap: 0.4rem 1.6rem; align-items: center; padding: 1rem 1.2rem; border: 1px solid rgba(var(--color-foreground), 0.15); border-radius: 6px; background: #fff; }
+.ipk-bin { display: grid; grid-template-columns: 24rem minmax(0, 1fr) auto auto; grid-template-areas: "ph text price qty"; gap: 0.4rem 1.6rem; align-items: center; padding: 1rem 1.2rem; border: 1px solid rgba(var(--color-foreground), 0.15); border-radius: 6px; background: #fff; }
 .ipk-bin.is-on { border: 2px solid rgb(var(--color-base-accent-1)); padding: 0.9rem 1.1rem; background: rgba(var(--color-base-accent-1), 0.04); }
-.ipk-bin > img, .ipk-bin__ph { grid-area: ph; width: 16rem; height: 12rem; object-fit: contain; background: #fff; border-radius: 4px; background: rgba(var(--color-foreground), 0.06); display: block; }
+.ipk-bin > img, .ipk-bin__ph { grid-area: ph; width: 24rem; height: 18rem; object-fit: contain; background: #fff; border-radius: 4px; background: rgba(var(--color-foreground), 0.06); display: block; }
 .ipk-bin__text { grid-area: text; display: flex; flex-direction: column; gap: 0.2rem; font-size: 1.4rem; min-width: 0; }
 .ipk-bin__text strong { font-size: 1.5rem; }
 .ipk-bin__up { font-size: 1.3rem; color: rgba(var(--color-foreground), 0.85); }
@@ -1063,3 +1063,13 @@ img.review__avatar { object-fit: cover; }
 .pdp-video .model-video { margin: 0; }
 @media (min-width: 990px) { .related__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .reviews__write { text-transform: uppercase; }
+
+/* Roll off inventory package: the summary is a fixed 380px column as on live, giving the builder the rest (1.35). */
+@media (min-width: 990px) { .bp.ipk { grid-template-columns: minmax(0, 1fr) 38rem; } }
+/* Between tablet and laptop widths the bigger thumbnails step down so the bin text keeps room. */
+@media (min-width: 481px) and (max-width: 1199px) {
+  .ipk-trailer { grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); }
+  .ipk-bin { grid-template-columns: 16rem minmax(0, 1fr) auto auto; }
+  .ipk-bin > img, .ipk-bin__ph { width: 16rem; height: 12rem; }
+}
+.ipk .bpk-save { max-width: none; }

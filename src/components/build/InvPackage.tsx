@@ -124,7 +124,7 @@ export function InvPackage({ data, heading, subheading, form, disclaimer, after,
     const k = pick[g.key] ?? 0, save = msrp(g) - g.price;
     return (
       <li key={g.key} className={`ipk-bin${k ? " is-on" : ""}`}>
-        {g.image ? <Image src={g.image} alt="" width={320} height={240} sizes="160px" /> : <span className="ipk-bin__ph" aria-hidden="true" />}
+        {g.image ? <Image src={g.image} alt="" width={480} height={360} sizes="240px" /> : <span className="ipk-bin__ph" aria-hidden="true" />}
         <div className="ipk-bin__text">
           <strong>{binName(g)}</strong>
           {g.upgrades && <span className="ipk-bin__up">{g.upgrades}</span>}
@@ -158,7 +158,7 @@ export function InvPackage({ data, heading, subheading, form, disclaimer, after,
         <section className="bp-step" aria-labelledby="ipk-step-1">
           <h3 className="bp-step__title" id="ipk-step-1"><span className="bp-step__num">1</span>Your base trailer</h3>
           <div className="ipk-trailer">
-            {T.image && <Image src={T.image.url} alt={T.title} width={320} height={240} sizes="(min-width: 750px) 320px, 40vw" />}
+            {T.image && <Image src={T.image.url} alt={T.title} width={640} height={480} sizes="(min-width: 750px) 320px, 40vw" />}
             <div>
               <strong>{T.title}</strong>
               {T.spec && <p className="ipk-meta">{T.spec}</p>}
