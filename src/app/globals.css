@@ -1120,3 +1120,9 @@ img.review__avatar { object-fit: cover; }
 .pdp-price__k--msrp { font-size: 1.6rem; font-weight: 700; }
 .pdp-price__save { font-size: 1.6rem; color: rgb(var(--color-foreground)); }
 .pdp ~ .reviews > .page-width > *, .pdp ~ .related > * { max-width: 128rem; margin-left: auto; margin-right: auto; }
+
+/* 1.42: one quote form size on every product page type: a 380px column and a 20px-padded card (a 340px form),
+   as the model build and roll off package pages (owner). */
+@media (min-width: 990px) { .pdp__grid { grid-template-columns: minmax(0, 1fr) 38rem; } }
+.pdp-form, .bp.ipk .pdp-form.bp-quote, .bp--v2 .bp-quote { padding: 2rem; }
+@media (min-width: 990px) { .bp:not(.bp--v2) { grid-template-columns: minmax(0, 1fr) 38rem; } }

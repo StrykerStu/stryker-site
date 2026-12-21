@@ -4,6 +4,13 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.42 · Quote form on west; one form size (2026-12-20)
+- west.trailerdealer.com product pages show the same Stryker PRO quote form as new.strykertrailers.com, in place of
+  the placeholder call button (owner). Its leads carry source=trailmaxx_west_pdp so they can be told apart.
+- The quote form is the same size on every product page type: a 380px column with a 20px-padded card, a 340px
+  form at desktop widths (owner). Inventory and bin pages were 483px / 451px; west's model pages were 483px / 443px.
+  Roll off package and model build pages keep their 380px column.
+
 ## 1.41 · No Photos button over the photo (2026-12-20)
 - The "Photos (N)" button over the main product photo is removed (owner). It covered the start of the red title
   banner on 48 of 214 first photos (9 models and 39 inventory units). Clicking the main photo or a thumbnail

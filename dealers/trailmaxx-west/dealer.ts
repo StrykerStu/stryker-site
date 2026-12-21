@@ -10,7 +10,8 @@ import { collections, facets, modelFacets } from "./collections";
  * Trail Maxx dealer, west.trailerdealer.com (owner, 19 December 2026). Copied from dealers/default.
  * Shows Trail Maxx catalog models only. Live without a password and not indexable (SITE_INDEXABLE unset).
  * Still placeholders: business name, phone, logo, lots, colors. No inventory feed yet.
- * No quote form host yet: leadForm.origin is empty, so product pages show a call button (src) instead of a form.
+ * Quote form: the same form as new.strykertrailers.com (owner, 1.42), tagged source=trailmaxx_west_pdp so its leads
+ * can be told apart from Stryker's.
  */
 const PHONE = "(555) 555-0100";
 
@@ -99,7 +100,12 @@ const trailMaxxWest: DealerConfig = {
   },
   unitsPerPage: 12,
   // No form host yet: with origin empty the quote box is a call button. Leads must not go to Stryker's form host.
-  leadForm: { src: `tel:${"+15555550100"}`, origin: "", title: `Call for a Quote: ${PHONE}`, refParam: "ref" },
+  leadForm: {
+    src: "https://forms.strykertrailers.com/forms/product-page?variant=stryker-product-page&source=trailmaxx_west_pdp",
+    origin: "https://forms.strykertrailers.com",
+    title: "Get Pricing — Quick Quote",
+    refParam: "shopify_product_id",
+  },
   productPage: {
     labels: {
       msrp: "MSRP:",
