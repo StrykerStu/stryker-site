@@ -10,8 +10,7 @@ import { collections, facets, modelFacets } from "./collections";
  * Trail Maxx dealer, west.trailerdealer.com (owner, 19 December 2026). Copied from dealers/default.
  * Shows Trail Maxx catalog models only. Live without a password and not indexable (SITE_INDEXABLE unset).
  * Still placeholders: business name, phone, logo, lots, colors. No inventory feed yet.
- * Quote form: the same form as new.strykertrailers.com (owner, 1.42), tagged source=trailmaxx_west_pdp so its leads
- * can be told apart from Stryker's.
+ * Quote form: a call button until PRO's form host allows this domain to embed its form (see leadForm below).
  */
 const PHONE = "(555) 555-0100";
 
@@ -100,12 +99,11 @@ const trailMaxxWest: DealerConfig = {
   },
   unitsPerPage: 12,
   // No form host yet: with origin empty the quote box is a call button. Leads must not go to Stryker's form host.
-  leadForm: {
-    src: "https://forms.strykertrailers.com/forms/product-page?variant=stryker-product-page&source=trailmaxx_west_pdp",
-    origin: "https://forms.strykertrailers.com",
-    title: "Get Pricing — Quick Quote",
-    refParam: "shopify_product_id",
-  },
+  // The PRO quote form does not load here yet: forms.strykertrailers.com must first allow this domain to embed it
+  // (1.42). Until then, the call button (owner, 1.43). To switch the form back on, use:
+  //   src: "https://forms.strykertrailers.com/forms/product-page?variant=stryker-product-page&source=trailmaxx_west_pdp",
+  //   origin: "https://forms.strykertrailers.com", title: "Get Pricing — Quick Quote", refParam: "shopify_product_id"
+  leadForm: { src: `tel:${"+15555550100"}`, origin: "", title: `Call for a Quote: ${PHONE}`, refParam: "ref" },
   productPage: {
     labels: {
       msrp: "MSRP:",

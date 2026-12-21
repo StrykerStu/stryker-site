@@ -4,6 +4,12 @@ Every change to the site's look or behavior bumps `version` in `theme.json` (1.0
 and adds a line here, newest first. The live version shows at /catalog-status and in each page's
 `<meta name="theme-version">`.
 
+## 1.43 · West back to the call button (2026-12-21)
+- west.trailerdealer.com shows the "Call for a Quote" button again in place of the quote form (owner). The PRO form
+  (forms.strykertrailers.com) does not load on that domain yet; it has to allow west.trailerdealer.com to embed it
+  first. The form settings are kept in dealers/trailmaxx-west/dealer.ts, ready to switch back on.
+- The one form size from 1.42 stays on every page type.
+
 ## 1.42 · Quote form on west; one form size (2026-12-20)
 - west.trailerdealer.com product pages show the same Stryker PRO quote form as new.strykertrailers.com, in place of
   the placeholder call button (owner). Its leads carry source=trailmaxx_west_pdp so they can be told apart.
